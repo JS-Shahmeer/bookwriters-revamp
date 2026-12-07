@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="200" viewBox="0 0 344 200" role="img" aria-label="Demo Logo">
+  <g transform="translate(132 10)">
+    <path d="M40 18C28 8 10 6 0 10V58C10 54 28 56 40 66Z" fill="#e1a06c"/>
+    <path d="M40 18C52 8 70 6 80 10V58C70 54 52 56 40 66Z" fill="#e1a06c" fill-opacity="0.7"/>
+  </g>
+  <text x="172" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="6" fill="#ffffff">DEMO</text>
+  <text x="176" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="12" fill="rgba(255,255,255,0.75)">LOGO</text>
+</svg>

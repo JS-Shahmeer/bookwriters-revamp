@@ -1,0 +1,674 @@
+/* Brand colors live in src/styles/globals.css (@theme). */
+
+/* For WebKit browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-mustard);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-navy);
+  border-radius: 6px;
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-navy) var(--color-mustard);
+}
+
+/* Poppins (UI labels, buttons, nav) loads from Google Fonts in _document.js as small woff2 files. */
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+.poppins-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+
+/* Header translucent backgrounds that follow the active palette */
+.header-scrolled-bg {
+  background-color: color-mix(in srgb, var(--color-mustard) 90%, transparent);
+}
+.header-dropdown-bg {
+  background-color: color-mix(in srgb, var(--color-navy) 81%, transparent);
+}
+.header-topbar-bg {
+  background-color: color-mix(in srgb, var(--color-navy) 90%, transparent);
+}
+/* Header translucent backgrounds */
+
+/* Brand typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Playfair Display", serif !important;
+}
+
+p {
+  font-family: "Lora", serif !important;
+}
+
+/* Last two words of a heading (see src/lib/text.js: accentLastWords).
+   Spans marked data-plain keep the heading font (e.g. scroll-animated words). */
+.font-accent,
+:is(h1, h2, h3, h4, h5, h6) span:not([data-plain]) {
+  font-family: "Parisienne", cursive !important;
+}
+/* Brand typography */
+
+/* Homepage slider pagination (react-slick markup) */
+.carousel .slick-dots {
+  bottom: -40px;
+}
+.carousel .slick-dots li button:before {
+  font-size: 10px;
+  color: var(--color-sage);
+  opacity: 0.4;
+}
+.carousel .slick-dots li.slick-active button:before {
+  color: var(--color-sage);
+  opacity: 1;
+}
+
+/* styles */
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.global-container {
+  width: 90vw;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* styles */
+
+/* home page styles */
+.home-section-three {
+  background-image: url(../../public/homepage-assets/section-three/genre-big-bg.jpg);
+}
+
+.home-cta {
+  background-image: url(../../public/homepage-assets/cta-section/cta.webp);
+}
+
+.home-section-four:after {
+  content: "";
+  background: url(../../public/homepage-assets/section-four/section-four-right.webp)
+    no-repeat;
+  height: 641px;
+  width: 801px;
+  position: absolute;
+  right: -120px;
+  top: 0;
+  background-size: 80%;
+}
+
+/* .home-section-six {
+  background-image: url(../../public/homepage-assets/section-six/section-six-bg.webp);
+} */
+.home-section-seven .slick-track {
+  display: flex;
+  gap: 2rem;
+}
+
+.testimonial-section {
+  background-image: url(../../public/homepage-assets/footer/footer-bg.webp);
+}
+
+.testimonial-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-color: #00000096;
+}
+
+.home-cta::before,
+.home-section-three::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-color: #00000059;
+}
+.home-cta,
+.home-section-three {
+  z-index: 2;
+}
+
+/* home page styles */
+
+/* fiction writing page styles */
+.fiction-hero-section {
+  background-image: url(../../public/bookwriting-pages-assets/fiction-writing-assets/hero-section/hero-bg.webp);
+}
+
+.fiction-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/fiction-writing-assets/hero-section/24.webp) !important;
+  background-size: cover !important;
+}
+.non-fiction-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/non-fiction-writing-assets/hero-section/26.webp) !important;
+  background-size: cover !important;
+}
+.self-help-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/self-help-writing-assets/hero-section/28.webp) !important;
+  background-size: cover !important;
+}
+.children-book-writing-section-img {
+  background-image: url(../../public/bookwriting-pages-assets/children-book-writing-assets/hero-section/hero-bg.webp);
+}
+.business-book-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/business-book-writing-assets/hero-section/37.webp) !important;
+  background-size: cover !important;
+}
+.memoir-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/memoir-writing-assets/hero-section/hero-bg.webp) !important;
+  background-size: cover !important;
+}
+.autobiography-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/autobiography-writing-assets/hero-section/33.webp) !important;
+  background-size: cover !important;
+}
+.biography-writing-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/biography-writing-assets/hero-section/35.webp) !important;
+  background-size: cover !important;
+}
+.book-illustrator-section-img {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/bookwriting-pages-assets/book-illustrator-assets/hero-section/38.webp) !important;
+  background-size: cover !important;
+}
+
+.fiction-hero-section-overlay {
+  background: linear-gradient(177deg, #3a3e5a, #987e5ead);
+}
+
+.book-writing-section-one,
+.home-section-six {
+  background-image: url(../../public/bookwriting-pages-assets/fiction-writing-assets/section-one/section-one-bg.svg);
+}
+
+.book-writing-section-two {
+  background-image: url(../../public/bookwriting-pages-assets/fiction-writing-assets/section-two/section-two-bg.jpg);
+}
+
+.book-writing-section-two-right-effect {
+  background-color: var(--color-mustard);
+  filter: blur(100px);
+  opacity: 1;
+  animation-name: bookwritingsectiontwoeffectanim;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bookwritingsectiontwoeffectanim {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.book-writing-section-three::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40px;
+  background-image: url(../../public/bookwriting-pages-assets/fiction-writing-assets/section-three/section-three-left-bg.png);
+  width: 459px;
+  height: 584px;
+  z-index: -1 !important;
+  opacity: 0.1;
+  animation-name: bookwritingsectionthreeeffectanim;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+.book-writing-section-three::after {
+  content: "";
+  position: absolute;
+  background-image: url(../../public/bookwriting-pages-assets/fiction-writing-assets/section-three/section-three-right-bg.png);
+  width: 459px;
+  height: 410px;
+  right: 0;
+  top: 0;
+  z-index: -1 !important;
+  opacity: 0.1;
+  animation-name: bookwritingsectionthreeeffectanim;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bookwritingsectionthreeeffectanim {
+  0% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.1;
+  }
+  100% {
+    opacity: 0.3;
+  }
+}
+/* fiction writing page styles */
+
+/* ghost writing page styles */
+.ghost-writing-hero-section {
+  background-image: url(../../public/ghostwriting-page-assets/hero-section/hero-section-bg.webp);
+}
+
+.banner-rotate-img-anim {
+  transform: rotate(0deg);
+  animation-name: banner-rotate-img-anim;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes banner-rotate-img-anim {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.ghost-writing-faq-section {
+  background-image: url(../../public/ghostwriting-page-assets/faq-section/bg-faq.jpg);
+  background-position: 60%;
+}
+
+.ghost-writing-section-three,
+.home-section-seven {
+  background-image: url(../../public/ghostwriting-page-assets/section-three/section-three-bg.webp);
+}
+
+.ghost-writing-cta-section-bg {
+  background-image: url(../../public/ghostwriting-page-assets/cta-section/ghost-writing-cta-bg.webp);
+}
+/* ghost writing page styles */
+
+/* eBook Writing page Styles */
+.ebook-writing-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/ebookwriting-page-assets/hero-section/1.webp);
+}
+
+.ebook-writing-section-one {
+  background-image: url(../../public/ebookwriting-page-assets/section-one/section-one-bg.png);
+}
+.ebook-writing-section-two {
+  background-image: url(../../public/ebookwriting-page-assets/section-two/section-two-bg.webp);
+}
+
+.info-ser::before {
+  position: absolute;
+  content: "";
+  background: #fff;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 1) 20%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  width: 100%;
+  bottom: 0;
+  height: calc(100% - 34px);
+  left: 0;
+  z-index: -1;
+  border-radius: 12px;
+}
+
+.ebook-writing-section-three-inner {
+  background-image: url(../../public/ebookwriting-page-assets/section-three/section-three-bg.jpg);
+}
+
+.rotate-book-animation {
+  animation: rotatebook 4s ease infinite alternate both;
+}
+
+@keyframes rotatebook {
+  0% {
+    transform: rotate3d(0, 1, 0, 0deg);
+  }
+
+  50% {
+    transform: rotate3d(0, 1, 0, 30deg);
+  }
+  100% {
+    transform: rotate3d(0, 1, 0, 0deg);
+  }
+}
+
+.ebook-writing-section-three {
+  background: linear-gradient(360deg, #1e1e1e 50%, transparent 50%);
+}
+.ebook-writing-cta {
+  background-image: url(../../public/ebookwriting-page-assets/cta-section/cta-bg.webp);
+}
+/* eBook Writing page Styles */
+
+/* book publishing page styles */
+.book-publishing-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/bookpublishing-page-assets/hero-section/4.webp);
+}
+.book-cover-design-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/bookcoverdesign-page-assets/hero-section/6.webp);
+}
+.book-marketing-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/bookmarketing-page-assets/hero-section/9.webp);
+}
+.ebook-marketing-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/ebookmarketing-page-assets/hero-section/11.webp);
+  background-size: cover !important;
+}
+.ebook-cover-design-hero-section {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.9),
+      rgba(61, 64, 91, 0.9)
+    ),
+    url(../../public/more-services-page-assets/ebookcoverdesign-page-assets/hero-section/14.webp);
+  background-size: cover !important;
+}
+
+.book-cover-design-hero-section ~ .book-publishing-section-one {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/bookcoverdesign-page-assets/section-one/7.webp) !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+.book-marketing-hero-section ~ .book-publishing-section-one {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/bookmarketing-page-assets/section-one/section-one-bg.webp) !important;
+}
+.ebook-cover-design-hero-section ~ .book-publishing-section-one {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/ebookcoverdesign-page-assets/section-one/16.webp) !important;
+  background-size: cover !important;
+}
+.ebook-marketing-hero-section ~ .book-publishing-section-one {
+  background: linear-gradient(
+      to right,
+      rgba(61, 64, 91, 0.753),
+      rgba(61, 64, 91, 0.753)
+    ),
+    url(../../public/more-services-page-assets/ebookmarketing-page-assets/section-one/section-one-bg.webp) !important;
+}
+
+.book-cover-design-hero-section ~ .book-publishing-section-three {
+  background: linear-gradient(to right, #1a0e01b4, #1a0e01bb),
+    url(../../public/more-services-page-assets/bookcoverdesign-page-assets/section-three/section-three-bg.webp);
+  background-position: center;
+}
+.book-marketing-hero-section ~ .book-publishing-section-three {
+  background: linear-gradient(to right, #1a0e01b4, #1a0e01bb),
+    url(../../public/more-services-page-assets/bookmarketing-page-assets/section-three/section-three-bg.webp);
+  background-position: center;
+}
+.ebook-cover-design-hero-section ~ .book-publishing-section-three {
+  background: linear-gradient(to right, #1a0e01b4, #1a0e01bb),
+    url(../../public/more-services-page-assets/ebookcoverdesign-page-assets/section-three/section-three-bg.webp);
+}
+.ebook-marketing-hero-section ~ .book-publishing-section-three {
+  background: linear-gradient(to right, #1a0e01b4, #1a0e01bb),
+    url(../../public/more-services-page-assets/ebookmarketing-page-assets/section-three/section-three-bg.webp);
+}
+
+.book-publishing-section-one {
+  background: linear-gradient(to right, #3d405bc0, #3d405bc0),
+    url(../../public/more-services-page-assets/bookpublishing-page-assets/section-one/section-one-bg.webp);
+}
+.book-publishing-section-three {
+  background: linear-gradient(to right, #1a0e01b4, #1a0e01bb),
+    url(../../public/more-services-page-assets/bookpublishing-page-assets/section-three/section-three-bg.webp);
+}
+
+.book-publishing-section-three-boxes-parent:before {
+  content: "";
+  background: #d3d3d3a4;
+  border-radius: 100px;
+  width: 83%;
+  height: 2px;
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* book publishing page styles */
+
+/* book editing page styles */
+.book-editing-page-hero-section {
+  background: linear-gradient(to right, #2a2d468a, #2a2d468a),
+    url(../../public/bookediting-page-assets/hero-section/hero-bg.webp);
+}
+.proof-reading-page-hero-section {
+  background: linear-gradient(to right, #2a2d468a, #2a2d468a),
+    url(../../public/proofreading-page-assets/hero-section/hero-bg.webp);
+}
+.children-book-editing-page-hero-section {
+  background: linear-gradient(to right, #2a2d46c4, #181a2bbb),
+    url(../../public/childrenbookediting-page-assets/hero-section/20.webp);
+}
+.book-formatting-page-hero-section {
+  background: linear-gradient(to right, #2a2d46c4, #181a2bbb),
+    url(../../public/bookformatting-page-assets/hero-section/22.webp);
+}
+
+.proof-reading-page-hero-section ~ .book-editing-section-three {
+  background: linear-gradient(to right, #2a2d46c4, #181a2bbb),
+    url(../../public/proofreading-page-assets/section-three/18.webp);
+}
+.book-formatting-page-hero-section ~ .book-editing-section-three {
+  background: linear-gradient(to right, #2a2d46c4, #181a2bbb),
+    url(../../public/bookformatting-page-assets/section-two/2.webp);
+}
+
+.book-editing-section-two::after {
+  content: "";
+  background: url(../../public/bookediting-page-assets/section-two/section-two-book.png)
+    no-repeat;
+  z-index: 2;
+  position: absolute;
+  width: 340px;
+  height: 410px;
+  right: -116px;
+  top: 272px;
+}
+
+.book-editing-section-three {
+  background: linear-gradient(to right, #2a2d468a, #2a2d468a),
+    url(../../public/bookediting-page-assets/section-three/section-three-bg.webp);
+}
+/* book editing page styles */
+
+/* contact page styles */
+.contact-page-banner {
+  background-image: url(../../public/contactpage-assets/contact-page-banner.webp);
+}
+
+.contact-page-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #2d304775;
+  z-index: -1;
+}
+/* contact page styles */
+
+
+@media only screen and (max-width: 768px) {
+  .home-section-four:after {
+    display: none;
+  }
+  /* .book-writing-section-one {
+    background-image: none;
+  } */
+  .book-writing-section-three::after,
+  .book-writing-section-three::before,
+  .book-publishing-section-three-boxes-parent:before {
+    display: none;
+  }
+}
+
+/* Mobile menu (SiteHeader.js): opened by the #mobile-nav-toggle checkbox, so it works before JavaScript loads. */
+.mobile-nav {
+  visibility: hidden;
+  pointer-events: none;
+  transition: visibility 0s linear 0.3s;
+}
+.mobile-nav-overlay {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.mobile-nav-panel {
+  transform: translateX(100%);
+  transition: transform 0.3s;
+}
+#mobile-nav-toggle:checked ~ .mobile-nav {
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+#mobile-nav-toggle:checked ~ .mobile-nav .mobile-nav-overlay {
+  opacity: 1;
+}
+#mobile-nav-toggle:checked ~ .mobile-nav .mobile-nav-panel {
+  transform: translateX(0);
+}
+body:has(#mobile-nav-toggle:checked) {
+  overflow: hidden;
+}
+
+/* Hero video: never show iOS's native play button (shown when Low Power Mode blocks autoplay).
+   The poster stays visible instead, and the first tap starts the video (HeroVideo.js). */
+.hero-video::-webkit-media-controls,
+.hero-video::-webkit-media-controls-panel,
+.hero-video::-webkit-media-controls-start-playback-button,
+.hero-video::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+  opacity: 0 !important;
+}
