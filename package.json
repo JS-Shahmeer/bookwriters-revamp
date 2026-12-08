@@ -3,11 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "export": "next build && next export",
+    "dev": "next dev",
     "build": "next build",
-    "start": "npx serve out",
-    "lint": "next lint"
+    "start": "npx serve out"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.7.2",
@@ -16,20 +14,23 @@
     "@fortawesome/free-solid-svg-icons": "^6.7.2",
     "@fortawesome/react-fontawesome": "^0.2.2",
     "aos": "^2.3.4",
-    "axios": "^1.12.1",
+    "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.525.0",
-    "next": "15.4.1",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-slick": "^0.30.3",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-slick": "^0.31.0",
     "slick-carousel": "^1.8.1",
-    "sweetalert2": "^11.26.3"
+    "sweetalert2": "^11.26.26"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.1.11"
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }
