@@ -53,6 +53,7 @@ export default function ChildrenBookEditingPage() {
     highlight: " Children's Book Editing Service USA ",
     subheading: " Expert Editors for Kids’ Books",
     description: "You have poured your heart into writing a children’s book. Now it’s time to fine-tune every sentence, catch overlooked mistakes, and make sure that your story connects with young minds. That’s where we come in with experience and thoughtful editors who know what makes a kids’ book truly work.",
+    accent: "Editing",
     background: "/childrenbookediting-page-assets/hero-section/hero-bg.webp",
   };
 

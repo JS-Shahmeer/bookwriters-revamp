@@ -69,6 +69,7 @@ export default function EbookMarketingPage() {
   ];
 
   const hero = {
+    accents: ["Ebook", "a Reality"],
     eyebrow: "Strategic Ebook Marketing",
     title: "Helping Your Ebook Find Its Readers Effortlessly ",
     highlight: " and Make Your Dream a Reality",

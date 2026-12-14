@@ -55,12 +55,12 @@ const BookWritingSectionThree = ({
             {features.map((feature, i) => (
               <div
                 key={i}
-                className="bg-gray-200 border-l-8 py-4 px-6 border-[#f2cc8f] hover:border-[#fb8500] hover:bg-[#f2cc8f] transition-all hover:-translate-x-10"
+                className="bg-gray-200 border-l-8 py-4 px-6 border-sage/40 hover:border-sage hover:bg-sage/20 transition-all hover:-translate-x-10"
               >
-                <h3 className="text-xl poppins-semibold mb-3 text-[#3d405b]">
+                <h3 className="text-xl poppins-semibold mb-3 text-navy">
                   {accentLastWords(feature.title)}
                 </h3>
-                <p className="text-[#3d405b] text-sm">{feature.description}</p>
+                <p className="text-navy text-sm">{feature.description}</p>
               </div>
             ))}
           </div>

@@ -25,9 +25,9 @@ export default function BookFan({ cover }) {
         <span className="absolute inset-y-0 left-0 w-4 bg-gradient-to-r from-black/45 to-transparent" />
         <span className="absolute inset-3 rounded-md border border-mustard/40" />
         <Image src={Logo} alt="" className="relative w-24 object-contain sm:w-28" />
-        <div className="relative font-['Playfair_Display',serif] text-xl leading-tight sm:text-2xl">
+        <div className="relative font-['Playfair',serif] text-xl leading-tight sm:text-2xl">
           {cover.title}
-          <span className="block font-['Parisienne',cursive] text-2xl text-sage sm:text-3xl">{cover.accent}</span>
+          <span className="block font-['Kaushan_Script',cursive] text-2xl text-sage sm:text-3xl">{cover.accent}</span>
         </div>
         <span className="relative text-[10px] uppercase tracking-[0.3em] text-white/60">Nexell Book Writing</span>
       </div>

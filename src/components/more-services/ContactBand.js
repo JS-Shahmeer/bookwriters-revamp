@@ -15,7 +15,7 @@ export default function ContactBand({ title, highlight, description, note, servi
 
         <div className="flex flex-col justify-center text-white">
           <p className="uppercase tracking-[0.25em] text-mustard poppins-semibold">Get in Touch</p>
-          <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
+          <h2 className="mt-4 text-4xl leading-tight md:text-[46px] poppins-bold">
             {title} <span className="text-mustard">{highlight}</span>
           </h2>
           <p className="mt-6 text-white/80">{description}</p>

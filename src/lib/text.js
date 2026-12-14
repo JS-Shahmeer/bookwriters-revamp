@@ -4,7 +4,7 @@ import React from "react";
 export const trimText = (value) => (typeof value === "string" ? value.trim() : value);
 
 // Wraps the last `count` words of a heading string in a cursive accent span
-// (styled via .font-accent / "Parisienne" in src/styles/style.css).
+// (styled via .font-accent / "Kaushan Script" in src/styles/style.css).
 export function accentLastWords(text, count = 2) {
   if (typeof text !== "string" || !text.trim()) return text;
 

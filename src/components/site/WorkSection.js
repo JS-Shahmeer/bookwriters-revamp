@@ -15,26 +15,26 @@ const HEADING_LINES = [
   ],
 ];
 
-/** Carousel of sample books. Optional `cta` adds a quote button (accent-coloured, since the section is navy). */
-export default function WorkSection({ cta }) {
+/** Carousel of sample books. Optional `cta` adds a quote button; `light` swaps the navy background for cream. */
+export default function WorkSection({ cta, headingLines = HEADING_LINES, light = false }) {
   return (
-    <section className="overflow-hidden bg-navy pb-28 pt-20">
+    <section className={`overflow-hidden py-14 ${light ? "bg-cream/60" : "bg-navy"}`}>
       <div className="mx-auto w-[92vw]">
         <ScrollSlideHeading
-          lines={HEADING_LINES}
+          lines={headingLines}
           lineClassName="justify-center"
-          className="text-center text-6xl leading-none md:text-7xl xl:text-[90px] poppins-bold"
+          className="text-center text-[2.6rem] leading-[1.15] md:text-6xl xl:text-[clamp(3.5rem,8vh,84px)] poppins-bold"
         />
 
-        <div className="mt-20">
+        <div className="mt-10">
           <Carousel slidesToShow={4}>
             {WORK_SAMPLES.map((sample) => (
-              <article key={sample.title} className="flex h-full flex-col rounded-[10px] bg-white p-3">
+              <article key={sample.title} className="flex h-full flex-col rounded-[10px] bg-white p-3 shadow-md">
                 <div className="overflow-hidden rounded-[10px]">
                   <Image
                     src={sample.img}
                     alt={`${sample.title} sample`}
-                    className="h-64 w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-[28vh] min-h-44 w-full object-cover transition-transform duration-500 hover:scale-105"
                   />
                 </div>
                 <div className="flex flex-1 flex-col items-center justify-between gap-4 p-4 text-center">
@@ -52,8 +52,8 @@ export default function WorkSection({ cta }) {
         </div>
 
         {cta && (
-          <div className="mt-14 text-center">
-            <QuoteButton label={cta} className="!bg-sage" />
+          <div className="mt-20 text-center">
+            <QuoteButton label={cta} />
           </div>
         )}
       </div>

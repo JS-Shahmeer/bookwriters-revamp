@@ -71,7 +71,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Playfair Display", serif !important;
+  font-family: "Playfair", serif !important;
 }
 
 p {
@@ -82,7 +82,9 @@ p {
    Spans marked data-plain keep the heading font (e.g. scroll-animated words). */
 .font-accent,
 :is(h1, h2, h3, h4, h5, h6) span:not([data-plain]) {
-  font-family: "Parisienne", cursive !important;
+  font-family: "Kaushan Script", cursive !important;
+  font-weight: 400;
+  color: var(--color-sage);
 }
 /* Brand typography */
 
@@ -258,7 +260,7 @@ body {
 }
 
 .fiction-hero-section-overlay {
-  background: linear-gradient(177deg, #3a3e5a, #987e5ead);
+  background: linear-gradient(177deg, var(--color-navy), color-mix(in srgb, var(--color-sage) 55%, transparent));
 }
 
 .book-writing-section-one,
@@ -535,7 +537,7 @@ body {
 }
 
 .book-publishing-section-one {
-  background: linear-gradient(to right, #3d405bc0, #3d405bc0),
+  background: linear-gradient(to right, color-mix(in srgb, var(--color-navy) 75%, transparent), color-mix(in srgb, var(--color-navy) 75%, transparent)),
     url(../../public/more-services-page-assets/bookpublishing-page-assets/section-one/section-one-bg.webp);
 }
 .book-publishing-section-three {

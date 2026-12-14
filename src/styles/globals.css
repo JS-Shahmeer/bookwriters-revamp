@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
-/* Brand tokens: the "Sunset Bloom" palette. Names are historical —
-   "navy" is the deep plum base, "sage" the warm apricot accent. */
+/* Brand tokens (UI/UX spec): orange #F6851E, dark brown #352024, charcoal #2E2E2E.
+   Token names are historical — "navy" is the dark brown base, "sage", "mustard" and
+   "coral" all resolve to the brand orange. "cream" is the light neutral background. */
 @theme {
   --color-cream: #e6dfda;
-  --color-coral: #df829d;
-  --color-navy: #3d2b2e;
-  --color-sage: #e1a06c;
-  --color-mustard: #c29d9e;
+  --color-coral: #f6851e;
+  --color-navy: #352024;
+  --color-sage: #f6851e;
+  --color-mustard: #f6851e;
+  --color-charcoal: #2e2e2e;
 
   --animate-shake: shake 0.8s ease-in-out infinite;
   --animate-float: float 4s ease-in-out infinite;

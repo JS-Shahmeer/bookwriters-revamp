@@ -29,7 +29,7 @@ export default function ScrollSlideHeading({
       const viewportHeight = window.innerHeight;
       const progress = (viewportHeight - rect.top) / (viewportHeight + rect.height);
       // Keep the drift proportional so lines stay on screen on small viewports.
-      const maxOffset = Math.min(distance, window.innerWidth * 0.06);
+      const maxOffset = Math.min(distance, window.innerWidth * 0.03);
       const offset = (Math.min(1, Math.max(0, progress)) - 0.5) * 2 * maxOffset;
       lineElements.forEach((line, index) => {
         line.style.transform = `translateX(${index % 2 === 0 ? offset : -offset}px)`;

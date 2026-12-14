@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import { ArrowDown } from "lucide-react";
 import useContactForm from "@/lib/useContactForm";
 import LeadFields from "@/components/site/LeadFields";
 import TappingHand from "./TappingHand";
@@ -21,25 +20,24 @@ export default function DiscountSignup({ serviceName }) {
   });
 
   return (
-    <section className="relative py-20">
+    <section className="relative py-14">
       <div className="absolute right-[12%] top-24 hidden md:block">
         <TappingHand />
       </div>
 
       <div className="mx-auto w-[88vw] max-w-5xl text-center">
-        <span className="mx-auto -mt-28 mb-16 flex size-20 animate-float items-center justify-center rounded-full bg-white text-navy shadow-xl">
-          <ArrowDown className="h-9 w-9" />
-        </span>
+        <h2 className="text-4xl leading-tight text-navy md:text-[clamp(2.75rem,6vh,64px)]">
+          Tell Us About <span>Your Manuscript</span>
+        </h2>
+        <p className="mt-4 text-lg text-navy/80">Sign up to get access to our exclusive discounts!</p>
 
-        <h5 className="text-2xl text-navy md:text-[23px]">Sign up to get access to our exclusive discounts!</h5>
-
-        <form onSubmit={handleSubmit} noValidate className="mx-auto mt-12 grid max-w-3xl gap-4 sm:grid-cols-2">
+        <form onSubmit={handleSubmit} noValidate className="mx-auto mt-10 grid max-w-3xl gap-4 sm:grid-cols-2">
           <LeadFields form={form} setField={setField} errors={errors} classes={FIELD_CLASSES} rows={4} />
           <div className="sm:col-span-2">
             <button
               type="submit"
               disabled={loading}
-              className="mt-2 h-[60px] w-full cursor-pointer rounded-[50px] bg-navy px-12 text-white shadow-lg animate-ring-pulse transition hover:bg-sage disabled:opacity-60 poppins-medium sm:w-auto"
+              className="mt-2 h-[60px] w-full cursor-pointer rounded-[50px] bg-sage px-12 text-white shadow-lg animate-ring-pulse transition hover:bg-navy disabled:opacity-60 poppins-medium sm:w-auto"
             >
               {loading ? "Sending..." : "Submit Now"}
             </button>

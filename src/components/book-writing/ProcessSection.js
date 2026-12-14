@@ -16,14 +16,14 @@ export default function ProcessSection({
   steps,
 }) {
   return (
-    <section className="overflow-hidden py-20">
+    <section className="overflow-hidden py-14">
       <div className="mx-auto w-[88vw] max-w-7xl">
         <ScrollSlideHeading
           lines={WHY_CHOOSE_HEADING}
-          className="text-6xl leading-none md:text-8xl xl:text-[100px]"
+          className="text-[2.6rem] leading-[1.15] md:text-7xl xl:text-[clamp(4rem,9vh,96px)]"
         />
 
-        <div className="mt-16 grid items-center gap-12 lg:grid-cols-2">
+        <div className="mt-10 grid items-center gap-12 lg:grid-cols-2">
           <div>
             <p className="uppercase tracking-[0.2em] text-sage poppins-semibold">{leftTagline}</p>
             <h2 className="mt-3 text-4xl leading-tight text-black md:text-5xl">

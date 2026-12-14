@@ -30,7 +30,7 @@ export default function BookWritingPage({
         nextSectionId="about"
         bookCover={hero.bookCover}
         title={
-          <h1 className="text-4xl leading-tight md:text-5xl xl:text-[56px]">
+          <h1 className="text-4xl leading-tight md:text-5xl xl:text-[clamp(2.25rem,4.9vh,56px)]">
             {hero.title} <span className="text-sage">{hero.highlightedText}</span>
           </h1>
         }

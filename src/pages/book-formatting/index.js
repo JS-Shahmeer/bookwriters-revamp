@@ -53,6 +53,7 @@ export default function BookFormattingPage() {
     highlight: " Book Formatting Services ",
     subheading: " to Turn Your Manuscript into a Perfection",
     description: "Your story has been written, and now it’s time to make sure that it looks perfect on the pages. Our book formatting services handle all the details so your manuscript becomes easy to read. We take care of the technical side from page breaks to fonts while you focus on sharing your message.",
+    accent: "Formatting",
     background: "/bookformatting-page-assets/hero-section/hero-bg.webp",
   };
 

@@ -10,9 +10,9 @@ import CtaImage from "../../../public/homepage-assets/section-five/section-five-
 // Bold underlined fields on the page background.
 const FIELD_CLASSES = {
   control:
-    "w-full border-0 border-b-[3px] border-navy bg-transparent py-3 text-xl text-navy outline-none placeholder:text-navy/50 focus:border-sage poppins-bold md:text-2xl",
+    "w-full border-0 border-b-[3px] border-navy bg-transparent py-2 text-lg text-navy outline-none placeholder:text-navy/50 focus:border-sage poppins-bold md:text-xl",
   select:
-    "w-full border-0 border-b-[3px] border-navy bg-transparent py-3 text-xl text-navy outline-none focus:border-sage invalid:text-navy/50 poppins-bold md:text-2xl",
+    "w-full border-0 border-b-[3px] border-navy bg-transparent py-2 text-lg text-navy outline-none focus:border-sage invalid:text-navy/50 poppins-bold md:text-xl",
   error: "mt-1 block text-sm text-red-500",
 };
 
@@ -22,17 +22,17 @@ export default function CtaFormSection({ title, accent, description, service }) 
   });
 
   return (
-    <section id="contact" className="overflow-hidden py-20">
+    <section id="contact" className="overflow-hidden py-14">
       <div className="mx-auto grid w-[88vw] max-w-7xl items-center gap-12 lg:grid-cols-2">
         <div>
-          <h2 className="text-5xl leading-tight text-navy md:text-[70px] poppins-bold">
+          <h2 className="text-5xl leading-tight text-navy md:text-[clamp(3rem,7vh,70px)] poppins-bold">
             {title}
             <br />
-            <span className="text-white [-webkit-text-stroke:1px_black]">{accent}</span>
+            <span className="text-sage">{accent}</span>
           </h2>
-          <p className="mt-6 text-black/75">{description}</p>
+          <p className="mt-4 text-navy/75">{description}</p>
 
-          <form onSubmit={handleSubmit} noValidate className="mt-12 grid gap-x-8 gap-y-8 sm:grid-cols-2">
+          <form onSubmit={handleSubmit} noValidate className="mt-8 grid gap-x-8 gap-y-5 sm:grid-cols-2">
             <LeadFields form={form} setField={setField} errors={errors} classes={FIELD_CLASSES} rows={3} />
             <button
               type="submit"

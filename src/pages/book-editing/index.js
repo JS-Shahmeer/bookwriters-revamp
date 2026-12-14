@@ -53,6 +53,7 @@ export default function BookEditingPage() {
     highlight: " Services USA ",
     subheading: "Free Consultation.",
     description: "Every great book begins with a great idea, but it’s editing that makes it unforgettable. If you have written a manuscript, our talented editors will tighten and promote it for readers and publishers.",
+    accent: "Services",
     background: "/bookediting-page-assets/hero-section/hero-bg.webp",
   };
 

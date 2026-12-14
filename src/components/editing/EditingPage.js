@@ -4,6 +4,7 @@ import { Check } from "lucide-react";
 import { accentLastWords, trimText } from "@/lib/text";
 import SiteLayout from "@/components/site/SiteLayout";
 import ScrollSlideHeading from "@/components/site/ScrollSlideHeading";
+import WorkSection from "@/components/site/WorkSection";
 import TestimonialsSection from "@/components/site/TestimonialsSection";
 import LogoMarquee from "@/components/site/LogoMarquee";
 import FaqSection from "@/components/site/FaqSection";
@@ -54,20 +55,21 @@ export default function EditingPage({
           as="h3"
           lines={expertHeading(expertLine)}
           lineClassName="justify-center"
-          className="text-center text-4xl leading-tight md:text-6xl xl:text-[80px] poppins-bold"
+          className="text-center text-4xl leading-[1.2] md:text-6xl xl:text-[clamp(3rem,7.5vh,80px)]"
         />
       </section>
 
-      <section className="py-[50px]">
-        <Image src={showcaseImage} alt="" className="mx-auto w-[88vw] max-w-4xl object-contain" />
+      <section className="py-10">
+        <Image src={showcaseImage} alt="" className="mx-auto w-[88vw] max-w-4xl rounded-2xl object-contain" />
       </section>
 
-      <section className="overflow-hidden pb-4 pt-24">
+      <section className="overflow-hidden pb-4 pt-16">
         <div className="mx-auto w-[88vw] max-w-7xl">
           <SectionHeader
-            title="Service"
+            eyebrow="Our Service"
+            title="Professional"
+            accent={`${serviceName} Services`}
             subtitle={`Hire Professional ${serviceName} Services`}
-            ghostWord="Service"
           />
           <ZigzagRow
             framed
@@ -86,12 +88,15 @@ export default function EditingPage({
         </div>
       </section>
 
-      <section className="overflow-hidden pb-4 pt-24">
+      <WorkSection cta="Start My Book" />
+
+      <section className="overflow-hidden pb-4 pt-16">
         <div className="mx-auto w-[88vw] max-w-7xl">
           <SectionHeader
-            title={`Our ${serviceName} Services`}
+            eyebrow="Included"
+            title="Our"
+            accent={`${serviceName} Services`}
             subtitle="Here is what you get when you work with Nexell:"
-            ghostWord="Included"
           />
           <ZigzagRow
             badge="Custom Quote"
@@ -120,34 +125,35 @@ export default function EditingPage({
         </div>
       </section>
 
-      <section className="overflow-hidden py-[100px]">
+      <section className="overflow-hidden py-16">
         <div className="mx-auto w-[88vw] max-w-7xl">
           <SectionHeader
-            title="Pricing"
+            eyebrow="Our Pricing"
+            title={serviceName.split(" ").pop()}
+            accent="Packages"
             subtitle="Every manuscript is different, so every quote is tailored to yours. Pick the level of support you need and we’ll price it for your project."
-            ghostWord="Pricing"
           />
           <PricingPlans plans={plans} />
         </div>
       </section>
 
-      <section className="overflow-hidden pb-[100px]">
+      <section className="overflow-hidden pb-16">
         <div className="mx-auto w-[88vw] max-w-7xl">
           <SectionHeader
-            title="Why It Matters"
+            title="Why It"
+            accent="Matters"
             subtitle={`How professional ${serviceName.toLowerCase()} helps your book reach readers.`}
-            ghostWord="Why"
           />
-          <div className="grid items-center gap-8 lg:grid-cols-3">
-            <Image src={WHY_IMAGES[0]} alt="" className="w-full rounded-lg object-cover" />
-            <div className="rounded-lg bg-gray-100 p-[30px]">
+          <div className="grid items-stretch gap-8 lg:grid-cols-3">
+            <Image src={WHY_IMAGES[0]} alt="" className="h-full min-h-72 w-full rounded-2xl object-cover" />
+            <div className="flex flex-col items-start justify-center rounded-2xl bg-cream/60 p-[30px]">
               <h2 className="text-3xl text-navy">{accentLastWords(included.tagline)}</h2>
-              <p className="py-[18px] leading-[2] text-black/80 [&_a]:text-sage [&_a]:underline">
+              <p className="py-[18px] leading-[1.9] text-navy/80 [&_a]:text-sage [&_a]:underline">
                 {included.bottomText}
               </p>
-              <QuoteButton label="Read More" />
+              <QuoteButton label="Read More" arrow className="!bg-navy" />
             </div>
-            <Image src={WHY_IMAGES[1]} alt="" className="w-full rounded-lg object-cover" />
+            <Image src={WHY_IMAGES[1]} alt="" className="h-full min-h-72 w-full rounded-2xl object-cover" />
           </div>
         </div>
       </section>

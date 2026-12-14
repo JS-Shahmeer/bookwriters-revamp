@@ -1,6 +1,5 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
-import { accentLastWords } from "@/lib/text";
 import { QuoteButton } from "@/components/site/Buttons";
 
 // A step becomes active once its top passes this fraction of the viewport height.
@@ -46,7 +45,7 @@ export default function ProcessTimeline({ heading, highlight, intro, steps }) {
       <div className="mx-auto grid w-[88vw] max-w-7xl gap-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
         <div className="lg:sticky lg:top-36 lg:self-start">
           <p className="uppercase tracking-[0.25em] text-sage poppins-semibold">How It Works</p>
-          <h2 className="mt-4 text-4xl leading-tight text-black md:text-5xl">
+          <h2 className="mt-4 text-4xl leading-tight text-navy md:text-[46px] poppins-bold">
             {heading} <span className="text-sage">{highlight}</span>
           </h2>
           <p className="mt-6 text-black/75">{intro}</p>
@@ -80,7 +79,7 @@ export default function ProcessTimeline({ heading, highlight, intro, steps }) {
                     current ? "border-sage bg-white shadow-xl" : "border-transparent bg-white/50"
                   }`}
                 >
-                  <h3 className="text-2xl text-navy">{accentLastWords(step.title)}</h3>
+                  <h3 className="text-2xl text-navy poppins-bold">{step.title}</h3>
                   <p className="mt-2 text-black/75">{step.description}</p>
                 </div>
               </li>

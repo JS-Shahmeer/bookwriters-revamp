@@ -32,9 +32,9 @@ export default function FeatureBento({ image, imageAlt, badge, heading, highligh
           <Image src={image} alt={imageAlt} className="mt-10 w-full max-w-sm animate-float object-contain" />
         </div>
 
-        <div className="flex flex-col justify-between gap-8 rounded-3xl bg-sage p-8 md:p-10 lg:col-span-2">
-          <h2 className="text-4xl leading-tight md:text-5xl">
-            {heading} <span className="text-navy">{highlight}</span>
+        <div className="flex flex-col justify-between gap-8 rounded-3xl bg-cream p-8 md:p-10 lg:col-span-2">
+          <h2 className="text-4xl leading-tight text-navy md:text-[46px] poppins-bold">
+            {heading} <span>{highlight}</span>
           </h2>
           <QuoteButton className="w-fit" />
         </div>

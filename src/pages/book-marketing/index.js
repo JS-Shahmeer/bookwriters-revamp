@@ -72,6 +72,7 @@ export default function BookMarketingPage() {
   ];
 
   const hero = {
+    accents: ["Marketing", "Stand Out Everywhere"],
     eyebrow: "Your Story in the Spotlight",
     title: "Book Marketing Services ",
     highlight: " to Make Your Book Stand Out Everywhere",

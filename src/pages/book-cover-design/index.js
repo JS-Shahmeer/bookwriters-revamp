@@ -72,6 +72,7 @@ export default function BookCoverDesignPage() {
   ];
 
   const hero = {
+    accents: ["Cover", "Best in USA"],
     eyebrow: "Creative Cover Designs",
     title: "Book Cover Design ",
     highlight: " that Draws Your Readers in - Best in USA",

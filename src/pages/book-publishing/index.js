@@ -67,15 +67,15 @@ export default function BookPublishingPage() {
   ];
 
   const hero = {
+    accents: ["Book", "Blindly Trust."],
     eyebrow: "Book Publishing Company",
     title: "Professional",
     highlight: "Book Publishing Services in USA That You Can Blindly Trust.",
     points: [
-      "Entire writing, editing, and publishing support.",
-      "Launch on Amazon, Barnes & Noble, Apple Books & more.",
-      "Genre-suited covers that grab the attention.",
-      "Strategic marketing & distribution plans.",
-      "Complete guidance on self-publishing.",
+      "Complete writing, editing and publishing support",
+      "Publish on Amazon, Barnes & Noble, Apple Books & more",
+      "Genre-focused strategies to attract the right readers",
+      "Marketing and distribution plans for greater reach",
     ],
     background: "/more-services-page-assets/bookpublishing-page-assets/hero-section/4.webp",
   };
@@ -132,6 +132,27 @@ export default function BookPublishingPage() {
     steps,
   };
 
+  // Draft package copy: confirm names and inclusions with the client before launch.
+  const packages = {
+    title: "Our Publishing",
+    subtitle: "Every book is different, so every quote is tailored to yours. Pick the level of support you need and we’ll price it for your project.",
+    plans: [
+      {
+        name: "Essential Publishing",
+        features: ["Manuscript review", "Print and ebook formatting", "Publishing platform setup"],
+      },
+      {
+        name: "Complete Publishing",
+        popular: true,
+        features: ["Everything in Essential", "Editing and proofreading", "Cover design"],
+      },
+      {
+        name: "Publish and Promote",
+        features: ["Everything in Complete", "Wide distribution", "Marketing and promotion"],
+      },
+    ],
+  };
+
   const faq = {
     tag: "FAQ",
     title: "Questions that We ",
@@ -159,6 +180,7 @@ export default function BookPublishingPage() {
       statement={statement}
       feature={feature}
       process={workflow}
+      packages={packages}
       faq={faq}
       contact={contact}
     />

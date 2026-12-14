@@ -7,7 +7,7 @@ import { LiveChatButton, QuoteButton } from "@/components/site/Buttons";
 
 export default function IntroSection({ title, subtitle, description, image }) {
   return (
-    <section id="about" className="py-20">
+    <section id="about" className="py-14">
       <div className="mx-auto w-[88vw] max-w-7xl">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
@@ -26,14 +26,14 @@ export default function IntroSection({ title, subtitle, description, image }) {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-wrap justify-between gap-y-10">
+        <div className="mt-12 flex flex-wrap justify-between gap-y-8">
           {STATS.map((stat, index) => (
             <div
               key={stat.label}
               className="flex w-1/2 animate-float flex-col items-center text-center md:w-auto"
               style={{ animationDelay: `${index * 0.4}s` }}
             >
-              <h5 className="text-4xl text-navy md:text-[46px] poppins-bold">
+              <h5 className="text-4xl text-sage md:text-[46px] poppins-bold">
                 <CountUp value={stat.value} suffix={stat.suffix} />
               </h5>
               <span className="mt-2 text-sm uppercase tracking-wide text-black/70 poppins-medium">

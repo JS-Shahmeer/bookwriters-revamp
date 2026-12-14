@@ -10,22 +10,14 @@ export const OFFER_ROW_IMAGES = [TeamAtWork, HandHoldingEreader];
 export const WHY_IMAGES = [Typewriter, OpenBookWithCoffee];
 
 export const TESTIMONIAL_HEADING = [
+  [{ text: "Here is What Our Satisfied", className: "text-navy" }],
   [
-    { text: "Here is What", className: "text-sage" },
-    { text: "Our Satisfied", className: "text-white [-webkit-text-stroke:1px_black]" },
-  ],
-  [
-    { text: "Clients", className: "text-navy" },
-    { text: "Say", className: "text-gray-400" },
+    { text: "Clients Say", className: "text-navy" },
     { text: "About Us", className: "text-sage", accent: true },
   ],
 ];
 
 export const expertHeading = (expertLine) => [
-  [
-    { text: "We", className: "text-sage" },
-    { text: "Have Experts", className: "text-white [-webkit-text-stroke:1px_black]" },
-    { text: "for", className: "text-sage" },
-  ],
-  [{ text: expertLine, className: "text-navy", accent: true }],
+  [{ text: "We Have Experts for", className: "text-navy" }],
+  [{ text: expertLine, className: "text-sage", accent: true }],
 ];

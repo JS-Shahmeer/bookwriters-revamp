@@ -18,7 +18,7 @@ const index = () => {
 
       <main className="overflow-x-clip">
         <Header />
-        <section className="md:pt-28 pt-24 pb-20 bg-[#091a13] text-white">
+        <section className="md:pt-28 pt-24 pb-20 bg-navy text-white">
           <div className="max-w-4xl mx-auto px-6">
             <h1 className="text-3xl font-bold text-center mb-8">
               {accentLastWords("Terms and Conditions")}

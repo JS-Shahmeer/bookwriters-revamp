@@ -1,23 +1,16 @@
 import React from "react";
-import ScrollSlideHeading from "@/components/site/ScrollSlideHeading";
 
-/** Centered section title with a giant faded word behind it. */
-export default function SectionHeader({ title, subtitle, ghostWord }) {
+/** Centered section title: optional small eyebrow, a heading whose `accent` renders in the orange script, optional subtitle. */
+export default function SectionHeader({ eyebrow, title, accent, subtitle }) {
   return (
-    <div className="relative mb-16 text-center">
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-[34px] left-1/2 -translate-x-1/2 select-none whitespace-nowrap text-6xl uppercase leading-none text-navy/10 md:text-[88px] poppins-bold"
-      >
-        {ghostWord}
-      </span>
-      <ScrollSlideHeading
-        as="h3"
-        lines={[[{ text: title, className: "text-navy", accent: true }]]}
-        lineClassName="justify-center"
-        className="relative z-[1] text-5xl leading-tight md:text-[64px]"
-      />
-      {subtitle && <p className="mx-auto mt-4 w-full text-xl text-navy/80 md:w-4/5">{subtitle}</p>}
+    <div className="mb-12 text-center">
+      {eyebrow && (
+        <p className="text-sm uppercase tracking-[0.35em] text-navy poppins-semibold">{eyebrow}</p>
+      )}
+      <h2 className="mt-2 text-4xl leading-tight text-navy md:text-[clamp(2.5rem,5.4vh,56px)]">
+        {title} {accent && <span>{accent}</span>}
+      </h2>
+      {subtitle && <p className="mx-auto mt-4 w-full text-lg text-navy/80 md:w-4/5">{subtitle}</p>}
     </div>
   );
 }

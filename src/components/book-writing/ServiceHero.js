@@ -6,6 +6,7 @@ import { LiveChatButton, QuoteButton } from "@/components/site/Buttons";
 import BookFan from "./BookFan";
 import ConsultationBadge from "@/components/site/ConsultationBadge";
 import CountUp from "@/components/site/CountUp";
+import TrustedBy from "@/components/site/TrustedBy";
 
 const AUTHORS_STAT = STATS[0];
 
@@ -15,24 +16,25 @@ const AUTHORS_STAT = STATS[0];
  */
 export default function ServiceHero({ title, description, bookCover, nextSectionId }) {
   return (
-    <section className="relative isolate flex min-h-screen items-center overflow-hidden bg-navy pb-28 pt-36 lg:pt-44">
+    <section className="relative isolate flex min-h-screen flex-col overflow-hidden bg-navy pt-28 lg:pt-32">
       <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <div className="absolute -left-40 -top-40 size-[520px] rounded-full bg-sage/25 blur-[120px]" />
-        <div className="absolute -bottom-48 right-0 size-[560px] rounded-full bg-mustard/20 blur-[140px]" />
+        <div className="absolute -left-40 -top-40 size-[520px] rounded-full bg-sage/10 blur-[120px]" />
+        <div className="absolute -bottom-48 right-0 size-[560px] rounded-full bg-sage/10 blur-[140px]" />
         <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.12)_1px,transparent_1px)] bg-[size:28px_28px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
       </div>
 
+      <div className="flex flex-1 items-center pb-4">
       <div className="mx-auto grid w-[90vw] max-w-7xl items-center gap-16 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
         <div className="text-white">
           {title}
-          <p className="mt-6 max-w-xl text-lg text-white/80 [&_a]:text-sage [&_a]:underline">{description}</p>
+          <p className="mt-5 max-w-xl text-lg text-white/80 [&_a]:text-sage [&_a]:underline">{description}</p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-5">
+          <div className="mt-7 flex flex-wrap items-center gap-5">
             <QuoteButton />
             <LiveChatButton />
           </div>
 
-          <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-white/10 pt-8">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-white/10 pt-5">
             <span className="text-xs uppercase tracking-[0.25em] text-white/50 poppins-semibold">
               Award-winning team
             </span>
@@ -70,11 +72,14 @@ export default function ServiceHero({ title, description, bookCover, nextSection
           </div>
         </div>
       </div>
+      </div>
+
+      <TrustedBy />
 
       <a
         href={`#${nextSectionId}`}
         aria-label="Scroll to next section"
-        className="absolute bottom-8 left-1/2 hidden h-11 w-7 -translate-x-1/2 justify-center rounded-full border-2 border-white/40 pt-2 transition-colors hover:border-sage md:flex"
+        className="absolute bottom-32 left-1/2 hidden h-11 w-7 -translate-x-1/2 justify-center rounded-full border-2 border-white/40 pt-2 transition-colors hover:border-sage md:flex"
       >
         <span className="h-2.5 w-1 animate-bounce rounded-full bg-white" />
       </a>

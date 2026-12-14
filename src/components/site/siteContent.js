@@ -27,12 +27,12 @@ export const HERO_BADGES = [
 
 export const WHY_CHOOSE_HEADING = [
   [
-    { text: "Why", className: "text-gray-400" },
+    { text: "Why", className: "text-navy" },
     { text: "Choose", className: "text-sage", accent: true },
   ],
   [
-    { text: "NEXELL", className: "text-black" },
-    { text: "Book Writing?", className: "text-navy", accent: true },
+    { text: "NEXELL", className: "text-navy" },
+    { text: "Book Writing?", className: "text-sage", accent: true },
   ],
 ];
 

@@ -40,9 +40,9 @@ export default function Book3D() {
           <div className="absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-black/40 to-transparent" />
           <Image src={Logo} alt="" className="mt-6 w-32 object-contain sm:w-40" />
           <div>
-            <div className="font-['Playfair_Display',serif] text-3xl leading-tight sm:text-4xl">
+            <div className="font-['Playfair',serif] text-3xl leading-tight sm:text-4xl">
               Your Story,
-              <span className="block font-['Parisienne',cursive] text-sage">Our Words</span>
+              <span className="block font-['Kaushan_Script',cursive] text-sage">Our Words</span>
             </div>
             <div className="mt-4 text-sm uppercase tracking-[0.3em] text-white/70">Nexell</div>
           </div>
@@ -61,8 +61,8 @@ export default function Book3D() {
               </li>
             ))}
           </ol>
-          <div className="text-right font-['Playfair_Display',serif] text-2xl">
-            Your Book <span className="font-['Parisienne',cursive] text-sage">with Us</span>
+          <div className="text-right font-['Playfair',serif] text-2xl">
+            Your Book <span className="font-['Kaushan_Script',cursive] text-sage">with Us</span>
           </div>
           <div className="ml-auto w-28 rounded bg-white p-2">
             <div className="h-10 bg-[repeating-linear-gradient(90deg,#000_0,#000_2px,transparent_2px,transparent_4px,#000_4px,#000_5px,transparent_5px,transparent_8px)]" />

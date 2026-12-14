@@ -53,6 +53,7 @@ export default function ProofreadingPage() {
     highlight: " Proofreading Services USA ",
     subheading: " No Missed Details",
     description: "A single mistake can break focus. At Nexell, we offer honest, detail-driven proofreading so your words read clearly, flow naturally, and reflect your intent without distraction.",
+    accent: "Proofreading",
     background: "/proofreading-page-assets/hero-section/hero-bg.webp",
   };
 

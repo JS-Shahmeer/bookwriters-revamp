@@ -23,7 +23,7 @@ const Hero = () => {
             </p>
           </div>
           {/* Right Side - Form */}
-          <div className="md:w-[40%] bg-[#3d405b9c] backdrop-blur-md md:p-8 p-6 rounded-[40px] w-full">
+          <div className="md:w-[40%] bg-navy/60 backdrop-blur-md md:p-8 p-6 rounded-[40px] w-full">
             <h3 className="text-3xl poppins-semibold text-mustard mb-6">
               Let's Talk <br />
               <span className="text-white">About Your Book</span>

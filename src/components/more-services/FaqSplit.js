@@ -15,7 +15,7 @@ export default function FaqSplit({ tag, title, highlight, description, image, it
           <span className="rounded-full bg-navy px-4 py-1.5 text-xs uppercase tracking-[0.25em] text-white poppins-semibold">
             {tag}
           </span>
-          <h2 className="mt-6 text-4xl leading-tight text-black md:text-5xl">
+          <h2 className="mt-6 text-4xl leading-tight text-navy md:text-[46px] poppins-bold">
             {title} <span className="text-sage">{highlight}</span>
           </h2>
           <p className="mt-6 text-black/75">{description}</p>
