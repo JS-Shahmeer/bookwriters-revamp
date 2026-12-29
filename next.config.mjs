@@ -1,13 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
- reactStrictMode: true,
-  output: "export", // Ensure this is part of the main config object
-  eslint: {
-    // Disable ESLint during builds if desired
-    ignoreDuringBuilds: true,
-  },
+  reactStrictMode: true,
+  output: "export", // Static export (HTML written to /out)
   images: {
-    // Disable strict optimization checks for images
+    // Required for static export: no image optimization server
     unoptimized: true,
   },
 };
