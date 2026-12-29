@@ -26,7 +26,7 @@ import ServiceMarketing from "../../../public/more-services-page-assets/bookmark
 import ServiceEbookMarketing from "../../../public/more-services-page-assets/ebookmarketing-page-assets/illustrations/marketing-intro-set.webp";
 import ServiceEbookCover from "../../../public/more-services-page-assets/ebookcoverdesign-page-assets/illustrations/cover-intro-set.webp";
 
-import Amazon from "../../../public/homepage-assets/section-two/amazon.png";
+import Amazon from "../../../public/homepage-assets/section-two/amazon-kindle.png";
 import IBookstore from "../../../public/homepage-assets/section-two/ibookstore.png";
 import Kobo from "../../../public/homepage-assets/section-two/kobo.png";
 import PlayStore from "../../../public/homepage-assets/section-two/playstore.png";
@@ -98,7 +98,7 @@ export const SERVICE_SAMPLES = [
 ];
 
 export const PLATFORM_LOGOS = [
-  { src: Amazon, alt: "Amazon" },
+  { src: Amazon, alt: "Amazon Kindle" },
   { src: IBookstore, alt: "Apple Books" },
   { src: Kobo, alt: "Kobo" },
   { src: PlayStore, alt: "Google Play Books" },

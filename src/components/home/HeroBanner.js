@@ -63,7 +63,7 @@ export default function HeroBanner() {
             </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-[30px]">
-              <QuoteButton arrow />
+              <QuoteButton label="Start My Project" arrow />
               <LiveChatButton icon />
             </div>
           </div>

@@ -54,7 +54,7 @@ export default function FaqSplit({ tag, title, highlight, description, items, ct
                         isOpen ? "rotate-45 bg-sage text-white" : "bg-navy/5 text-navy"
                       }`}
                     >
-                      <Plus className="h-5 w-5" />
+                      <Plus className={`h-5 w-5 ${isOpen ? "text-white" : ""}`} />
                     </span>
                   </button>
                 </h3>

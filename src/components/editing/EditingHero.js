@@ -16,7 +16,7 @@ export default function EditingHero({ heading, highlight, accent, description })
   return (
     <>
       <section
-        className="relative isolate flex min-h-[80vh] items-start justify-center bg-navy bg-cover bg-bottom pb-24 pt-28 lg:pt-32"
+        className="relative isolate flex min-h-[80vh] items-center justify-center bg-navy bg-cover bg-bottom pb-12 pt-28"
         style={{ backgroundImage: `url(${HERO_BACKGROUND})` }}
       >
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy/85 via-navy/70 to-navy/45" />
@@ -31,7 +31,7 @@ export default function EditingHero({ heading, highlight, accent, description })
           </h2>
           <p className="mx-auto mt-4 max-w-3xl text-base text-white/90">{description}</p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
-            <QuoteButton label="Get a Free Quote" arrow />
+            <QuoteButton label="Start My Project" arrow />
             <LiveChatButton icon />
           </div>
         </div>

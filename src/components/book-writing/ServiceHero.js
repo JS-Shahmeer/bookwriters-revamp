@@ -4,7 +4,6 @@ import { BookOpenCheck } from "lucide-react";
 import { HERO_BADGES, STATS } from "@/components/site/siteContent";
 import { LiveChatButton, QuoteButton } from "@/components/site/Buttons";
 import BookFan from "./BookFan";
-import ConsultationBadge from "@/components/site/ConsultationBadge";
 import CountUp from "@/components/site/CountUp";
 import TrustedBy from "@/components/site/TrustedBy";
 
@@ -12,7 +11,7 @@ const AUTHORS_STAT = STATS[0];
 
 /**
  * Banner for the Book Writing service pages: headline/description slot, CTAs and award badges on the left,
- * a fanned book stack with a stat card and consultation badge on the right.
+ * a fanned book stack with a stat card on the right.
  */
 export default function ServiceHero({ title, description, bookCover, image, nextSectionId }) {
   return (
@@ -30,7 +29,7 @@ export default function ServiceHero({ title, description, bookCover, image, next
           <p className="mt-5 max-w-xl text-lg text-white/80 [&_a]:text-sage [&_a]:underline">{description}</p>
 
           <div className="mt-7 flex flex-wrap items-center gap-5">
-            <QuoteButton />
+            <QuoteButton label="Start My Project" />
             <LiveChatButton />
           </div>
 
@@ -74,10 +73,6 @@ export default function ServiceHero({ title, description, bookCover, image, next
               </span>
               <span className="text-xs text-black/60 poppins-medium">{AUTHORS_STAT.label}</span>
             </span>
-          </div>
-
-          <div className={`absolute right-0 z-20 hidden sm:block ${image ? "-top-28" : "-top-4"}`}>
-            <ConsultationBadge />
           </div>
         </div>
       </div>

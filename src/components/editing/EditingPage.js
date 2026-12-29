@@ -139,7 +139,7 @@ export default function EditingPage({
               <p className="py-[18px] leading-[1.9] text-navy/80 [&_a]:text-sage [&_a]:underline">
                 {included.bottomText}
               </p>
-              <QuoteButton label="Read More" arrow />
+              <QuoteButton label="Know More" arrow />
             </div>
             <Image src={WHY_IMAGES[1]} alt="" className="h-full min-h-72 w-full rounded-2xl object-cover" />
           </div>

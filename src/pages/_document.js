@@ -4,6 +4,8 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
+        {/* Keep the whole site out of search engines. Remove this line to allow indexing. */}
+        <meta name="robots" content="noindex, nofollow" />
         {/* Brand fonts: Playfair (headings), Dancing Script (script accent), Lora (paragraphs), Poppins (UI) */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

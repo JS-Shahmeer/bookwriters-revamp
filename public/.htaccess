@@ -1,0 +1,7 @@
+# Serve /book-editing from book-editing.html
+Options -MultiViews
+RewriteEngine On
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+ErrorDocument 404 /404.html

@@ -10,8 +10,6 @@ import CursorBall from "./CursorBall";
 import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
 
-const ROBOTS = "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1";
-
 export default function SiteLayout({ title, description, children }) {
   const { pathname } = useRouter();
   const keywords = keywordsFor(pathname);
@@ -22,7 +20,6 @@ export default function SiteLayout({ title, description, children }) {
         <title>{title}</title>
         <meta name="description" content={description} />
         {keywords && <meta name="keywords" content={keywords} />}
-        <meta name="robots" content={ROBOTS} />
         {/* Same keys as the site-wide defaults in _app.js, so these replace them. */}
         <meta key="og:title" property="og:title" content={title} />
         <meta key="og:description" property="og:description" content={description} />

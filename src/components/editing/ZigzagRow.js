@@ -16,7 +16,7 @@ export default function ZigzagRow({
   reverse = false,
   framed = false,
   art = false,
-  ctaLabel = "Read More",
+  ctaLabel = "Know More",
   children,
 }) {
   return (

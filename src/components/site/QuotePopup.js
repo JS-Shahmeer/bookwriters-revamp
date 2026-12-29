@@ -71,7 +71,7 @@ function QuotePopup({ isOpen, onClose }) {
         aria-modal="true"
         aria-labelledby="quote-popup-title"
         onClick={(event) => event.stopPropagation()}
-        className={`relative flex w-full max-w-[700px] overflow-hidden rounded-[15px] bg-white shadow-2xl transition-all duration-700 ease-out ${
+        className={`relative flex max-h-[calc(100dvh-3rem)] w-full max-w-[700px] overflow-y-auto overflow-x-hidden rounded-[15px] bg-white shadow-2xl transition-all duration-700 ease-out ${
           isOpen ? "translate-y-0 opacity-100" : "translate-y-full opacity-0"
         }`}
       >
@@ -83,7 +83,7 @@ function QuotePopup({ isOpen, onClose }) {
           <Image src={PopupBook} alt="" className="w-full animate-float" />
         </div>
 
-        <div className="flex-1 p-[30px]">
+        <div className="flex-1 p-[30px] pt-16 md:pt-[30px]">
           <button
             type="button"
             onClick={onClose}

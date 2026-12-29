@@ -1,6 +1,4 @@
 export const EMAIL = "info@inkspirepublisher.com";
-// Every contact/quote form submission is addressed to this inbox.
-export const FORM_RECIPIENT = "contact@inkspirepublisher.com";
 
 export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/inkspirepublisher/",

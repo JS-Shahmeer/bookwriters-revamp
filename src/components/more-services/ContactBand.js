@@ -4,18 +4,18 @@ import ContactForm from "@/components/ContactForm";
 import { EMAIL } from "@/lib/navigation";
 
 const chipClass =
-  "inline-flex items-center gap-3 rounded-full border border-white/20 px-5 py-3 text-white transition hover:border-sage hover:text-sage poppins-medium";
+  "inline-flex max-w-full items-center gap-3 break-all rounded-full border border-white/20 px-4 py-3 sm:px-5 text-white transition hover:border-sage hover:text-sage poppins-medium";
 
 export default function ContactBand({ title, highlight, description, note, service }) {
   return (
     <section className="px-[4vw] py-24">
-      <div className="relative isolate mx-auto grid max-w-7xl gap-12 overflow-hidden rounded-[40px] bg-navy px-8 py-14 md:px-14 lg:grid-cols-2">
+      <div className="relative isolate mx-auto grid max-w-7xl grid-cols-1 gap-12 overflow-hidden rounded-[40px] bg-navy px-5 py-14 sm:px-8 md:px-14 lg:grid-cols-2">
         <div aria-hidden="true" className="absolute -right-24 -top-24 -z-10 size-80 rounded-full bg-sage/30 blur-3xl" />
         <div aria-hidden="true" className="absolute -bottom-40 -left-20 -z-10 size-96 rounded-full border border-white/10" />
 
         <div className="flex flex-col justify-center text-white">
           <p className="uppercase tracking-[0.25em] text-mustard poppins-semibold">Get in Touch</p>
-          <h2 className="mt-4 text-4xl leading-tight md:text-[46px] poppins-bold">
+          <h2 className="mt-4 text-3xl leading-tight sm:text-4xl md:text-[46px] poppins-bold">
             {title} <span className="text-mustard">{highlight}</span>
           </h2>
           <p className="mt-6 text-white/80">{description}</p>

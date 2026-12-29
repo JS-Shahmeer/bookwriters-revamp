@@ -1,9 +1,10 @@
 "use client";
 import { useState } from "react";
 import Swal from "sweetalert2";
-import { FORM_RECIPIENT, matchServiceOption } from "./navigation";
+import { matchServiceOption } from "./navigation";
 
-const CONTACT_ENDPOINT = "https://api.inkspirepublisher.com/api/contact";
+// Served by public/api/contact.php (Hostinger SMTP). PHP does not run under `next dev`.
+const CONTACT_ENDPOINT = "/api/contact.php";
 
 const EMPTY_FORM = { name: "", email: "", phone: "", service: "", message: "" };
 
@@ -50,7 +51,7 @@ export default function useContactForm({ defaults = {}, onSuccess } = {}) {
       const response = await fetch(CONTACT_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, to: FORM_RECIPIENT }),
+        body: JSON.stringify(form),
       });
       if (!response.ok) throw new Error(`Request failed with status ${response.status}`);
 

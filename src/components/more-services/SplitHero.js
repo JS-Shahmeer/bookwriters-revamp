@@ -51,7 +51,7 @@ export default function SplitHero({ title, highlight, accents = [], points, serv
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <QuoteButton arrow />
+            <QuoteButton label="Start My Project" arrow />
             <LiveChatButton icon />
           </div>
         </div>
