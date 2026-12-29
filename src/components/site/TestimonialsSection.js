@@ -1,11 +1,11 @@
 import React from "react";
 import { Quote, Star } from "lucide-react";
 import Carousel from "./Carousel";
-import ScrollSlideHeading from "./ScrollSlideHeading";
+import InlineHeading from "./InlineHeading";
 import { QuoteButton } from "./Buttons";
 
 const DEFAULT_HEADING = [
-  [{ text: "Hear it", className: "text-white [-webkit-text-stroke:2px_black]" }],
+  [{ text: "Hear it", className: "text-navy" }],
   [
     { text: "from", className: "text-navy" },
     { text: "Our Clients", className: "text-sage", accent: true },
@@ -22,24 +22,21 @@ const initials = (name) =>
 /** @param {{ testimonials: { name: string, location?: string, text: string }[], headingLines?: object[][], cta?: string }} props */
 export default function TestimonialsSection({ testimonials, headingLines = DEFAULT_HEADING, cta }) {
   return (
-    <section className="overflow-hidden bg-cream/60 pb-28 pt-20">
+    <section className="overflow-hidden bg-cream/60 py-14">
       <div className="mx-auto w-[92vw]">
-        <p className="text-center text-xl uppercase tracking-[0.3em] text-sage poppins-semibold">
+        <p className="text-center text-lg uppercase tracking-[0.3em] text-sage poppins-semibold">
           Our Reviews
         </p>
-        <ScrollSlideHeading
+        <InlineHeading
           as="h3"
-          lines={headingLines}
-          lineClassName="justify-center"
-          className="mt-4 text-center text-6xl leading-none md:text-7xl xl:text-[90px] poppins-bold"
-        />
+          lines={headingLines} className="mt-2 justify-center text-center text-4xl leading-tight md:text-5xl xl:text-[clamp(2.5rem,3.6vw,62px)] poppins-bold" />
 
-        <div className="mt-20">
+        <div className="mt-8">
           <Carousel>
             {testimonials.map((testimonial) => (
               <figure
                 key={testimonial.name}
-                className="group relative flex h-full min-h-[400px] flex-col rounded-2xl border border-gray-300 bg-white p-8 transition-colors duration-300 hover:bg-sage"
+                className="group relative flex h-full min-h-[34vh] flex-col rounded-2xl border border-gray-300 bg-white p-8 transition-colors duration-300 hover:bg-sage"
               >
                 <figcaption className="flex items-center gap-4">
                   <span className="flex size-16 shrink-0 items-center justify-center rounded-full bg-navy text-xl text-white poppins-bold">
@@ -56,7 +53,7 @@ export default function TestimonialsSection({ testimonials, headingLines = DEFAU
                     )}
                     <div className="mt-1 flex gap-0.5" aria-label="5 out of 5 stars">
                       {Array.from({ length: 5 }, (_, index) => (
-                        <Star key={index} className="h-4 w-4 fill-[#ffd832] text-[#ffd832]" />
+                        <Star key={index} className="h-4 w-4 fill-sage text-sage" />
                       ))}
                     </div>
                   </div>
@@ -71,7 +68,7 @@ export default function TestimonialsSection({ testimonials, headingLines = DEFAU
         </div>
 
         {cta && (
-          <div className="mt-14 text-center">
+          <div className="mt-16 text-center">
             <QuoteButton label={cta} />
           </div>
         )}

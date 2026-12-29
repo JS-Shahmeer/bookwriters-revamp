@@ -4,12 +4,10 @@ import Head from "next/head";
 import Script from "next/script";
 import { useRouter } from "next/router";
 import { useEffect } from "react";
+import { pageUrl, SHARE_IMAGE, SITE_NAME } from "@/lib/seo";
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-
-  // Your main domain:
-  const DOMAIN = "https://www.nexellbookwriting.com";
 
   useEffect(() => {
     const handleRouteChange = () => {
@@ -108,28 +106,31 @@ export default function App({ Component, pageProps }) {
           }}
         />
 
-        {/* Global Open Graph Image */}
-        <meta
-          property="og:image"
-          content="https://nexellbookwriting.com/_next/static/media/white.b7031d31.png"
-        />
+        {/* Social sharing. SiteLayout overrides the title and description per page. */}
+        <meta property="og:image" content={SHARE_IMAGE} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:type" content="image/png" />
-
-        {/* Optional global OG meta */}
-        <meta property="og:title" content="Nexell Book Writing" />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta key="og:title" property="og:title" content={SITE_NAME} />
         <meta
+          key="og:description"
           property="og:description"
-          content="Professional Book Writing, Editing & Publishing Services."
+          content="Book writing, ghostwriting, editing and publishing services for authors."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Nexell Book Writing" />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:image:alt" content="Inkspire Publisher: book writing, editing, publishing and marketing for authors" />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:url" content={pageUrl(router.asPath)} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={SHARE_IMAGE} />
+        <meta name="twitter:image:alt" content="Inkspire Publisher: book writing, editing, publishing and marketing for authors" />
+        <meta name="author" content={SITE_NAME} />
+        <meta name="theme-color" content="#352024" />
+        <meta name="geo.region" content="US" />
+        <meta httpEquiv="content-language" content="en-US" />
 
-        <link
-          rel="canonical"
-          href={`${DOMAIN}${router.asPath === "/" ? "" : router.asPath}`}
-        />
+        <link rel="canonical" href={pageUrl(router.asPath)} />
 
         {/* META PIXEL NOSCRIPT FALLBACK START */}
         <noscript>

@@ -1,7 +1,7 @@
 import StudioServicePage from "@/components/more-services/StudioServicePage";
-import FeatureImage from "../../../public/more-services-page-assets/bookcoverdesign-page-assets/section-two/8.webp";
-import StatementImage from "../../../public/more-services-page-assets/bookcoverdesign-page-assets/section-two/section-two-left-img.webp";
-import FaqImage from "../../../public/ghostwriting-page-assets/faq-section/faq-book.webp";
+import IntroSet from "../../../public/more-services-page-assets/bookcoverdesign-page-assets/illustrations/book-cover-intro-set.webp";
+import ThreeSteps from "../../../public/more-services-page-assets/bookcoverdesign-page-assets/illustrations/book-cover-three-steps.webp";
+import ConceptDesk from "../../../public/more-services-page-assets/bookcoverdesign-page-assets/illustrations/book-cover-concept-desk.webp";
 import Link from "next/link";
 
 export default function BookCoverDesignPage() {
@@ -10,7 +10,7 @@ export default function BookCoverDesignPage() {
       number: "01",
       title: "Story & Style Talk",
       description:
-        "We learn about your book’s plot, tone, and target audience before we start brainstorming the ideas.",
+        "We learn about your book’s plot, tone and readers before we start on ideas.",
     },
     {
       number: "02",
@@ -22,7 +22,7 @@ export default function BookCoverDesignPage() {
       number: "03",
       title: "Detailed Design",
       description:
-        "Our designers filter out the chosen concept by adding colors, textures, and typography.",
+        "Our designers develop your chosen concept with color, texture and typography.",
     },
     {
       number: "04",
@@ -42,44 +42,45 @@ export default function BookCoverDesignPage() {
     {
       question: "What makes a good book cover design?",
       answer:
-        "A good cover grabs attention and reflects the book’s mood and genre. It should be clear, eye-catching, and give readers a sense of the story inside.",
+        "A good cover grabs attention and reflects the book’s mood and genre. It should be clear, striking and hint at the story inside.",
     },
     {
       question: "How long does it take to design a book cover?",
       answer:
-        "Most covers take about 2–3 weeks from concept to final files. This allows time for feedback and revisions to get everything just right.",
+        "Most covers take about 2 to 3 weeks from concept to final files, including time for feedback and revisions.",
     },
     {
       question: "Can I use photos or images I already own for my cover?",
       answer:
-        "Yes, if you have the rights to those images, we can incorporate them into your cover design. Just share them with us, and we’ll build around your vision.",
+        "Yes, if you have the rights to them. Share your images, and we will design around them.",
     },
     {
       question: "Should I design my own book cover?",
       answer:
-        "Unless you have design experience, it’s best to work with professionals who know what sells books. A well-designed cover can make a huge difference in attracting readers.",
+        "Unless you have design experience, it is usually best to work with professionals who understand what sells books. A well-designed cover helps attract readers.",
     },
     {
       question: "How much does a professional book cover design cost?",
       answer:
-        "Prices vary depending on complexity, but investing in quality design often pays off in better sales and reader interest. We offer options to fit different budgets.",
+        "Prices vary with complexity. Tell us about your project and we will give you a quote that fits your budget.",
     },
     {
       question: "Will I get the rights to my book cover?",
       answer:
-        "Absolutely! Once the project is finished and paid for, the cover design is yours to use however you like.",
+        "Yes. Once the project is finished and paid for, the cover design is yours to use.",
     },
   ];
 
   const hero = {
+    accents: ["Cover", "Your Genre"],
     eyebrow: "Creative Cover Designs",
     title: "Book Cover Design ",
-    highlight: " that Draws Your Readers in - Best in USA",
+    highlight: " That Draws Readers In, Made for Your Genre",
     points: [
-      "Covers that are made to be picked up.",
-      "Eye-catching art through thoughtful typography.",
-      "Fits your genre and reflects your story.",
-      "Printed and digital-ready designs.",
+      "Covers that readers want to pick up.",
+      "Eye-catching art and thoughtful typography.",
+      "A look that fits your genre and story.",
+      "Files ready for print and digital.",
       "Designers who listen to you first.",
       "Full guidance from sketch to final file.",
     ],
@@ -87,47 +88,41 @@ export default function BookCoverDesignPage() {
   };
 
   const statement = {
-    image: StatementImage,
-    imageAlt: "Custom book cover design shown on a stack of hardcover books",
+    image: IntroSet,
+    wideImage: true,
+    imageAlt: "Book covers beside a design tablet, a stylus and colour swatches",
     cta: "Design My Cover",
-    badge: "Got a brilliant idea but no time to pen it down? We've got your back.",
-    heading: "Custom Book Cover Design for the Book You Have Poured Your Heart into. Your Decisions - Our Creativity",
-    subheading: "The first thing readers see is your cover, and we are here to make it count.",
-    body: `You can have the most beautiful writing in the world, but if your cover doesn’t grab the attention, then readers may never open the first page. That is why our book cover design approach starts with understanding your story, your audience, and the sentiment you want your book to convey. We don’t pull templates from a shelf. We sketch, brainstorm, and purify until your cover feels like an extension of your words. Our book cover design services make sure your book stands out for all the right reasons, whether you are after bold and modern or soft and timeless. `,
+    badge: "Finished the manuscript but stuck on the cover? We’ve got your back.",
+    heading: "Custom Book Cover Design for the Book You Poured Your Heart Into. Your Decisions, Our Creativity",
+    subheading: "Your cover is the first thing readers see, so we help you make it count.",
+    body: `Your writing can be beautiful, but if the cover does not catch the eye, readers may never open the first page. Our book cover designers start with your story, your audience and the feeling you want to convey. We don’t pull templates off a shelf. We sketch, brainstorm and refine until the cover feels like an extension of your words, whether you want bold and modern or soft and timeless. `,
   };
 
   const feature = {
-    image: FeatureImage,
-    imageAlt: "book cover design",
+    image: ConceptDesk,
+    wideImage: true,
+    imageAlt: "Book cover design",
     badge: "Creativity that Stands Out",
     heading: "Professional Book Cover Design",
     highlight: " for Every Genre",
     paragraphs: [
-      "Every book is different, so your cover should be too. Our custom book cover design approach means no stock artwork that has been used a hundred times before. We combine original imagery, hand-picked fonts, and colors that work in balance with your theme.",
+      "Every book is different, so your cover should be too. Our custom book cover design avoids overused stock artwork. We combine imagery, carefully chosen fonts and colors that work with your theme.",
       <>
         From romance to thrillers,{" "}
         <Link href="/memoir-writing"> memoirs to </Link>{" "}
-        <Link href="/business-book-writing"> business guides, </Link> we
-        have created designs that match the mood of the book and also the
-        tastes of its readers. You will get a cover that looks just as
-        good on a bookstore shelf as it does on an{" "}
-        <Link href="/ebook-writing-services"> ebook </Link> screen because we
-        handle both print and digital formats.
+        <Link href="/business-book-writing"> business guides, </Link> we design covers that match the mood of the book and the tastes of its readers. Your cover will look as good on a bookstore shelf as it does on an{" "}
+        <Link href="/ebook-writing-services"> ebook </Link> screen, because we prepare both print and digital formats.
       </>,
       <>
-        <Link href="/ebook-cover-design"> Your cover </Link> definitely will stand out and
-        grab attention, whether someone is scrolling through an online
-        bookstore or browsing on their tablet. After all, these days a
-        book needs to look fantastic everywhere readers might find it,
-        from physical shelves to tiny phone displays.
+        <Link href="/ebook-cover-design"> Your cover </Link> should stand out whether someone is scrolling an online bookstore or browsing on a tablet. A book needs to look good everywhere readers find it, from store shelves to small phone screens.
       </>,
     ],
   };
 
   const workflow = {
-    heading: "Why Choose Nexell for Your",
+    heading: "Why Choose Inkspire for Your",
     highlight: "Book Cover Design?",
-    intro: "Our team analyzes what works in your genre so your cover attracts the right readers at a glance. Then we add in details that make it truly yours. That is how we deliver some of the best book cover design services in the USA.",
+    intro: "We look at what works in your genre so your cover appeals to the right readers at a glance. Then we add the details that make it yours.",
     steps,
   };
 
@@ -135,28 +130,33 @@ export default function BookCoverDesignPage() {
     tag: "FAQ",
     title: "Questions that We ",
     highlight: " Hear from Authors",
-    description: "If this is your first book, then definitely the process can feel overwhelming. Here is what other writers ask before they start working with us. We have already answered them, so you don’t have to make extra effort. ",
-    image: FaqImage,
+    description: "If this is your first book, the process can feel like a lot. Here are the questions authors ask us most about cover design. ",
     items: faqItems,
   };
 
   const contact = {
     title: "Let’s Make Your",
     highlight: " Book Cover Unforgettable",
-    description: "Your cover is more than just an image. It’s the doorway to your story. Let us create a book cover design for you that sparks curiosity and invites readers in.",
-    note: "We will create a cover for your book that stands out and stays memorable long after the first glance.",
+    description: "Your cover is more than an image. It is the doorway to your story. Let us design one that sparks curiosity and invites readers in.",
+    note: "We will create a cover that stands out and stays in readers’ minds.",
   };
 
   return (
     <StudioServicePage
       service="Book Cover Design"
       meta={{
-        title: "Book Cover Design Services USA | Nexell Book Writing",
-        description: "Readers do judge a book by its cover. Our designers create eye-catching, genre-perfect covers that stop the scroll and drive sales. Get your custom cover design today.",
+        title: "Book Cover Design Services USA | Custom Book Covers",
+        description: "Custom book cover design for every genre. Original concepts, clear typography and print and ebook files that help your book stand out.",
       }}
       hero={hero}
       statement={statement}
       feature={feature}
+      whyImage={ThreeSteps}
+      why={{
+        title: "Designed Around",
+        accent: "Your Story",
+        text: "A cover has a split second to say what a book is about. Our designers learn your genre, tone and audience first, then build concepts you can compare, question and refine until one feels right.",
+      }}
       process={workflow}
       faq={faq}
       contact={contact}

@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import Logo from "../../../public/demo-logo/white.svg";
+import Logo from "../../../public/logo/inkspire-stacked-light.png";
 import { WORK_SAMPLES } from "@/components/site/siteContent";
 
 const SIDE_COVER =
@@ -24,12 +24,12 @@ export default function BookFan({ cover }) {
       <div className="absolute left-1/2 top-1/2 z-10 flex aspect-[3/4] w-[180px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-between overflow-hidden rounded-l-sm rounded-r-xl bg-gradient-to-br from-navy to-[color-mix(in_srgb,var(--color-navy)_55%,black)] px-5 py-7 text-center text-white shadow-[0_30px_60px_-15px_rgba(0,0,0,0.6)] transition-transform duration-700 ease-out group-hover:-translate-y-[56%] sm:w-[235px]">
         <span className="absolute inset-y-0 left-0 w-4 bg-gradient-to-r from-black/45 to-transparent" />
         <span className="absolute inset-3 rounded-md border border-mustard/40" />
-        <Image src={Logo} alt="" className="relative w-24 object-contain sm:w-28" />
-        <div className="relative font-['Playfair_Display',serif] text-xl leading-tight sm:text-2xl">
+        <Image src={Logo} alt="" className="relative w-28 object-contain sm:w-32" />
+        <div className="relative font-['Playfair',serif] text-xl leading-tight sm:text-2xl">
           {cover.title}
-          <span className="block font-['Parisienne',cursive] text-2xl text-sage sm:text-3xl">{cover.accent}</span>
+          <span className="block font-['Dancing_Script',cursive] font-semibold text-2xl text-sage sm:text-3xl">{cover.accent}</span>
         </div>
-        <span className="relative text-[10px] uppercase tracking-[0.3em] text-white/60">Nexell Book Writing</span>
+        <span className="relative text-[10px] uppercase tracking-[0.3em] text-white/60">Inkspire Publisher</span>
       </div>
     </div>
   );

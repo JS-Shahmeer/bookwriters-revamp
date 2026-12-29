@@ -10,13 +10,12 @@ import AboutSection from "@/components/home/AboutSection";
 import WhyChooseSection from "@/components/home/WhyChooseSection";
 import ServicesSection from "@/components/home/ServicesSection";
 import { FAQS, TESTIMONIALS } from "@/components/home/homeContent";
-import FaqImage from "../../public/homepage-assets/section-four/section-four-right---.png";
 
 export default function HomePage() {
   return (
     <SiteLayout
-      title="Nexell Book Writing | Ghostwriting & Publishing Services USA"
-      description="From idea to published book Nexell's expert ghostwriters capture your voice across fiction, memoir, business & more. Free consultation. 250+ authors served across the USA."
+      title="Book Writing & Ghostwriting Services USA | Inkspire"
+      description="Inkspire offers book writing services, ghostwriting, editing, publishing and marketing for authors across the USA. Hire a ghostwriter. Free consultation."
     >
       <HeroBanner />
       <AboutSection />
@@ -27,15 +26,12 @@ export default function HomePage() {
       <LogoMarquee />
       <FaqSection
         faqs={FAQS}
-        image={FaqImage}
-        imageAlt="Open book showing a finished chapter layout"
-        imageClassName="[mask-image:radial-gradient(ellipse_at_center,black_45%,transparent_72%)]"
         cta="Still Have Questions? Ask Us"
       />
       <CtaFormSection
         title="Let’s Start a"
         accent="Conversation!"
-        description="Tell us a little about your book idea and our team will reach out to plan the next steps with you."
+        description="Tell us a little about your book idea, and our team will get in touch to plan the next steps with you."
       />
     </SiteLayout>
   );

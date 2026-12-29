@@ -17,7 +17,7 @@ const faqData = [
       "You can be as involved as you wish, from sharing basic ideas to reviewing chapters and giving feedback throughout. We always keep our clients in the loop.",
   },
   {
-    question: "Why choose Nexell Ghostwriting for your project?",
+    question: "Why choose Inkspire Ghostwriting for your project?",
     answer:
       "We deliver professional ghostwriting services USA with dedication to your voice and vision to make sure your story succeeds.",
   },

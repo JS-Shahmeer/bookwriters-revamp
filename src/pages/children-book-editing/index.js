@@ -1,7 +1,8 @@
 import EditingPage from "@/components/editing/EditingPage";
-import ShowcaseImage from "../../../public/more-services-page-assets/ebookcoverdesign-page-assets/section-one/section-one-bg.webp";
-import FaqImage from "../../../public/childrenbookediting-page-assets/section-four/21.webp";
 import Link from "next/link";
+import ThreeSteps from "../../../public/childrenbookediting-page-assets/illustrations/children-editing-three-steps.webp";
+import EditingDesk from "../../../public/childrenbookediting-page-assets/illustrations/children-editing-desk.webp";
+import FormBooks from "../../../public/childrenbookediting-page-assets/illustrations/children-editing-form-books.webp";
 
 export default function ChildrenBookEditingPage() {
   const faqs = [
@@ -28,7 +29,7 @@ export default function ChildrenBookEditingPage() {
     {
       question: "Is my manuscript safe?",
       answer:
-        "Absolutely. We treat your work as confidential and respect your privacy at every stage.",
+        "Yes. We treat your work as confidential and respect your privacy at every stage.",
     },
   ];
 
@@ -38,21 +39,22 @@ export default function ChildrenBookEditingPage() {
       name: "Sarah Jenkins",
     },
     {
-      text: "Working with Nexell was a great experience. They gave clear feedback and always answered my questions quickly. I felt supported every step of the way, and my book improved in ways I did not expect.",
+      text: "Working with Inkspire was a great experience. They gave clear feedback and always answered my questions quickly. I felt supported every step of the way, and my book improved in ways I did not expect.",
       name: "David Martinez",
     },
     {
-      text: "The editor's attention to detail made a big difference. Nexell fixed issues I had missed and offered suggestions that made my story more engaging. I would recommend their services to other children's book writers.",
+      text: "The editor's attention to detail made a big difference. Inkspire fixed issues I had missed and offered suggestions that made my story more engaging. I would recommend their services to other children's book writers.",
       name: "Emily Thompson",
     },
   ];
 
   const hero = {
-    tagline: "Imaginative Stories for the Young Minds",
+    tagline: "Imaginative Stories for Young Minds",
     heading: "",
-    highlight: " Children's Book Editing Service USA ",
+    highlight: " Children's Book Editing Services USA ",
     subheading: " Expert Editors for Kids’ Books",
-    description: "You have poured your heart into writing a children’s book. Now it’s time to fine-tune every sentence, catch overlooked mistakes, and make sure that your story connects with young minds. That’s where we come in with experience and thoughtful editors who know what makes a kids’ book truly work.",
+    description: "You have put your heart into writing a children’s book. Now it is time to refine each sentence, catch overlooked mistakes and make sure your story connects with young readers. Our editors know what helps a kids’ book work.",
+    accent: "Editing",
     background: "/childrenbookediting-page-assets/hero-section/hero-bg.webp",
   };
 
@@ -60,25 +62,21 @@ export default function ChildrenBookEditingPage() {
     title: "Trusted",
     highlight: " Children's Book Editor ",
     paragraphs: [
-      "Our team has years of experience in working with children’s literature, from simple line edits to detailed developmental editing. We have helped books become classroom favorites, family keepsakes, and even award-winners.",
+      "Our editors work on children’s literature, from picture book editing to early readers and middle grade, and from simple line edits to detailed developmental editing. We help your story read well aloud, suit its age group and hold a child’s attention.",
       " What sets us apart? We listen to your vision, and we never take over your voice.",
     ],
   };
 
   const serviceDetail = {
-    tagline: "Seamless Book Edits",
+    tagline: "Careful Book Edits",
     heading: "Editor for ",
     highlight: " Children's Book in the USA ",
     description: (
       <>
         {" "}
-        You don’t need to be local to access high-quality editing support.
-        We serve{" "}
+        You don’t need to be local to get quality editing. We help{" "}
         <Link href="/children-book-writing"> children’s book </Link>{" "}
-        authors all across the USA and offer personalized assistance. You
-        will communicate directly with your dedicated editor throughout
-        the process to ensure your manuscript receives the attention it
-        deserves.{" "}
+        authors across the USA with personal support. You communicate directly with your editor, so your manuscript gets the attention it deserves.{" "}
       </>
     ),
   };
@@ -96,12 +94,8 @@ export default function ChildrenBookEditingPage() {
       <>
         {" "}
         Writers choose our children’s{" "}
-        <Link href="/book-editing"> book editing </Link> services because
-        we deeply understand the importance of age-appropriate tone and
-        vocabulary. Our experienced children's book editors pay careful
-        attention to pacing, dialogue, and{" "}
-        <Link href="/book-illustrator"> character consistency, </Link> ensuring your story
-        flows naturally and connects with young readers.
+        <Link href="/book-editing"> book editing </Link> services because we understand how much age-appropriate tone and vocabulary matter. Our children’s book editors pay close attention to pacing, dialogue and{" "}
+        <Link href="/book-illustrator"> character consistency, </Link> so your story flows naturally and connects with young readers.
       </>
     ),
   };
@@ -118,7 +112,7 @@ export default function ChildrenBookEditingPage() {
       "Age-appropriate language adjustments",
       "Suggestions to improve clarity and flow",
     ],
-    bottomText: "No matter your genre or story length, our editors bring out the best in your manuscript.",
+    bottomText: "Whatever your genre or story length, our editors help your manuscript read at its best.",
   };
 
   const plans = [
@@ -152,18 +146,17 @@ export default function ChildrenBookEditingPage() {
   const contact = {
     title: "Ready to Take Your",
     highlightedText: "Children’s Book to the Next Level?",
-    description: "You have created something special. Let our expert children’s book editor help you make it perfect for young readers everywhere. Contact us now to get started.",
+    description: "You have created something special. Let our children’s book editors help you get it ready for young readers. Contact us to get started.",
+    image: FormBooks,
   };
 
   return (
     <EditingPage
       meta={{
-        title: "Children's Book Editing Services USA | Nexell Book Writing",
-        description: "Expert children's book editors who understand age-appropriate tone, pacing & vocabulary. We refine your story so it connects with young readers. Talk to an editor today.",
+        title: "Children’s Book Editing Services in the USA | Inkspire",
+        description: "Children’s book editing services from editors who know age-appropriate tone, pacing and vocabulary. We refine picture books and early readers. Free quote.",
       }}
       serviceName="Children’s Book Editing"
-      expertLine="Every Young Reader’s Story."
-      showcaseImage={ShowcaseImage}
       hero={hero}
       serviceIntro={serviceIntro}
       serviceDetail={serviceDetail}
@@ -171,9 +164,9 @@ export default function ChildrenBookEditingPage() {
       included={included}
       plans={plans}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Fan of colourful children’s picture books" }}
       testimonials={testimonials}
       contact={contact}
+      serviceImages={[ThreeSteps, EditingDesk]}
     />
   );
 }

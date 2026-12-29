@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Reveal from "@/components/site/Reveal";
 import SectionTitle from "./SectionTitle";
 import { SectionQuoteCta } from "./SweepButtons";
 
@@ -17,7 +16,7 @@ export default function ProjectsStrip({ title, text, projects, cta }) {
         <SectionTitle title={title} text={text} className="mb-10" />
         <ul className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
           {projects.map((project, index) => (
-            <Reveal as="li" key={project.title} delay={index * 80}>
+            <li key={project.title}>
               <figure className={`relative overflow-hidden shadow-lg ${coverOverlay}`}>
                 <Image
                   src={project.img}
@@ -26,7 +25,7 @@ export default function ProjectsStrip({ title, text, projects, cta }) {
                   className="aspect-[2/3] w-full object-cover"
                 />
               </figure>
-            </Reveal>
+            </li>
           ))}
         </ul>
         <SectionQuoteCta label={cta} />

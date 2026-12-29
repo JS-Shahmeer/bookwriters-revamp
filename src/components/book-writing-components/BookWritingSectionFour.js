@@ -13,7 +13,7 @@ const BookWritingSectionFour = ({
   const rightFeatures = features.slice(Math.ceil(features.length / 2));
 
   return (
-    <section className="book-writing-section-four bg-[#272a46] relative md:py-12 py-6">
+    <section className="book-writing-section-four bg-charcoal relative md:py-12 py-6">
       <div className="global-container">
         {/* Section heading */}
         <div className="max-w-3xl mx-auto text-center mb-12">

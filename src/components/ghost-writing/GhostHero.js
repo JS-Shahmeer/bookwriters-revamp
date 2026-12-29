@@ -2,8 +2,7 @@
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import { accentLastWords } from "@/lib/text";
-import Reveal from "@/components/site/Reveal";
-import { PhoneSweepButton, QuoteSweepButton } from "./SweepButtons";
+import { QuoteSweepButton } from "./SweepButtons";
 import Background from "../../../public/ghostwriting-page-assets/section-three/section-three-bg.webp";
 
 // How far (px) the decorative layers drift as the pointer crosses the banner.
@@ -64,7 +63,7 @@ export default function GhostHero({ lead, title, description, ctaLabel }) {
         className="absolute -bottom-40 -left-24 -z-10 size-[26rem] rounded-full border border-white/10 transition-transform duration-500 ease-out [transform:translate(calc(var(--drift-x,0px)*1.5),calc(var(--drift-y,0px)*1.5))]"
       />
 
-      <Reveal className="mx-auto w-[90vw] max-w-4xl text-center">
+      <div className="mx-auto w-[90vw] max-w-4xl text-center">
         <h1 className="text-3xl leading-tight text-white md:text-5xl">
           {lead}
           <br />
@@ -75,9 +74,8 @@ export default function GhostHero({ lead, title, description, ctaLabel }) {
         <p className="mx-auto mt-6 max-w-3xl text-white/90">{description}</p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <QuoteSweepButton label={ctaLabel} />
-          <PhoneSweepButton />
         </div>
-      </Reveal>
+      </div>
     </section>
   );
 }

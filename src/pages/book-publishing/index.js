@@ -1,7 +1,7 @@
 import StudioServicePage from "@/components/more-services/StudioServicePage";
-import FeatureImage from "../../../public/more-services-page-assets/bookpublishing-page-assets/section-two/5.png";
-import StatementImage from "../../../public/more-services-page-assets/bookpublishing-page-assets/section-two/section-two-left-img.webp";
-import FaqImage from "../../../public/ghostwriting-page-assets/faq-section/faq-book.webp";
+import IntroBooks from "../../../public/more-services-page-assets/bookpublishing-page-assets/illustrations/publishing-intro-books.webp";
+import ThreeSteps from "../../../public/more-services-page-assets/bookpublishing-page-assets/illustrations/publishing-three-steps.webp";
+import BookSet from "../../../public/more-services-page-assets/bookpublishing-page-assets/illustrations/publishing-book-set.webp";
 import Link from "next/link";
 
 export default function BookPublishingPage() {
@@ -16,7 +16,7 @@ export default function BookPublishingPage() {
       number: "02",
       title: "Design & Formatting",
       description:
-        "Our designers craft a layout that matches your book’s genre and tone to make it a pleasure to read.",
+        "Our designers create a layout that suits your book’s genre and tone, so it is a pleasure to read.",
     },
     {
       number: "03",
@@ -28,13 +28,13 @@ export default function BookPublishingPage() {
       number: "04",
       title: "Publishing Setup",
       description:
-        "We prepare your files for digital and print release to make sure that they meet all platform requirements.",
+        "We prepare your digital and print files so they meet each platform’s requirements.",
     },
     {
       number: "05",
       title: "Distribution & Promotion",
       description:
-        "We help get your book into readers’ hands with smart marketing and wide distribution channels.",
+        "We help get your book to readers through marketing and wide distribution channels.",
     },
   ];
 
@@ -42,65 +42,55 @@ export default function BookPublishingPage() {
     {
       question: "What does the book publishing service include?",
       answer:
-        "We take care of everything from polishing your manuscript to designing the cover, formatting the pages, and setting up sales channels so your book is ready for readers.",
+        "We can handle everything: editing your manuscript, designing the cover, formatting the pages and setting up sales channels so your book is ready for readers.",
     },
     {
       question: "How are you different from other book publishing companies?",
       answer:
-        "We keep you involved at every step and offer personal updates and advice so you feel confident about how your book is taking form.",
+        "We keep you involved at every step, with personal updates and advice, so you feel confident about how your book is taking shape.",
     },
     {
       question: "Do I have to use all your services?",
       answer:
-        "No. Our book editing and publishing services are adjustable, so you can pick only the parts you need and still get professional results.",
+        "No. Our book editing and publishing services are flexible, so you can choose only the parts you need.",
     },
     {
       question: "Do you work with new authors?",
       answer:
-        "Yes, we love working with first-time authors and guiding them through each stage so the experience feels exciting, not overwhelming.",
+        "Yes. We enjoy working with first-time authors and guide them through each stage so it feels exciting rather than overwhelming.",
     },
     {
       question: "Can my book be printed and sold as an ebook?",
       answer:
-        "Yes, we prepare your files for both print and digital platforms so that you can reach readers regardless of how they want to read.",
+        "Yes. We prepare files for both print and digital platforms, so readers can choose how they read.",
     },
   ];
 
   const hero = {
+    accents: ["Book", "Rely On."],
     eyebrow: "Book Publishing Company",
     title: "Professional",
-    highlight: "Book Publishing Services in USA That You Can Blindly Trust.",
+    highlight: "Book Publishing Services in the USA You Can Rely On.",
     points: [
-      "Entire writing, editing, and publishing support.",
-      "Launch on Amazon, Barnes & Noble, Apple Books & more.",
-      "Genre-suited covers that grab the attention.",
-      "Strategic marketing & distribution plans.",
-      "Complete guidance on self-publishing.",
+      "Complete writing, editing and publishing support",
+      "Publish on Amazon, Barnes & Noble, Apple Books & more",
+      "Genre-focused strategies to attract the right readers",
+      "Marketing and distribution plans for greater reach",
     ],
     background: "/more-services-page-assets/bookpublishing-page-assets/hero-section/4.webp",
   };
 
   const statement = {
-    image: StatementImage,
-    imageAlt: "Book publishing mockup: a stack of hardcover books",
+    image: IntroBooks,
+    wideImage: true,
+    imageAlt: "Published books in hardcover and paperback beside a shipping box",
     cta: "Publish My Book",
-    badge: "Got a brilliant idea but no time to pen it down? We've got your back.",
-    heading: "The Top Book Editing and Publishing Services in the USA - A Team Who Cares About You.",
-    subheading: "If you have a story to share with the world, then you have come to the right place",
+    badge: "Manuscript finished but not sure what comes next? We've got your back.",
+    heading: "Book Editing and Publishing Services in the USA from a Team That Cares.",
+    subheading: "If you have a story to share with the world, you have come to the right place",
     body: (
       <>
-        If you are someone who loves writing stories or already have one
-        but don’t know how to bring it to the readers’ attention, then our
-        book publishing services <Link href="/"> at Nexell </Link> are
-        just what you need. We make the process exciting and stress-free
-        for you. We believe that publishing is more than just printing
-        pages. It’s about bringing your vision out in the world with care
-        and precision. Our team is at your disposal to guide you through
-        every step, whether you need full-scale book editing and
-        publishing services or just a reliable book publisher to handle
-        the technical side. We will make sure that every detail aligns
-        with the style of your book and your goals, be it refining your
-        manuscript <Link href="/book-formatting"> to formatting, </Link>{" "}
+        You have a manuscript, or a story in progress, and want it in readers’ hands. Our book publishing services <Link href="/"> at Inkspire </Link> are here to help. Publishing is more than printing pages. It is about bringing your vision into the world with care. We guide you through each step, whether you need complete editing and publishing support or a reliable partner for the technical side. Whether you are self-publishing on Amazon or approaching traditional publishers, we explain your options in plain language. We make sure every detail fits your book and your goals, from refining your manuscript <Link href="/book-formatting"> to formatting, </Link>{" "}
         <Link href="/book-cover-design"> cover design, </Link> or
         distribution.
       </>
@@ -108,57 +98,82 @@ export default function BookPublishingPage() {
   };
 
   const feature = {
-    image: FeatureImage,
-    imageAlt: "book publishing services in usa",
+    image: BookSet,
+    wideImage: true,
+    imageAlt: "Book publishing services in the USA",
     badge: "Book Publisher in USA",
     heading: "Trusted",
     highlight: " Book Publishing Services Near Me",
     paragraphs: [
-      "We are not just one of the good book publishing companies. We have worked hard, and that too with the right strategy at the right time, to become the best in the business. Our process is straightforward and transparent, centered around your vision.",
+      "Publishing can feel complicated, so we keep it straightforward and transparent. We plan each step around your goals, your genre and your readers, and explain your options before you decide.",
       <>
-        Our book publishing services USA cover all the stages, like
-        refining <Link href="/proofreading"> your draft, </Link> designing perfect layouts,
-        creating catchy covers, and managing the distribution on platforms
-        like Amazon, Kobo, Apple Books, and more.
+        Our book publishing services cover every stage, from refining <Link href="/proofreading"> your draft, </Link> designing the interior and cover, and setting up distribution on platforms such as Amazon, Kobo and Apple Books.
       </>,
-      "Working with Nexell is like teaming up with the pro publishers who understand creative storytelling and the publishing market as well. We are here to help you take the lead in the industry without struggle and also to make sure that your book meets the high standards and stands out in the market.",
+      "Working with Inkspire means having a publishing team that understands both storytelling and the book market. We help you make informed choices and prepare a book that meets platform standards and looks ready for the shelf.",
     ],
   };
 
   const workflow = {
-    heading: "We are Not an Agency",
+    heading: "More Than an Agency,",
     highlight: "We are Your Reliable Partners",
-    intro: "Trusting someone else to work on something close to you is personal and challenging. And we do get that. We treat your project with the same dedication that we would give to our own, whether you are realising your first novel or the tenth. Our objective is to streamline the process and help you make informed choices about your book’s future.",
+    intro: "Handing something this personal to someone else is not easy, and we understand that. We treat your project with care, whether it is your first book or your tenth. We simplify the process and help you make informed choices about your book’s future.",
     steps,
+  };
+
+  // Draft package copy: confirm names and inclusions with the client before launch.
+  const packages = {
+    title: "Our Publishing",
+    subtitle: "Every book is different, so every quote is tailored to yours. Pick the level of support you need and we’ll price it for your project.",
+    plans: [
+      {
+        name: "Essential Publishing",
+        features: ["Manuscript review", "Print and ebook formatting", "Publishing platform setup"],
+      },
+      {
+        name: "Complete Publishing",
+        popular: true,
+        features: ["Everything in Essential", "Editing and proofreading", "Cover design"],
+      },
+      {
+        name: "Publish and Promote",
+        features: ["Everything in Complete", "Wide distribution", "Marketing and promotion"],
+      },
+    ],
   };
 
   const faq = {
     tag: "FAQ",
     title: "Questions that We ",
     highlight: " Hear from Authors",
-    description: "If this is your first book, then definitely the process can feel overwhelming. Here is what other writers ask before they start working with us. We have already answered them, so you don’t have to make extra effort. ",
-    image: FaqImage,
+    description: "If this is your first book, the process can feel like a lot. Here are the questions authors ask us most before getting started. ",
     items: faqItems,
   };
 
   const contact = {
     title: "Let’s Get",
     highlight: "Your Book Out There",
-    description: "Publishing should be exciting, not stressful. Let’s take the next step together and make sure your book gets the release it deserves.",
-    note: "We are happy to assist you if you have any queries to get started. Reach out to us today and let’s discuss your plan.",
+    description: "Publishing should be exciting, not stressful. Let’s plan the next step together and give your book the release it deserves.",
+    note: "Have a question before you start? Reach out today and let’s talk through your plan.",
   };
 
   return (
     <StudioServicePage
       service="Book Publishing"
       meta={{
-        title: "Book Publishing Services USA | Amazon & Beyond | Nexell",
-        description: "Self-publish your book on Amazon, Kobo, Apple Books & more with expert guidance. We handle formatting, cover design & distribution. Start publishing your book today.",
+        title: "Book Publishing Services USA | Amazon & More | Inkspire",
+        description: "Our book publishing services help you self-publish on Amazon, Kobo, Apple Books and more, with editing, formatting, cover design and distribution.",
       }}
       hero={hero}
       statement={statement}
       feature={feature}
+      whyImage={ThreeSteps}
+      why={{
+        title: "Published With",
+        accent: "Your Goals",
+        text: "Publishing works best when it fits your book. We talk through your goals, readers and budget, explain your options in plain language and handle the technical steps with you, from final files to online store listings.",
+      }}
       process={workflow}
+      packages={packages}
       faq={faq}
       contact={contact}
     />

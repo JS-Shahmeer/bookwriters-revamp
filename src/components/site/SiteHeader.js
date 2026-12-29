@@ -2,10 +2,11 @@
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronDown, Menu, Phone, X } from "lucide-react";
-import Logo from "../../../public/demo-logo/white.svg";
-import LogoDark from "../../../public/demo-logo/dark.svg";
-import { MENU_ITEMS, PHONE_DISPLAY, PHONE_HREF, STATIC_LINKS } from "@/lib/navigation";
+import { useRouter } from "next/router";
+import { ChevronDown, Menu, X } from "lucide-react";
+import Logo from "../../../public/logo/inkspire-stacked-light.png";
+import LogoDark from "../../../public/logo/inkspire-stacked-color.png";
+import { MENU_ITEMS, STATIC_LINKS } from "@/lib/navigation";
 import { QuoteButton } from "./Buttons";
 
 function NavLink({ link, className, onClick }) {
@@ -24,13 +25,17 @@ function NavLink({ link, className, onClick }) {
 }
 
 function DesktopNav() {
-  const linkClass = "text-[15px] text-white transition hover:text-sage poppins-medium";
+  const { pathname } = useRouter();
+  const linkClass =
+    "relative block py-2 text-[15px] text-white transition hover:text-sage poppins-medium after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-sage after:transition-transform hover:after:scale-x-100";
+  const activeClass = "after:scale-x-100";
+  const isActive = (href) => (href === "/" ? pathname === "/" : pathname === href);
 
   return (
     <nav aria-label="Main" className="hidden lg:block">
-      <ul className="flex items-center justify-end gap-[25px]">
+      <ul className="flex items-center justify-end gap-8">
         <li>
-          <Link href="/" className={linkClass}>
+          <Link href="/" className={`${linkClass} ${isActive("/") ? activeClass : ""}`}>
             Home
           </Link>
         </li>
@@ -60,8 +65,8 @@ function DesktopNav() {
           </li>
         ))}
         <li>
-          <Link href="/contact-us" className={linkClass}>
-            Contact Us
+          <Link href="/contact-us" className={`${linkClass} ${isActive("/contact-us") ? activeClass : ""}`}>
+            Contact
           </Link>
         </li>
       </ul>
@@ -84,7 +89,7 @@ function MobileMenu({ onNavigate }) {
       <aside className="mobile-nav-panel absolute inset-y-0 right-0 flex w-80 max-w-[85vw] flex-col bg-white shadow-2xl">
         <div className="flex items-center justify-between border-b border-gray-200 p-4">
           <Link href="/" onClick={onNavigate}>
-            <Image src={LogoDark} alt="Demo Logo" className="h-12 w-auto object-contain" />
+            <Image src={LogoDark} alt="Inkspire Publisher" className="h-14 w-auto object-contain" />
           </Link>
           <label htmlFor={TOGGLE_ID} aria-label="Close menu" className="cursor-pointer p-1 text-navy">
             <X className="h-6 w-6" />
@@ -132,7 +137,8 @@ function MobileMenu({ onNavigate }) {
   );
 }
 
-export default function SiteHeader() {
+/** `solid` keeps the dark bar on pages with a light top, where white nav text would disappear. */
+export default function SiteHeader({ solid = false }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const toggleRef = useRef(null);
   const closeMenu = () => {
@@ -165,28 +171,17 @@ export default function SiteHeader() {
       />
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-          isScrolled ? "bg-navy/95 py-2 shadow-lg backdrop-blur-sm" : "py-5"
+          isScrolled || solid ? "bg-navy/95 py-2 shadow-lg backdrop-blur-sm" : "py-5"
         }`}
       >
         <div className="mx-auto flex w-[92vw] items-center justify-between gap-6">
           <Link href="/" className="shrink-0">
-            <Image src={Logo} alt="Demo Logo" priority className="h-[60px] w-[120px] object-contain" />
+            <Image src={Logo} alt="Inkspire Publisher" priority className="h-14 w-auto object-contain sm:h-16 lg:h-[68px]" />
           </Link>
 
-          <div className="flex flex-col items-end gap-3">
-            <div className="hidden items-center gap-6 md:flex">
-              <a href={PHONE_HREF} className="flex items-center gap-3 text-white poppins-medium">
-                <span className="flex size-[50px] items-center justify-center rounded-full bg-sage">
-                  <Phone className="h-5 w-5 animate-shake" />
-                </span>
-                <span className="leading-tight">
-                  <span className="block text-xs opacity-80">Call Us:</span>
-                  {PHONE_DISPLAY}
-                </span>
-              </a>
-              <QuoteButton className="hidden lg:block" />
-            </div>
+          <div className="flex items-center gap-10">
             <DesktopNav />
+            <QuoteButton arrow className="hidden !px-5 !py-2.5 text-sm lg:block" />
           </div>
 
           <label htmlFor={TOGGLE_ID} aria-label="Open menu" className="cursor-pointer p-1 text-white lg:hidden">

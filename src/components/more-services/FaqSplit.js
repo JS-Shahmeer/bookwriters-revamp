@@ -1,26 +1,25 @@
 "use client";
 import React, { useId, useState } from "react";
-import Image from "next/image";
 import { Plus } from "lucide-react";
+import { faqSchema } from "@/lib/seo";
+import JsonLd from "@/components/site/JsonLd";
 import { QuoteButton } from "@/components/site/Buttons";
 
-export default function FaqSplit({ tag, title, highlight, description, image, items, cta = "Ask Our Experts" }) {
+export default function FaqSplit({ tag, title, highlight, description, items, cta = "Ask Our Experts" }) {
   const [openIndex, setOpenIndex] = useState(0);
   const baseId = useId();
 
   return (
     <section className="bg-cream/70 py-24">
-      <div className="mx-auto grid w-[88vw] max-w-7xl gap-14 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
-        <div className="lg:sticky lg:top-36 lg:self-start">
+      <div className="mx-auto w-[88vw] max-w-4xl">
+        <div className="mb-10 text-center">
           <span className="rounded-full bg-navy px-4 py-1.5 text-xs uppercase tracking-[0.25em] text-white poppins-semibold">
             {tag}
           </span>
-          <h2 className="mt-6 text-4xl leading-tight text-black md:text-5xl">
+          <h2 className="mt-6 text-4xl leading-tight text-navy md:text-[46px] poppins-bold">
             {title} <span className="text-sage">{highlight}</span>
           </h2>
           <p className="mt-6 text-black/75">{description}</p>
-          <QuoteButton label={cta} className="mt-8" />
-          <Image src={image} alt="" className="mt-10 hidden w-64 animate-float lg:block" />
         </div>
 
         <div className="space-y-4">
@@ -75,7 +74,12 @@ export default function FaqSplit({ tag, title, highlight, description, image, it
             );
           })}
         </div>
+
+        <div className="mt-10 text-center">
+          <QuoteButton label={cta} />
+        </div>
       </div>
+      <JsonLd data={faqSchema(items)} />
     </section>
   );
 }

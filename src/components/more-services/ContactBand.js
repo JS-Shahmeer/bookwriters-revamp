@@ -1,7 +1,7 @@
 import React from "react";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
-import { EMAIL, PHONE_DISPLAY, PHONE_HREF } from "@/lib/navigation";
+import { EMAIL } from "@/lib/navigation";
 
 const chipClass =
   "inline-flex items-center gap-3 rounded-full border border-white/20 px-5 py-3 text-white transition hover:border-sage hover:text-sage poppins-medium";
@@ -15,16 +15,12 @@ export default function ContactBand({ title, highlight, description, note, servi
 
         <div className="flex flex-col justify-center text-white">
           <p className="uppercase tracking-[0.25em] text-mustard poppins-semibold">Get in Touch</p>
-          <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
+          <h2 className="mt-4 text-4xl leading-tight md:text-[46px] poppins-bold">
             {title} <span className="text-mustard">{highlight}</span>
           </h2>
           <p className="mt-6 text-white/80">{description}</p>
           {note && <p className="mt-4 text-white/80">{note}</p>}
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href={PHONE_HREF} className={chipClass}>
-              <Phone className="h-4 w-4" />
-              {PHONE_DISPLAY}
-            </a>
             <a href={`mailto:${EMAIL}`} className={chipClass}>
               <Mail className="h-4 w-4" />
               {EMAIL}

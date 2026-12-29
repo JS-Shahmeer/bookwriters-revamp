@@ -61,7 +61,7 @@ const Hero = ({
           </div>
 
           {/* Right Side - Form */}
-          <div className="md:w-[40%] bg-[#f2cc8fee] backdrop-blur-md md:p-8 p-6 rounded-[40px] w-full">
+          <div className="md:w-[40%] bg-sage/90 backdrop-blur-md md:p-8 p-6 rounded-[40px] w-full">
             <h3 className="text-3xl poppins-semibold text-white mb-6">
               {formTitle} <br />
               <span className="text-navy">{formHighlight}</span>

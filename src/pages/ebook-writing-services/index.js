@@ -38,8 +38,8 @@ const FAQ_SCHEMA = JSON.stringify({
 export default function EbookWritingServices() {
   return (
     <SiteLayout
-      title="Ebook Writing Services USA | Kindle Ready | Nexell Writing"
-      description="We write and format professional ebooks for Kindle, Kobo & Apple Books. Any genre, any length. Stand out in a crowded market talk to our ebook writers today."
+      title="Ebook Writing Services in the USA | Hire Ebook Writers"
+      description="Professional ebook writing services for Kindle, Kobo and Apple Books. Hire ebook writers who turn your ideas and notes into a polished manuscript."
     >
       <Head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: FAQ_SCHEMA }} />

@@ -1,6 +1,7 @@
 import React from "react";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
+import SiteFooter from "@/components/site/SiteFooter";
+import { QuotePopupProvider } from "@/components/site/QuotePopup";
+import SiteHeader from "@/components/site/SiteHeader";
 import Head from "next/head";
 import { accentLastWords } from "@/lib/text";
 
@@ -8,30 +9,31 @@ const index = () => {
   return (
     <>
       <Head>
-        <title>Privacy Policy | Nexell Book Writing</title>
+        <title>Privacy Policy | Inkspire Publisher</title>
         <meta
           name="description"
-          content="Read the Privacy Policy of Nexell Book Writing to understand how we collect, use, and protect your personal information."
+          content="Read the Privacy Policy of Inkspire Publisher to understand how we collect, use, and protect your personal information."
         />
         <meta name="robots" content="noindex, nofollow" />
       </Head>
-      <main className="overflow-x-clip">
-        <Header />
-        <section className="md:pt-28 pt-24 pb-20 bg-[#091a13] text-white">
+      <QuotePopupProvider autoOpen={false}>
+        <SiteHeader solid />
+        <main className="overflow-x-clip">
+        <section className="md:pt-40 pt-32 pb-20 bg-white text-charcoal">
           <div className="max-w-4xl mx-auto px-6">
-            <h1 className="text-3xl font-bold text-center mb-8">
+            <h1 className="text-3xl font-bold text-center mb-8 text-navy">
               {accentLastWords("Privacy Policy")}
             </h1>
             <p className="mb-6">
-              Welcome to <strong>Nexell Book Writing</strong> ("Company", "we",
+              Welcome to <strong>Inkspire Publisher</strong> ("Company", "we",
               "our", or "us"). Your privacy is important to us. This Privacy
               Policy explains how we collect, use, disclose, and safeguard your
               information when you visit our website{" "}
               <a
-                href="https://www.nexellbookwriting.com"
-                className="text-mustard underline"
+                href="https://www.inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                www.nexellbookwriting.com
+                www.inkspirepublisher.com
               </a>
               , including any other media form, media channel, mobile website,
               or mobile application related or connected thereto (collectively,
@@ -42,13 +44,13 @@ const index = () => {
               described in this policy.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 1. Information We Collect */}
-            <h2 className="text-2xl font-semibold mb-4">1. Information We Collect</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">1. Information We Collect</h2>
             <p className="mb-4">We may collect the following types of information:</p>
 
-            <h3 className="text-xl font-medium mb-2">a. Personal Information</h3>
+            <h3 className="text-xl font-medium mb-2 text-navy">a. Personal Information</h3>
             <ul className="list-disc list-inside mb-6 space-y-1">
               <li>Name</li>
               <li>Email address</li>
@@ -58,7 +60,7 @@ const index = () => {
               <li>Manuscripts or documents you voluntarily submit</li>
             </ul>
 
-            <h3 className="text-xl font-medium mb-2">b. Non-Personal Information</h3>
+            <h3 className="text-xl font-medium mb-2 text-navy">b. Non-Personal Information</h3>
             <ul className="list-disc list-inside mb-6 space-y-1">
               <li>Browser type</li>
               <li>IP address</li>
@@ -68,16 +70,16 @@ const index = () => {
               <li>Referring URL</li>
             </ul>
 
-            <h3 className="text-xl font-medium mb-2">c. Cookies and Tracking Technologies</h3>
+            <h3 className="text-xl font-medium mb-2 text-navy">c. Cookies and Tracking Technologies</h3>
             <p className="mb-6">
               We use cookies and similar technologies to enhance your experience
               and analyze website usage.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 2. How We Use Your Information */}
-            <h2 className="text-2xl font-semibold mb-4">
+            <h2 className="text-2xl font-semibold mb-4 text-navy">
               2. How We Use Your Information
             </h2>
             <ul className="list-disc list-inside mb-6 space-y-1">
@@ -89,10 +91,10 @@ const index = () => {
               <li>To ensure legal compliance</li>
             </ul>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 3. Sharing Your Information */}
-            <h2 className="text-2xl font-semibold mb-4">3. Sharing Your Information</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">3. Sharing Your Information</h2>
             <p className="mb-4">
               We do not sell or rent your personal data. We may share your
               information with:
@@ -110,10 +112,10 @@ const index = () => {
               </li>
             </ul>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 4. Data Security */}
-            <h2 className="text-2xl font-semibold mb-4">4. Data Security</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">4. Data Security</h2>
             <p className="mb-6">
               We implement industry-standard security measures to protect your
               personal information from unauthorized access, disclosure,
@@ -121,10 +123,10 @@ const index = () => {
               transmission or electronic storage is 100% secure.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 5. Your Data Rights */}
-            <h2 className="text-2xl font-semibold mb-4">5. Your Data Rights</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">5. Your Data Rights</h2>
             <p className="mb-4">Depending on your location, you may have the following rights:</p>
             <ul className="list-disc list-inside mb-6 space-y-1">
               <li>Access your personal information</li>
@@ -135,75 +137,76 @@ const index = () => {
             <p className="mb-6">
               To exercise these rights, contact us at{" "}
               <a
-                href="mailto:demo@example.com"
-                className="text-mustard underline"
+                href="mailto:info@inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                demo@example.com
+                info@inkspirepublisher.com
               </a>
               .
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 6. Third-Party Links */}
-            <h2 className="text-2xl font-semibold mb-4">6. Third-Party Links</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">6. Third-Party Links</h2>
             <p className="mb-6">
               Our website may contain links to third-party websites. We are not
               responsible for the privacy practices or content of these external
               sites.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 7. Children’s Privacy */}
-            <h2 className="text-2xl font-semibold mb-4">7. Children’s Privacy</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">7. Children’s Privacy</h2>
             <p className="mb-6">
               Our services are not intended for individuals under the age of 13.
               We do not knowingly collect personal information from children
               under 13.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 8. Changes to This Policy */}
-            <h2 className="text-2xl font-semibold mb-4">8. Changes to This Policy</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">8. Changes to This Policy</h2>
             <p className="mb-6">
               We reserve the right to update or modify this Privacy Policy at
               any time. We will notify you of any significant changes by posting
               the new Privacy Policy on our website.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 9. Contact Us */}
-            <h2 className="text-2xl font-semibold mb-4">9. Contact Us</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">9. Contact Us</h2>
             <p>
               If you have any questions about this Privacy Policy or our data
               practices, please contact us:
             </p>
             <p className="mt-4">
-              <strong>Nexell Book Writing</strong>
+              <strong>Inkspire Publisher</strong>
               <br />
               Email:{" "}
               <a
-                href="mailto:demo@example.com"
-                className="text-mustard underline"
+                href="mailto:info@inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                demo@example.com
+                info@inkspirepublisher.com
               </a>
               <br />
               Website:{" "}
               <a
-                href="https://www.nexellbookwriting.com"
-                className="text-mustard underline"
+                href="https://www.inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                www.nexellbookwriting.com
+                www.inkspirepublisher.com
               </a>
             </p>
           </div>
         </section>
-        <Footer />
-      </main>
+        </main>
+        <SiteFooter />
+      </QuotePopupProvider>
     </>
   );
 };

@@ -12,7 +12,7 @@ const initials = (name) =>
     .join("")
     .slice(0, 2);
 
-/** Testimonials: a feature image beside a two-up auto-playing slider. */
+/** Testimonials: a wide illustration beside an auto-playing slider, one review at a time. */
 export default function ReviewsSlider({ eyebrow, title, image, testimonials, cta }) {
   return (
     <section className="overflow-hidden bg-cream/70 pb-12 pt-16">
@@ -21,10 +21,10 @@ export default function ReviewsSlider({ eyebrow, title, image, testimonials, cta
         <h2 className="text-4xl font-bold text-sage md:text-5xl">{accentLastWords(title)}</h2>
       </div>
 
-      <div className="mx-auto mt-10 grid w-[92vw] max-w-7xl grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-        <Image src={image} alt="" sizes="30vw" className="hidden w-full max-w-sm justify-self-center rounded-3xl md:block" />
+      <div className="mx-auto mt-10 grid w-[92vw] max-w-7xl grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+        <Image src={image} alt="" sizes="(min-width: 768px) 700px, 92vw" className="h-auto w-full" />
 
-        <Carousel slidesToShow={2}>
+        <Carousel slidesToShow={1}>
           {testimonials.map((review) => (
             <figure
               key={review.name}

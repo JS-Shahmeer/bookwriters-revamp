@@ -27,7 +27,7 @@ const FAQSection = ({ title, faqs = [] }) => {
             <div
               key={index}
               onClick={() => toggleFAQ(index)}
-              className="border border-[#d2e3da] rounded-xl transition-all duration-300 p-4 cursor-pointer h-max"
+              className="border border-navy/15 rounded-xl transition-all duration-300 p-4 cursor-pointer h-max"
             >
               <button className="w-full flex items-center justify-between cursor-pointer">
                 <span className="poppins-medium text-navy text-left">

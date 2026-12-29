@@ -15,7 +15,7 @@ export default function TappingHand() {
       {FINGERS.map(({ scale, brightness }, index) => (
         <span
           key={scale}
-          className="absolute bottom-[32%] right-[64%] h-[35px] w-[80%] origin-[100%_20px] animate-finger-tap bg-navy before:absolute before:bottom-[8%] before:right-[65%] before:h-[30px] before:w-[140%] before:origin-[calc(100%-20px)_20px] before:-rotate-60 before:rounded-[20px] before:bg-navy before:content-['']"
+          className="absolute bottom-[32%] right-[64%] h-[35px] w-[80%] origin-[100%_20px] animate-finger-tap bg-sage before:absolute before:bottom-[8%] before:right-[65%] before:h-[30px] before:w-[140%] before:origin-[calc(100%-20px)_20px] before:-rotate-60 before:rounded-[20px] before:bg-sage before:content-['']"
           style={{
             "--finger-scale": scale,
             animationDelay: `${index * 0.1}s`,
@@ -23,8 +23,8 @@ export default function TappingHand() {
           }}
         />
       ))}
-      <span className="absolute inset-0 rounded-[10px_40px] bg-navy" />
-      <span className="absolute -bottom-[18%] right-[1%] h-[38px] w-[120%] origin-[calc(100%-20px)_20px] -rotate-20 rounded-[30px_20px_20px_10px] border-b-2 border-l-2 border-black/10 bg-navy" />
+      <span className="absolute inset-0 rounded-[10px_40px] bg-sage" />
+      <span className="absolute -bottom-[18%] right-[1%] h-[38px] w-[120%] origin-[calc(100%-20px)_20px] -rotate-20 rounded-[30px_20px_20px_10px] border-b-2 border-l-2 border-black/10 bg-sage" />
     </div>
   );
 }

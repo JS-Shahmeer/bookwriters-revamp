@@ -1,9 +1,10 @@
 import React from "react";
+import Image from "next/image";
 import { Check } from "lucide-react";
-import { DisplayHeading, EbookSection, Eyebrow, GoldLine, SimpleFrame } from "./Editorial";
+import { DisplayHeading, EbookSection, Eyebrow, GoldLine } from "./Editorial";
 import { EbookActions } from "./EbookButtons";
 
-/** Checklist of what the client receives, beside a framed photo. */
+/** Checklist of what the client receives, beside an illustration. */
 export default function DeliverablesSplit({ eyebrow, title, items, image, imageAlt }) {
   return (
     <EbookSection className="py-[60px] lg:py-[75px]">
@@ -22,7 +23,7 @@ export default function DeliverablesSplit({ eyebrow, title, items, image, imageA
           </ul>
           <EbookActions className="mt-9" />
         </div>
-        <SimpleFrame image={image} alt={imageAlt} />
+        <Image src={image} alt={imageAlt} sizes="(min-width: 1024px) 700px, 90vw" className="h-auto w-full" />
       </div>
     </EbookSection>
   );

@@ -1,6 +1,5 @@
 import React from "react";
 import { accentLastWords } from "@/lib/text";
-import Reveal from "@/components/site/Reveal";
 import SectionTitle from "./SectionTitle";
 import { SectionQuoteCta } from "./SweepButtons";
 
@@ -28,8 +27,7 @@ export default function ProcessZigzag({ title, text, steps, cta }) {
             const side = ROW_SIDE[index % 2 === 0 ? "right" : "left"];
             const isLast = index === steps.length - 1;
             return (
-              <Reveal
-                as="li"
+              <li
                 key={step.title}
                 from={index % 2 === 0 ? "right" : "left"}
                 className={`relative flex flex-col gap-4 border-l-4 pb-10 pl-6 ${DASH} lg:-mt-1 lg:h-[200px] lg:justify-center lg:border-l-0 lg:pb-0 lg:first:mt-0 ${side.row}`}
@@ -50,7 +48,7 @@ export default function ProcessZigzag({ title, text, steps, cta }) {
                   <h3 className="text-2xl font-bold text-sage md:text-[34px]">{accentLastWords(step.title)}</h3>
                   <p className="mt-2 text-black/80">{step.description}</p>
                 </div>
-              </Reveal>
+              </li>
             );
           })}
         </ol>

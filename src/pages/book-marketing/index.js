@@ -1,7 +1,7 @@
 import StudioServicePage from "@/components/more-services/StudioServicePage";
-import FeatureImage from "../../../public/more-services-page-assets/bookmarketing-page-assets/section-two/10.webp";
-import StatementImage from "../../../public/more-services-page-assets/bookmarketing-page-assets/section-two/section-two-left-img.webp";
-import FaqImage from "../../../public/ghostwriting-page-assets/faq-section/faq-book.webp";
+import IntroSet from "../../../public/more-services-page-assets/bookmarketing-page-assets/illustrations/book-marketing-intro-set.webp";
+import ThreeSteps from "../../../public/more-services-page-assets/bookmarketing-page-assets/illustrations/book-marketing-three-steps.webp";
+import AdSet from "../../../public/more-services-page-assets/bookmarketing-page-assets/illustrations/book-marketing-ad-set.webp";
 import Link from "next/link";
 
 export default function BookMarketingPage() {
@@ -10,31 +10,31 @@ export default function BookMarketingPage() {
       number: "01",
       title: "Discovery",
       description:
-        "We start by reading a sample of your book and getting to know who you want to reach.",
+        "We start by reading a sample of your book and learning who you want to reach.",
     },
     {
       number: "02",
       title: "Plan",
       description:
-        "We map out a step-by-step promotion plan with realistic timelines to keep everything organized.",
+        "We map out a step-by-step promotion plan with realistic timelines.",
     },
     {
       number: "03",
       title: "Launch Setup",
       description:
-        "We get everything ready before the release day, from eye-catching ads to engaging pages.",
+        "We prepare everything before release day, from ads to landing pages.",
     },
     {
       number: "04",
       title: "Live Promotion",
       description:
-        "Once the plan kicks off, we run campaigns across various channels to make sure that your book is seen.",
+        "Once the plan starts, we run campaigns across several channels to get your book seen.",
     },
     {
       number: "05",
       title: "Monitor & Improve",
       description:
-        "We keep a close eye on sales and feedback and adjust the campaign each month to keep momentum going and maximize the reach.",
+        "We watch sales and feedback and adjust the campaign each month to keep momentum going.",
     },
   ];
 
@@ -42,43 +42,44 @@ export default function BookMarketingPage() {
     {
       question: "What do the book marketing services include?",
       answer:
-        "We do targeted ads, review outreach, email funnels, and marketplace placement so your book reaches readers who care. Just name what you need, and we are ready.",
+        "Targeted ads, review outreach, email funnels and marketplace placement, so your book reaches readers who care. Tell us what you need.",
     },
     {
       question: "How soon should I start marketing before launch?",
       answer:
-        "We suggest you start early. A plan that is started 8-12 weeks before launch builds momentum and gives time to grow interest.",
+        "Early is best. A plan started 8 to 12 weeks before launch gives interest time to build.",
     },
     {
       question: "Can you promote books outside the USA?",
       answer:
-        "Yes. Our focus is on book marketing USA, but we add international reach when the plan calls for it.",
+        "Yes. Our focus is book marketing in the USA, and we add international reach when the plan calls for it.",
     },
     {
       question: "Do you handle both ebooks and print books?",
       answer:
-        "Yes. We prepare campaigns that work for ebooks and for physical books in stores or online.",
+        "Yes. We plan campaigns for ebooks and for print books sold in stores or online.",
     },
     {
       question: "How much do book marketing services cost?",
       answer:
-        "Costs differ by the scope of work. We give a clear quote after a short discovery call and a look at your goals.",
+        "Cost depends on the scope. After a short discovery call about your goals, we give you a clear quote.",
     },
     {
       question: "Will I see reports during the campaign?",
       answer:
-        "Yes. We send simple monthly reports and explain what we will change next and why to keep results growing.",
+        "Yes. We send simple monthly reports and explain what we plan to change next and why.",
     },
   ];
 
   const hero = {
+    accents: ["Marketing", "Stand Out Everywhere"],
     eyebrow: "Your Story in the Spotlight",
     title: "Book Marketing Services ",
     highlight: " to Make Your Book Stand Out Everywhere",
     points: [
-      "Top-shelf launch planning.",
+      "Thoughtful launch planning.",
       "Targeted ads and reader lists.",
-      "Reviews outreach and influencer marketing support.",
+      "Review outreach and influencer support.",
       "Email funnels that convert interested readers.",
       "Tracking of sales and monthly reports.",
     ],
@@ -86,46 +87,39 @@ export default function BookMarketingPage() {
   };
 
   const statement = {
-    image: StatementImage,
-    imageAlt: "Stack of marketed hardcover books",
+    image: IntroSet,
+    wideImage: true,
+    imageAlt: "Book covers beside a phone promotion and an ebook sales chart",
     cta: "Market My Book",
-    badge: "Got a brilliant idea but no time to pen it down? We've got your back.",
-    heading: "Best Book Marketing Services that Make Your Book Visible to the World Out There",
-    subheading: "We help your book meet the right people. We create a path from your manuscript to a constant chorus of readers.",
+    badge: "Book written but not yet noticed? We’ve got your back.",
+    heading: "Book Marketing Services That Help Readers Discover Your Book",
+    subheading: "We help your book meet the right people and build a path from your manuscript to a growing readership.",
     body: (
       <>
-        <Link href="/"> Your book </Link> is worth way more than just ink
-        on pages. It’s the voice of your heart poured into every page with
-        care. But the fact is, even the best stories can quietly fade away
-        if they don’t reach the right people. This is where our book
-        marketing agency steps in and works with you to create a
-        successful plan that not only
-        <Link href="/ebook-marketing"> promotes your book </Link> but also
-        brings it to life in the minds of readers all over the world. Our
-        book marketing services USA are designed to help authors like you
-        connect with the right readers, stand out in a bursting market,
-        and turn pages into endless possibilities.
+        <Link href="/"> Your book </Link> is more than ink on pages. It carries your voice. Yet even great stories can fade if they never reach the right people. Our book marketing team works with you on a plan that not only
+        <Link href="/ebook-marketing"> promotes your book </Link> but also brings it to life for readers. Good book promotion starts with knowing exactly who your readers are and where they spend their time. Our book marketing services in the USA help authors connect with their audience and stand out in a crowded market.
       </>
     ),
   };
 
   const feature = {
-    image: FeatureImage,
-    imageAlt: "book marketing services",
-    badge: "Why Choose Nexell Book Marketing Services",
-    heading: "Professionals that Provide Real Results,",
+    image: AdSet,
+    wideImage: true,
+    imageAlt: "Book marketing services",
+    badge: "Why Choose Inkspire Book Marketing Services",
+    heading: "A Practical Plan Built on Real Work,",
     highlight: " Not Fancy Words",
     paragraphs: [
-      "Our promise is plain. We will help your book get noticed by the right readers and keep it selling after the launch. We act as an engine behind your launch. All the hard work will be done by us. We will keep opening doors for you while you walk into the spotlight.",
-      "We customize marketing campaigns to the book and the audience. Paid ads reach new readers. Email and social work the generous crowd. Reviews and influencers provide trust. Each plan aims to turn a look into an interesting read.",
-      "Authors usually tell us that they tried random posts and hopeful tweets that never last. But here we make a plan that sticks and drives real results. First, we pick the readers who are likely and interested to notice. Then, we place your book where those readers shop and talk. Our approach mixes smart ads, reader outreach, and real voices that pass the book along. We call that approach our best book marketing services, where we plan each step with care.",
+      "Our promise is simple. We work to get your book noticed by the right readers and to keep interest going after launch. We handle the campaign work behind the scenes so you can focus on your readers and your next book.",
+      "We tailor each campaign to the book and its audience. Paid ads reach new readers, email and social media keep your community engaged, and reviews and influencers build trust. Each part is there to turn a glance into a read.",
+      "Many authors tell us they tried random posts and hopeful tweets that didn’t last. We build a steady plan instead. First we identify the readers most likely to be interested. Then we put your book where they shop and talk, using targeted ads, reader outreach and genuine recommendations.",
     ],
   };
 
   const workflow = {
     heading: "Book Marketing USA",
     highlight: "Reach Readers Coast to Coast",
-    intro: "We know exactly how to place your book in physical stores and online shelves, so that people find it and open it by choice. We treat your book like a person with a life to live, as we aim for steady interest, not a single spike.",
+    intro: "We plan how your book appears in online stores and, where it fits, physical ones, so people can find it and choose it. We aim for steady interest, not a single spike.",
     steps,
   };
 
@@ -133,28 +127,33 @@ export default function BookMarketingPage() {
     tag: "FAQ",
     title: "Questions that We ",
     highlight: " Hear from Authors",
-    description: "The process can feel overwhelming if this is the first time you’re stepping into marketing. Even if it’s not, here is what other writers ask before they start working with us. We have already answered them, so you don’t have to make extra effort.",
-    image: FaqImage,
+    description: "Marketing can feel overwhelming, whether it is your first campaign or not. Here are the questions authors ask us most.",
     items: faqItems,
   };
 
   const contact = {
     title: "Ready to put your book",
     highlight: "  where readers can find it?",
-    description: "Let’s make a plan that suits your book and your life. We are here to customize our services to fit your book’s unique personality, from social media campaigns and press releases to influencer outreach and online ads.",
-    note: "Get started with the best book marketing services today - Proven results with absolute transparency.",
+    description: "Let’s make a plan that suits your book and your life, from social media campaigns and press releases to influencer outreach and online ads.",
+    note: "Ready to get started? Tell us about your book and goals, and we will suggest a clear plan.",
   };
 
   return (
     <StudioServicePage
       service="Book Marketing"
       meta={{
-        title: "Book Marketing Services USA | Nexell Book Writing",
-        description: "Get your book in front of the right readers. Our book marketing experts handle Amazon SEO, social promotion & launch strategy to maximize your sales and visibility.",
+        title: "Book Marketing Services USA | Promote Your Book",
+        description: "Book marketing services and book promotion that put your book in front of the right readers: launch planning, targeted ads and review outreach.",
       }}
       hero={hero}
       statement={statement}
       feature={feature}
+      whyImage={ThreeSteps}
+      why={{
+        title: "Marketing Built",
+        accent: "Around Readers",
+        text: "No two books share the same audience. We start by finding out who yours is for, then plan launch activity, ads and outreach around those readers and report back so you can see what is working.",
+      }}
       process={workflow}
       faq={faq}
       contact={contact}

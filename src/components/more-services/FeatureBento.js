@@ -8,7 +8,7 @@ import { QuoteButton } from "@/components/site/Buttons";
 const POINT_ICONS = [BookOpen, PenTool, Rocket];
 const tile = "rounded-3xl border border-white/10 bg-white/5 p-8";
 
-export default function FeatureBento({ image, imageAlt, badge, heading, highlight, paragraphs }) {
+export default function FeatureBento({ image, imageAlt, badge, heading, highlight, paragraphs, wideImage }) {
   const [first, second, third] = paragraphs;
   const stat = STATS[0];
 
@@ -23,18 +23,22 @@ export default function FeatureBento({ image, imageAlt, badge, heading, highligh
   };
 
   return (
-    <section className="bg-navy py-24 text-white">
-      <div className="mx-auto grid w-[88vw] max-w-7xl gap-5 lg:grid-cols-3">
-        <div className={`${tile} relative flex items-center justify-center lg:row-span-2`}>
-          <span className="absolute left-6 top-6 rounded-full bg-sage px-4 py-1.5 text-xs uppercase tracking-[0.2em] poppins-semibold">
+    <section className={`bg-navy text-white ${wideImage ? "py-16" : "py-24"}`}>
+      <div
+        className={`mx-auto grid w-[88vw] max-w-7xl gap-5 ${
+          wideImage ? "lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1fr)]" : "lg:grid-cols-3"
+        }`}
+      >
+        <div className={`${tile} relative flex items-center justify-center lg:row-span-2 ${wideImage ? "!px-4" : ""}`}>
+          <span className="absolute left-6 top-6 max-w-[calc(100%-3rem)] rounded-3xl bg-sage px-4 py-1.5 text-xs uppercase tracking-[0.2em] poppins-semibold">
             {badge}
           </span>
-          <Image src={image} alt={imageAlt} className="mt-10 w-full max-w-sm animate-float object-contain" />
+          <Image src={image} alt={imageAlt} className={`mt-16 h-auto w-full animate-float object-contain sm:mt-10 ${wideImage ? "max-w-xl" : "max-w-sm"}`} />
         </div>
 
-        <div className="flex flex-col justify-between gap-8 rounded-3xl bg-sage p-8 md:p-10 lg:col-span-2">
-          <h2 className="text-4xl leading-tight md:text-5xl">
-            {heading} <span className="text-navy">{highlight}</span>
+        <div className="flex flex-col justify-between gap-8 rounded-3xl bg-cream p-8 md:p-10 lg:col-span-2">
+          <h2 className="text-4xl leading-tight text-navy md:text-[46px] poppins-bold">
+            {heading} <span>{highlight}</span>
           </h2>
           <QuoteButton className="w-fit" />
         </div>

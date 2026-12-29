@@ -1,40 +1,41 @@
 import EditingPage from "@/components/editing/EditingPage";
-import ShowcaseImage from "../../../public/ebookwriting-page-assets/hero-section/1.webp";
-import FaqImage from "../../../public/bookediting-page-assets/section-four/17.webp";
 import Link from "next/link";
+import ThreeSteps from "../../../public/bookediting-page-assets/illustrations/editing-three-steps.webp";
+import QuietDraftBooks from "../../../public/bookediting-page-assets/illustrations/editing-specialized-books.webp";
+import FormBooks from "../../../public/bookediting-page-assets/illustrations/editing-form-books.webp";
 
 export default function BookEditingPage() {
   const faqs = [
     {
       question: "What’s the difference between proofreading and editing?",
       answer:
-        "Proofreading focuses on central issues like grammar and punctuation. Editing goes deeper, reworking sentence structure, improving flow, and improving clarity. We offer them both, depending on your manuscript’s needs.",
+        "Proofreading checks surface issues such as spelling, grammar and punctuation. Editing goes deeper, improving sentence structure, flow and clarity. We offer both, depending on what your manuscript needs.",
     },
     {
       question: "How long does the editing process take?",
       answer:
-        "The timeline depends on your manuscript length and service type. Most projects are completed within 7–14 business days. We will give you a clear schedule before we begin.",
+        "It depends on your manuscript’s length and the type of edit. Most projects are completed within 7 to 14 business days, and we share a schedule before we begin.",
     },
     {
       question: "Will you change my writing style?",
       answer:
-        "No. Our editors are trained to maintain your unique voice while improving readability and structure. Your message will still sound like you.",
+        "No. Our editors keep your voice while improving readability and structure, so your message still sounds like you.",
     },
     {
       question: "Do I get to review the changes?",
       answer:
-        "Absolutely. We provide tracked edits and comments throughout your manuscript. You will have full control over what stays and what goes.",
+        "Yes. We provide tracked changes and comments throughout, and you decide what stays and what goes.",
     },
     {
-      question: "Are my files safe with Nexell?",
+      question: "Are my files safe with Inkspire?",
       answer:
-        "Yes. We treat your work as confidential and never share or publish anything without your consent.",
+        "Yes. We treat your work as confidential and never share or publish it without your consent.",
     },
   ];
 
   const testimonials = [
     {
-      text: "I thought my book was ready until I saw what Nexell’s editors did with it. Night and day difference. They brought out the best in every chapter.",
+      text: "I thought my book was ready until I saw what Inkspire’s editors did with it. Night and day difference. They brought out the best in every chapter.",
       name: "Emily R., Fiction Author",
     },
     {
@@ -48,30 +49,26 @@ export default function BookEditingPage() {
   ];
 
   const hero = {
-    tagline: "Turn Your Draft Into a Polished Masterpiece",
-    heading: "Best Book Editing",
+    tagline: "Turn Your Draft into a Polished Book",
+    heading: "Professional Book Editing",
     highlight: " Services USA ",
     subheading: "Free Consultation.",
-    description: "Every great book begins with a great idea, but it’s editing that makes it unforgettable. If you have written a manuscript, our talented editors will tighten and promote it for readers and publishers.",
+    description: "Every great book begins with a great idea, and editing helps it shine. Send us your manuscript, and our professional book editors will tighten and polish it for readers and publishers.",
+    accent: "Services",
     background: "/bookediting-page-assets/hero-section/hero-bg.webp",
   };
 
   const serviceIntro = {
-    title: "Get the Best",
-    highlight: " Book Editing Services Near Me ",
+    title: "Get Expert",
+    highlight: " Editing Services for Your Book ",
     paragraphs: [
       <>
-        <Link href="/"> Writing a book </Link> is no small feat, but
-        completing your manuscript is only the beginning. To truly engage
-        your readers, your content needs to be consistent and error-free.
-        That’s where professional book editing comes in.
+        <Link href="/"> Writing a book </Link> is a big achievement, and finishing the manuscript is only the start. To keep readers engaged, your writing needs to be clear, consistent and free of errors. That is where professional book editing helps.
       </>,
       <>
-        We work with authors from all over the country to turn rough
-        manuscripts <Link href="/book-publishing"> into publication</Link>
-        -ready works. From sentence flow{" "}
-        <Link href="/book-formatting"> to formatting, </Link> we make sure
-        your story reads exactly the way you imagined.
+        We work with authors across the country to turn rough manuscripts <Link href="/book-publishing"> into publication</Link>
+        -ready books. From sentence flow{" "}
+        <Link href="/book-formatting"> to formatting, </Link> we make sure your story reads the way you imagined it.
       </>,
     ],
   };
@@ -80,7 +77,7 @@ export default function BookEditingPage() {
     tagline: (
       <>
         {" "}
-        Historical <Link href="/non-fiction-writing">
+        Fiction and <Link href="/non-fiction-writing">
           {" "}
           Nonfiction{" "}
         </Link>{" "}
@@ -91,12 +88,7 @@ export default function BookEditingPage() {
     description: (
       <>
         {" "}
-        The smallest mistake can pull a reader out of your story. Our
-        professional book editing services go beyond the basic spots. We
-        review your manuscript line by line to maintain clarity, fix
-        inconsistencies, and enhance readability. We personalize our
-        editing approach to suit your voice, your genre, and your goals,
-        whether you are publishing fiction,{" "}
+        One small mistake can pull a reader out of your story. Our book editing services go beyond the basics. From developmental editing for structure to line editing for style, we review your manuscript line by line to improve clarity, fix inconsistencies and make it easier to read. Every edit suits your voice, genre and goals, whether you are publishing fiction,{" "}
         <Link href="/non-fiction-writing"> nonfiction, </Link> or academic
         work.
       </>
@@ -106,28 +98,26 @@ export default function BookEditingPage() {
   const specialty = {
     title: "Specialized",
     highlight: " Book Editing and Formatting Services for Every Genre",
-    description: "We are here to provide book editing services USA that align with your subject and audience, whether you're working on a historical novel, a business guide, or a memoir. Our editors don’t just find errors. They understand the context, pacing, and what readers expect in each category. We edit for meaning, not just grammar, so your message lands exactly the way it should.",
+    description: "Our manuscript editing and book editing services in the USA match your subject and audience, whether you are working on a historical novel, a business guide or a memoir. Our editors do more than find errors. They consider context, pacing and what readers in your genre expect, so your meaning comes through.",
   };
 
   const included = {
     tagline: "Professional Book Editors",
     heading: "What’s Included in Our",
     highlight: " Book Editing Services",
-    description: "Working with Nexell means teaming up with editors who value your vision. Every change we suggest has a reason, and every edit is made with your approval.",
+    description: "Working with Inkspire means working with editors who respect your vision. Every suggestion has a reason, and every change needs your approval.",
     listItems: [
       "Spelling, grammar, and punctuation checks.",
-      "Sentence restructuring for transparency and flow.",
-      "Maintain style and tone throughout your manuscript.",
+      "Sentence restructuring for clarity and flow.",
+      "Consistent style and tone throughout your manuscript.",
       "Line-by-line feedback and margin suggestions.",
       "Formatting adjustments for publisher guidelines.",
-      "Personalized attention based on your book's needs.",
+      "Attention tailored to your book’s needs.",
     ],
     bottomText: (
       <>
         {" "}
-        You don’t need to search endlessly <Link href="/proofreading"> for proofreading </Link> services near
-        me. Our nationwide team of experts is ready to work with you
-        remotely to ensure the best quality.{" "}
+        You don’t need to search endlessly <Link href="/proofreading"> for proofreading </Link> services near me. Our editors work with you remotely, wherever you are in the country.{" "}
       </>
     ),
   };
@@ -161,20 +151,19 @@ export default function BookEditingPage() {
   ];
 
   const contact = {
+    image: FormBooks,
     title: "Ready to",
     highlightedText: "Get Your Book Edited?",
-    description: "You’ve written the words. Now let’s make them count. Get in touch with us today, and we will help you bring out the full potential of your manuscript. Your story deserves to be read and remembered.",
+    description: "You have written the words. Now let’s make them count. Get in touch, and we will help your manuscript reach its full potential.",
   };
 
   return (
     <EditingPage
       meta={{
-        title: "Professional Book Editing Services USA | Nexell Writing",
-        description: "From developmental edits to line-by-line polish — our editors strengthen your manuscript without losing your voice. Affordable rates. Fast turnaround. Get a free sample edit.",
+        title: "Professional Book Editing Services in the USA | Inkspire",
+        description: "Professional book editing services for fiction and nonfiction, from developmental editing to line editing, with editors who keep your voice intact.",
       }}
       serviceName="Book Editing"
-      expertLine="Every Kind of Manuscript."
-      showcaseImage={ShowcaseImage}
       hero={hero}
       serviceIntro={serviceIntro}
       serviceDetail={serviceDetail}
@@ -182,9 +171,9 @@ export default function BookEditingPage() {
       included={included}
       plans={plans}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Edited memoir shown as a finished hardcover book" }}
       testimonials={testimonials}
       contact={contact}
+      serviceImages={[ThreeSteps, QuietDraftBooks]}
     />
   );
 }

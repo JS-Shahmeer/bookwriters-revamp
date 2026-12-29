@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import { PHONE_HREF } from "@/lib/navigation";
 import { useQuotePopup } from "@/components/site/QuotePopup";
 
 const buttonBase =
@@ -9,8 +8,8 @@ const buttonBase =
 // `light` versions are for dark (navy) backgrounds.
 const STYLES = {
   default: {
-    primary: "border-navy bg-navy text-white hover:border-black hover:bg-black",
-    outline: "border-black/30 text-navy hover:border-navy hover:bg-navy hover:text-white",
+    primary: "border-sage bg-sage text-white hover:border-navy hover:bg-navy",
+    outline: "border-sage text-navy hover:bg-sage hover:text-white",
   },
   light: {
     primary: "border-sage bg-sage text-white hover:border-white hover:bg-white hover:text-navy",
@@ -28,14 +27,11 @@ export function QuoteCta({ label = "Get a Free Quote", light = false, className 
   );
 }
 
-/** "Start My Ebook" (opens the quote popup) beside "Schedule a Consultation" (calls us). */
+/** "Start My Ebook" button (opens the quote popup). */
 export function EbookActions({ light = false, className = "" }) {
   return (
     <div className={`flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center ${className}`}>
       <QuoteCta label="Start My Ebook" light={light} />
-      <a href={PHONE_HREF} className={`${buttonBase} ${STYLES[light ? "light" : "default"].outline}`}>
-        Schedule a Consultation
-      </a>
     </div>
   );
 }

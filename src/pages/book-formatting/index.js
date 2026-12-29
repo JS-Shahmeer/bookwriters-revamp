@@ -1,48 +1,49 @@
 import EditingPage from "@/components/editing/EditingPage";
-import ShowcaseImage from "../../../public/bookformatting-page-assets/section-four/23.webp";
-import FaqImage from "../../../public/bookformatting-page-assets/hero-section/22.webp";
 import Link from "next/link";
+import ThreeSteps from "../../../public/bookformatting-page-assets/illustrations/formatting-three-steps.webp";
+import FormattingGuide from "../../../public/bookformatting-page-assets/illustrations/formatting-guide-set.webp";
+import FormBooks from "../../../public/bookformatting-page-assets/illustrations/formatting-form-books.webp";
 
 export default function BookFormattingPage() {
   const faqs = [
     {
       question: "Can you format both print books and ebooks?",
       answer:
-        "Yes, we do both. Your book will be properly styled and aligned for digital reading and print publishing.",
+        "Yes. We style and align your book for both digital reading and print.",
     },
     {
       question: "What file types do you accept?",
       answer:
-        "We usually work with Word or PDF files, but if your manuscript is in a different format, we can still help. Just send it over.",
+        "We usually work with Word or PDF files. If your manuscript is in another format, send it over and we will help.",
     },
     {
       question: "Do you offer cover design too?",
       answer:
-        "Yes, we do. From formatting to cover design, we take care of everything you need to get your book ready for publishing.",
+        "Yes. From formatting to cover design, we can help you get your book ready to publish.",
     },
     {
       question: "How long does formatting take?",
       answer:
-        "Most books are formatted within one to two weeks. If your project is longer or more complex, we’ll give you a clear timeline upfront.",
+        "Most books are formatted within one to two weeks. For longer or more complex projects, we share a timeline up front.",
     },
     {
       question: "Can you handle different types of books?",
       answer:
-        "Absolutely. Whether it’s fiction, nonfiction, poetry, or children’s books — we format it all with care and attention to detail.",
+        "Yes. Fiction, nonfiction, poetry or children’s books, we format each with care and attention to detail.",
     },
   ];
 
   const testimonials = [
     {
-      text: "Nexell made my book look like it belonged on a shelf at Barnes & Noble. They handled everything with care and delivered exactly what I hoped for.",
+      text: "Inkspire made my book look like it belonged on a shelf at Barnes & Noble. They handled everything with care and delivered exactly what I hoped for.",
       name: "Emily Harper",
     },
     {
-      text: "Working with Nexell felt personal like they actually understood my story. Their formatting work gave my manuscript a clean, professional finish.",
+      text: "Working with Inkspire felt personal like they actually understood my story. Their formatting work gave my manuscript a clean, professional finish.",
       name: "Daniel Rhodes",
     },
     {
-      text: "Nexell turned my rough draft into a polished book ready for print and digital. They guided me through every step and made the whole process simple.",
+      text: "Inkspire turned my rough draft into a polished book ready for print and digital. They guided me through every step and made the whole process simple.",
       name: "Sofia Lane",
     },
   ];
@@ -51,8 +52,9 @@ export default function BookFormattingPage() {
     tagline: "Your Go-to Book Formatter",
     heading: "Our Professional",
     highlight: " Book Formatting Services ",
-    subheading: " to Turn Your Manuscript into a Perfection",
-    description: "Your story has been written, and now it’s time to make sure that it looks perfect on the pages. Our book formatting services handle all the details so your manuscript becomes easy to read. We take care of the technical side from page breaks to fonts while you focus on sharing your message.",
+    subheading: " to Make Your Manuscript Shine",
+    description: "Your story is written. Now it needs to look right on the page. Our book formatting services handle page breaks, fonts and the technical details of print and ebook formatting, so your manuscript is easy to read and you can focus on your message.",
+    accent: "Formatting",
     background: "/bookformatting-page-assets/hero-section/hero-bg.webp",
   };
 
@@ -60,23 +62,20 @@ export default function BookFormattingPage() {
     title: "Professional",
     highlight: " Book Formatting Services USA ",
     paragraphs: [
-      "Preparing your book for print or digital release is not easy. Our professional book formatting services help your manuscript look polished and professional.",
-      " We carefully review every page to ensure consistent margins, spacing, and fonts, so that your readers can enjoy your story without distraction.",
+      "Preparing a book for print or digital release takes care. Our professional book formatting services give your manuscript a clean, polished look, whether you need a print interior or Kindle formatting for an ebook.",
+      " We review every page for consistent margins, spacing and fonts, so readers can enjoy your story without distraction.",
     ],
   };
 
   const serviceDetail = {
-    tagline: "Seamless Book Edits",
+    tagline: "Layouts That Fit",
     heading: "Work With a Dedicated ",
     highlight: " Book Formatter ",
     description: (
       <>
         {" "}
-        Our book formatter team knows that books come in many forms and
-        sizes. We customize layouts for novels,{" "}
-        <Link href="/non-fiction-writing"> nonfiction, </Link> memoirs, and more. You won’t
-        get generic templates here, only formats that are made to fit your
-        special book.
+        Books come in many shapes and sizes. Our book formatters customize layouts for novels,{" "}
+        <Link href="/non-fiction-writing"> nonfiction, </Link> memoirs and more. No generic templates, just formats made to fit your book.
       </>
     ),
   };
@@ -84,14 +83,14 @@ export default function BookFormattingPage() {
   const specialty = {
     title: "Why Choose Our",
     highlight: " Book Formatting Services",
-    description: "No matter where you live, our team provides personal support and clear communication. We are ready to format your book wherever you are in the USA. Trust us to be your partner in this, and let us prove ourselves to be the best.",
+    description: "Wherever you are in the USA, you get personal support and clear communication from start to finish. Send us your manuscript and we will help you get it ready for readers.",
   };
 
   const included = {
     tagline: "Work With Us Anywhere",
     heading: "",
     highlight: " Book Formatting Services Near me",
-    description: "Our team listens to you and understands what exactly you’re looking for. We don’t stop until you’re satisfied with the final result.",
+    description: "We listen to what you need and keep refining until you are happy with the final result.",
     listItems: [
       "Personalized layouts to match your book’s style and length",
       "Careful attention to margins, page numbers, and headings",
@@ -133,18 +132,17 @@ export default function BookFormattingPage() {
   const contact = {
     title: "Ready to",
     highlightedText: "Format Your Book?",
-    description: "Send us your manuscript and let our professional book formatting services give it the class it deserves. At Nexell, we make sure that your book looks consistent and reader-friendly.",
+    description: "Send us your manuscript, and our book formatting services will give it a consistent, reader-friendly layout for print and ebook.",
+    image: FormBooks,
   };
 
   return (
     <EditingPage
       meta={{
-        title: "Your trusted Book Formatting Services in the USA",
-        description: "The book is written, but it needs to be presented without errors. Our book formatting services offer fast turnaround and full support every step of the way.",
+        title: "Book Formatting Services in the USA | Print & Ebook",
+        description: "Professional book formatting services for print and ebook, including Kindle formatting. Clean interiors, consistent styling and upload-ready files.",
       }}
       serviceName="Book Formatting"
-      expertLine="Every Print and Ebook Layout."
-      showcaseImage={ShowcaseImage}
       hero={hero}
       serviceIntro={serviceIntro}
       serviceDetail={serviceDetail}
@@ -152,9 +150,9 @@ export default function BookFormattingPage() {
       included={included}
       plans={plans}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Professionally formatted book interior pages" }}
       testimonials={testimonials}
       contact={contact}
+      serviceImages={[ThreeSteps, FormattingGuide]}
     />
   );
 }

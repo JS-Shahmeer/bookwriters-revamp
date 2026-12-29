@@ -51,15 +51,6 @@ export function OrnateFrame({ image, alt, className = "" }) {
   );
 }
 
-/** Photo inside a single thin gold border. */
-export function SimpleFrame({ image, alt, className = "" }) {
-  return (
-    <div className={`border border-mustard p-3 ${className}`}>
-      <Image src={image} alt={alt} sizes={IMAGE_SIZES} className="h-80 w-full object-cover md:h-[420px]" />
-    </div>
-  );
-}
-
 /** Standard section shell: hairline top border, vertical rhythm and the 1320px container. */
 export function EbookSection({ id, className = "py-[60px] lg:py-20", children }) {
   return (

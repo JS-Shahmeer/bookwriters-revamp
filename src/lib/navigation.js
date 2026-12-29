@@ -1,13 +1,11 @@
-export const PHONE_DISPLAY = "(123) 456-7890";
-export const PHONE_HREF = "tel:+11234567890";
-export const EMAIL = "demo@example.com";
-export const ADDRESS = "123 Demo Street, Suite 100, Demo City, United States";
-export const ADDRESS_HREF = "https://www.google.com/maps";
+export const EMAIL = "info@inkspirepublisher.com";
+// Every contact/quote form submission is addressed to this inbox.
+export const FORM_RECIPIENT = "contact@inkspirepublisher.com";
 
 export const SOCIAL_LINKS = {
-  facebook: "https://www.facebook.com/nexellbookwriting/",
-  instagram: "https://www.instagram.com/nexell.book.writing",
-  linkedin: "https://www.linkedin.com/company/nexell-book-writing/",
+  facebook: "https://www.facebook.com/inkspirepublisher/",
+  instagram: "https://www.instagram.com/inkspire.publisher",
+  linkedin: "https://www.linkedin.com/company/inkspire-publisher/",
 };
 
 export const MENU_ITEMS = [
@@ -50,7 +48,7 @@ export const STATIC_LINKS = [
   { href: "/ghost-writing-services", label: "Ghost Writing" },
   { href: "/ebook-writing-services", label: "Ebook Writing" },
   // Blogs link hidden for now; restore this entry to bring it back.
-  // { href: "https://www.nexellbookwriting.com/blog/", label: "Blogs", external: true },
+  // { href: "https://www.inkspirepublisher.com/blog/", label: "Blogs", external: true },
 ];
 
 /** Service dropdown options for every lead form, grouped like the main menu. */

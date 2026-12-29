@@ -1,31 +1,32 @@
 import { Briefcase, Lightbulb, ListTree, Megaphone, NotebookPen, PenLine, Search } from "lucide-react";
-import HeroBook from "../../../public/ebookwriting-page-assets/section-three/right-book.png";
-import WritingDesk from "../../../public/ebookwriting-page-assets/hero-section/1.webp";
+import HeroBooks from "../../../public/ebookwriting-page-assets/ebook-hero-books.webp";
+import ThreeSteps from "../../../public/ebookwriting-page-assets/ebook-three-steps.webp";
 import ReaderOnTablet from "../../../public/bookediting-page-assets/section-three/section-three-left.webp";
-import BookStack from "../../../public/bookformatting-page-assets/section-two/2.webp";
+import WritingDesk from "../../../public/ebookwriting-page-assets/ebook-writing-desk.webp";
 
 export const SERVICE = "Ebook Writing";
 
 export const HERO = {
-  title: "Ebook Writing",
-  subtitle: "Professional Ebook Writing That Turns Your Ideas Into a Finished Digital Book.",
+  title: "Ebook Writing Services",
+  subtitle: "Professional Ebook Writing That Turns Your Ideas into a Finished Digital Book.",
   paragraphs: [
-    "A great ebook does more than fill pages. It teaches, persuades or inspires, and it keeps readers scrolling from the first screen to the last.",
-    "Nexell’s ebook writers turn your notes, recordings, expertise or half-finished drafts into a polished digital manuscript with a clear structure and a voice that sounds like you.",
+    "A good ebook does more than fill pages. It teaches, persuades or inspires, and it keeps readers scrolling from the first screen to the last.",
+    "Inkspire’s ebook writers turn your notes, recordings, expertise or half-finished drafts into a polished manuscript with a clear structure and a voice that sounds like you.",
   ],
-  image: HeroBook,
-  imageAlt: "Hardcover book written by Nexell Book Writing",
+  image: HeroBooks,
+  imageAlt: "Finished ebooks shown as book covers, on a phone and on an e-reader",
 };
 
 export const OVERVIEW = {
   eyebrow: "Service Overview",
   title: "From Idea to Ebook, Without the Overwhelm.",
-  image: WritingDesk,
-  imageAlt: "Writer typing an ebook draft on a laptop beside an open notebook",
+  image: ThreeSteps,
+  art: true,
+  imageAlt: "Three ebooks showing the steps: outline, draft and format",
   cta: "Get a Free Quote",
   paragraphs: [
     "You may know exactly what you want to say but not how to organize it. Or you have years of experience, scattered notes, blog posts and voice memos that still need a shape.",
-    "We build your ebook from the ground up: sharpening the concept, mapping the outline, writing every chapter and refining the tone until the manuscript is ready for editing, design and publishing.",
+    "We build your ebook from the ground up: sharpening the concept, mapping the outline, writing every chapter and refining the tone until the manuscript is ready for editing, design and publishing. That is where an ebook ghostwriter earns their keep.",
   ],
 };
 
@@ -83,7 +84,7 @@ export const AUDIENCE = {
     {
       icon: PenLine,
       title: "First-Time Authors",
-      text: "Start your publishing journey with a focused, digital-first book before moving on to a full-length print title.",
+      text: "Begin your publishing career with a focused, digital-first book before moving on to a full-length print title.",
     },
     {
       icon: NotebookPen,
@@ -109,8 +110,8 @@ export const PROCESS = {
 export const DELIVERABLES = {
   eyebrow: "Deliverables & Service Scope",
   title: "What You Receive.",
-  image: BookStack,
-  imageAlt: "Stack of finished books on a sunny windowsill",
+  image: WritingDesk,
+  imageAlt: "Finished books beside a laptop with a draft, a notebook and coffee",
   items: [
     "Ebook concept and positioning direction",
     "Detailed chapter outline",
@@ -145,8 +146,18 @@ export const FAQS = [
       "It depends on length, research and how much material you already have, but most of our ebooks are completed within 3 to 6 weeks.",
   },
   {
+    question: "How much do ebook writing services cost?",
+    answer:
+      "The price depends on the length of the ebook, how much research it needs and how much material you already have. We quote a fixed price after a free consultation, so you know the cost before we start.",
+  },
+  {
+    question: "Can I hire an ebook ghostwriter and still be named as the author?",
+    answer:
+      "Yes. Your ebook writer works behind the scenes, your name goes on the cover and the finished ebook is yours.",
+  },
+  {
     question: "Are revisions included?",
-    answer: "Definitely. Reviews and revisions are built into every stage of our process so you’re fully satisfied with the result.",
+    answer: "Yes. Reviews and revisions are built into every stage, so you can shape the result until you are happy with it.",
   },
   {
     question: "Do you help with publishing as well?",
@@ -161,7 +172,7 @@ export const CTA = {
 };
 
 export const CONTACT = {
-  eyebrow: "Start Your Ebook Journey",
+  eyebrow: "Start Your Ebook Today",
   title: "Professional Ebook Writing, Editing, Design, and Publishing Services.",
-  text: "Nexell Book Writing helps authors, entrepreneurs, coaches and brands turn ideas into polished, publication-ready ebooks. Share your project details and our team will recommend the right path for writing, editing, cover design, publishing and distribution.",
+  text: "Inkspire Publisher helps authors, entrepreneurs, coaches and brands turn ideas into polished ebooks. Tell us about your project, and our team will recommend the right path for writing, editing, cover design, publishing and distribution.",
 };

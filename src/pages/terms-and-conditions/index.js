@@ -1,6 +1,7 @@
 import React from "react";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
+import SiteFooter from "@/components/site/SiteFooter";
+import { QuotePopupProvider } from "@/components/site/QuotePopup";
+import SiteHeader from "@/components/site/SiteHeader";
 import Head from "next/head";
 import { accentLastWords } from "@/lib/text";
 
@@ -8,31 +9,32 @@ const index = () => {
   return (
     <>
       <Head>
-        <title>Terms and Conditions | Nexell Book Writing</title>
+        <title>Terms and Conditions | Inkspire Publisher</title>
         <meta
           name="description"
-          content="Read the Terms and Conditions of Nexell Book Writing to understand our service policies, usage terms, and client agreements."
+          content="Read the Terms and Conditions of Inkspire Publisher to understand our service policies, usage terms, and client agreements."
         />
         <meta name="robots" content="noindex, nofollow" />
       </Head>
 
-      <main className="overflow-x-clip">
-        <Header />
-        <section className="md:pt-28 pt-24 pb-20 bg-[#091a13] text-white">
+      <QuotePopupProvider autoOpen={false}>
+        <SiteHeader solid />
+        <main className="overflow-x-clip">
+        <section className="md:pt-40 pt-32 pb-20 bg-white text-charcoal">
           <div className="max-w-4xl mx-auto px-6">
-            <h1 className="text-3xl font-bold text-center mb-8">
+            <h1 className="text-3xl font-bold text-center mb-8 text-navy">
               {accentLastWords("Terms and Conditions")}
             </h1>
             <p className="mb-6">
-              Welcome to <strong>Nexell Book Writing</strong> ("Company", "we",
+              Welcome to <strong>Inkspire Publisher</strong> ("Company", "we",
               "our", or "us"). These Terms and Conditions ("Terms") govern your
               access to and use of our website, services, and any related
               content provided by{" "}
               <a
-                href="https://www.nexellbookwriting.com"
-                className="text-mustard underline"
+                href="https://www.inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                www.nexellbookwriting.com
+                www.inkspirepublisher.com
               </a>{" "}
               ("Website").
             </p>
@@ -42,21 +44,21 @@ const index = () => {
               not use our Website or services.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 1. Services */}
-            <h2 className="text-2xl font-semibold mb-4">1. Services</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">1. Services</h2>
             <p className="mb-6">
-              Nexell Book Writing offers professional book writing, editing,
+              Inkspire Publisher offers professional book writing, editing,
               publishing, and marketing services. The scope of services and
               deliverables will be outlined in the individual agreements or
               invoices provided at the time of engagement.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 2. Use of Website */}
-            <h2 className="text-2xl font-semibold mb-4">2. Use of Website</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">2. Use of Website</h2>
             <p className="mb-4">
               You agree to use our Website only for lawful purposes and in
               accordance with these Terms. You must not:
@@ -68,28 +70,26 @@ const index = () => {
               <li>Attempt to gain unauthorized access to our systems</li>
             </ul>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 3. Intellectual Property */}
-            <h2 className="text-2xl font-semibold mb-4">3. Intellectual Property</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">3. Intellectual Property</h2>
             <p className="mb-6">
               All content on the Website, including but not limited to text,
-              images, graphics, logos, and software, is the property of Nexell
-              Book Writing or its content suppliers and is protected by
+              images, graphics, logos, and software, is the property of Inkspire Publisher or its content suppliers and is protected by
               copyright, trademark, and other intellectual property laws. You
               may not reproduce, distribute, modify, or use any content from
               this Website without our prior written consent.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 4. Client Content and Submissions */}
-            <h2 className="text-2xl font-semibold mb-4">
+            <h2 className="text-2xl font-semibold mb-4 text-navy">
               4. Client Content and Submissions
             </h2>
             <p className="mb-4">
-              When you submit manuscripts, ideas, or any other content to Nexell
-              Book Writing:
+              When you submit manuscripts, ideas, or any other content to Inkspire Publisher:
             </p>
             <ul className="list-disc list-inside mb-6 space-y-1">
               <li>You retain ownership of your content</li>
@@ -107,10 +107,10 @@ const index = () => {
               unless otherwise agreed upon in writing.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 5. Payment and Refunds */}
-            <h2 className="text-2xl font-semibold mb-4">5. Payment and Refunds</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">5. Payment and Refunds</h2>
             <p className="mb-4">
               All payments for services are due as agreed upon in the invoice or
               service agreement. Refunds may be granted only under the following
@@ -129,36 +129,36 @@ const index = () => {
               started or completed is non-refundable.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 6. Claims for Defects */}
-            <h2 className="text-2xl font-semibold mb-4">6. Claims for Defects</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">6. Claims for Defects</h2>
             <p className="mb-6">
               Claims for defects, damages, or shortages must be made by the
               customer in writing no later than 07 calendar days after delivery.
-              If no such claim is made, Nexell Book Writing and the customer
+              If no such claim is made, Inkspire Publisher and the customer
               will understand that the job has been accepted. By accepting the
-              job, the customer acknowledges that Nexell Book Writing's
+              job, the customer acknowledges that Inkspire Publisher's
               performance has fully satisfied all terms, conditions, and
-              specifications. Nexell Book Writing's liability will be limited to
+              specifications. Inkspire Publisher's liability will be limited to
               the quoted printing and binding price of defective goods without
               additional charge for special or consequential damages. As
               security for payment of any sum due under the terms of an
-              agreement, Nexell Book Writing has the right to hold and place a
-              lien on all customer property in Nexell Book Writing's possession.
+              agreement, Inkspire Publisher has the right to hold and place a
+              lien on all customer property in Inkspire Publisher's possession.
               This right applies even if credit has been extended, notes have
               been accepted, trade acceptances have been made, or payment has
               been guaranteed. If payment is not made, the customer is liable
               for all collection costs incurred.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 7. Limitation of Liability */}
-            <h2 className="text-2xl font-semibold mb-4">
+            <h2 className="text-2xl font-semibold mb-4 text-navy">
               7. Limitation of Liability
             </h2>
-            <p className="mb-4">Nexell Book Writing is not liable for:</p>
+            <p className="mb-4">Inkspire Publisher is not liable for:</p>
             <ul className="list-disc list-inside mb-6 space-y-1">
               <li>Any indirect, incidental, or consequential damages</li>
               <li>Delays caused by factors outside our control</li>
@@ -172,10 +172,10 @@ const index = () => {
               not exceed the amount paid by the client for those services.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 8. Confidentiality */}
-            <h2 className="text-2xl font-semibold mb-4">8. Confidentiality</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">8. Confidentiality</h2>
             <p className="mb-6">
               We respect your privacy and treat all client content and
               communications as confidential. We will not disclose your
@@ -186,39 +186,39 @@ const index = () => {
               <li>When required by law</li>
             </ul>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 9. Third-Party Links */}
-            <h2 className="text-2xl font-semibold mb-4">9. Third-Party Links</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">9. Third-Party Links</h2>
             <p className="mb-6">
               Our Website may contain links to third-party websites. We are not
               responsible for the content or privacy practices of such websites.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 10. Termination */}
-            <h2 className="text-2xl font-semibold mb-4">10. Termination</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">10. Termination</h2>
             <p className="mb-6">
               We reserve the right to suspend or terminate your access to our
               Website or services at our discretion, especially if you violate
               these Terms or engage in harmful conduct.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 11. Governing Law */}
-            <h2 className="text-2xl font-semibold mb-4">11. Governing Law</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">11. Governing Law</h2>
             <p className="mb-6">
               These Terms are governed by and construed in accordance with the
-              laws of the State of Demo, United States, without regard to
+              laws of the United States, without regard to
               conflict of law principles.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 12. Changes to These Terms */}
-            <h2 className="text-2xl font-semibold mb-4">
+            <h2 className="text-2xl font-semibold mb-4 text-navy">
               12. Changes to These Terms
             </h2>
             <p className="mb-6">
@@ -227,37 +227,38 @@ const index = () => {
               of the revised Terms.
             </p>
 
-            <hr className="border-gray-600 my-8" />
+            <hr className="border-gray-200 my-8" />
 
             {/* 13. Contact Us */}
-            <h2 className="text-2xl font-semibold mb-4">13. Contact Us</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-navy">13. Contact Us</h2>
             <p>
               For any questions or concerns regarding these Terms, please
               contact us:
             </p>
             <p className="mt-4">
-              <strong>Nexell Book Writing</strong>
+              <strong>Inkspire Publisher</strong>
               <br />
               Email:{" "}
               <a
-                href="mailto:demo@example.com"
-                className="text-mustard underline"
+                href="mailto:info@inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                demo@example.com
+                info@inkspirepublisher.com
               </a>
               <br />
               Website:{" "}
               <a
-                href="https://www.nexellbookwriting.com"
-                className="text-mustard underline"
+                href="https://www.inkspirepublisher.com"
+                className="text-[#c2610c] underline"
               >
-                www.nexellbookwriting.com
+                www.inkspirepublisher.com
               </a>
             </p>
           </div>
         </section>
-        <Footer />
-      </main>
+        </main>
+        <SiteFooter />
+      </QuotePopupProvider>
     </>
   );
 };

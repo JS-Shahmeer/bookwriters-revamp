@@ -11,6 +11,17 @@ import ProcessSection from "./ProcessSection";
 import HighlightsSection from "./HighlightsSection";
 import FeaturesSection from "./FeaturesSection";
 
+const whyHeading = (label) => [
+  [
+    { text: "Why", className: "text-navy" },
+    { text: "Choose", className: "text-sage", accent: true },
+  ],
+  [
+    { text: "INKSPIRE", className: "text-navy" },
+    { text: `${label}?`, className: "text-sage", accent: true },
+  ],
+];
+
 export default function BookWritingPage({
   meta,
   hero,
@@ -19,7 +30,6 @@ export default function BookWritingPage({
   highlights,
   features,
   faqs,
-  faqImage,
   testimonials,
   contact,
   service,
@@ -29,25 +39,30 @@ export default function BookWritingPage({
       <ServiceHero
         nextSectionId="about"
         bookCover={hero.bookCover}
+        image={hero.image}
         title={
-          <h1 className="text-4xl leading-tight md:text-5xl xl:text-[56px]">
+          <h1 className="text-4xl leading-tight md:text-5xl xl:text-[clamp(2.25rem,4.9vh,56px)]">
             {hero.title} <span className="text-sage">{hero.highlightedText}</span>
           </h1>
         }
         description={hero.description}
       />
       <IntroSection {...intro} />
-      <ProcessSection {...process} />
+      <ProcessSection
+        {...process}
+        heading={hero.bookCover ? whyHeading(`${hero.bookCover.title} ${hero.bookCover.accent}`) : undefined}
+      />
       <HighlightsSection {...highlights} />
       <FeaturesSection {...features} />
       <WorkSection cta="Start My Book" />
       <TestimonialsSection testimonials={testimonials} cta="Join Our Happy Authors" />
       <LogoMarquee />
-      <FaqSection faqs={faqs} image={faqImage?.src} imageAlt={faqImage?.alt} cta="Still Have Questions? Ask Us" />
+      <FaqSection faqs={faqs} cta="Still Have Questions? Ask Us" />
       <CtaFormSection
         title={contact.title}
         accent={contact.highlightedText}
         description={contact.description}
+        image={contact.image}
         service={service ?? `${hero.bookCover?.title} ${hero.bookCover?.accent}`}
       />
     </SiteLayout>

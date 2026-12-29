@@ -59,7 +59,7 @@ const HomeSectionSix = () => {
             <Link
               key={index}
               href={service.href}
-              className="rounded-3xl border-2 border-[#f2cc8f] hover:border-sage bg-[#0000001f] transition-all backdrop-blur-xs"
+              className="rounded-3xl border-2 border-sage/50 hover:border-sage bg-[#0000001f] transition-all backdrop-blur-xs"
             >
               <div className="px-4 py-6 mx-auto text-center flex flex-col items-center">
                 <Image

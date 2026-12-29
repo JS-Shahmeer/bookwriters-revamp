@@ -7,7 +7,7 @@ import { EbookActions } from "./EbookButtons";
 export default function EbookHero({ title, subtitle, paragraphs, image, imageAlt }) {
   return (
     <section className="bg-navy pb-[58px] pt-36 lg:pb-[70px] lg:pt-44">
-      <div className="mx-auto grid max-w-[1080px] items-center gap-[34px] px-5 text-center sm:px-8 lg:grid-cols-[minmax(0,.95fr)_minmax(0,1.05fr)] lg:gap-14 lg:text-left">
+      <div className="mx-auto grid max-w-[1280px] items-center gap-[34px] px-5 text-center sm:px-8 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:gap-14 lg:text-left">
         <div className="mx-auto max-w-[680px] lg:mx-0 lg:max-w-[540px]">
           <DisplayHeading as="h1" light className="text-[44px] !leading-[.96] sm:text-[clamp(48px,5vw,64px)]">
             {title}
@@ -23,7 +23,7 @@ export default function EbookHero({ title, subtitle, paragraphs, image, imageAlt
         </div>
 
         <div className="flex justify-center">
-          <Image src={image} alt={imageAlt} priority sizes="383px" className="h-auto w-full max-w-[300px] sm:max-w-[383px]" />
+          <Image src={image} alt={imageAlt} priority sizes="(min-width: 1024px) 680px, 90vw" className="h-auto w-full max-w-[680px]" />
         </div>
       </div>
     </section>

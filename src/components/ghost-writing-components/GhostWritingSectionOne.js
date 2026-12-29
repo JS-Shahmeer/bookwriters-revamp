@@ -28,7 +28,7 @@ const GhostWritingSectionOne = () => {
               that you can concentrate on sharing your message with the world.
             </p>
             <p className="text-navy mb-4">
-              <Link href="/"> At Nexell, </Link> what you need to know about us
+              <Link href="/"> At Inkspire, </Link> what you need to know about us
               is that we don’t just stop at writing. We are a whole package, and
               we will provide you with guidance through the{" "}
               <Link href="/book-publishing"> publishing process </Link> and{" "}

@@ -26,4 +26,4 @@ Disallow: /term/
 Disallow: /privacy/
 Disallow: /terms/
 Disallow: /privacy-policy/
-sitemap: https://www.nexellbookwriting.com/sitemap.xml
+sitemap: https://www.inkspirepublisher.com/sitemap.xml

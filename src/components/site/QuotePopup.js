@@ -8,25 +8,25 @@ import { DISCOUNT_LABEL } from "./siteContent";
 import PopupBook from "../../../public/ebookwriting-page-assets/section-three/right-book.png";
 
 const AUTO_OPEN_DELAY_MS = 4000;
-const SEEN_KEY = "nexell-quote-popup-seen";
+const SEEN_KEY = "inkspire-quote-popup-seen";
 
 const QuotePopupContext = createContext(() => {});
 
 export const useQuotePopup = () => useContext(QuotePopupContext);
 
-export function QuotePopupProvider({ children }) {
+export function QuotePopupProvider({ children, autoOpen = true }) {
   const [isOpen, setIsOpen] = useState(false);
   const open = useCallback(() => setIsOpen(true), []);
   const close = useCallback(() => setIsOpen(false), []);
 
   useEffect(() => {
-    if (sessionStorage.getItem(SEEN_KEY)) return;
+    if (!autoOpen || sessionStorage.getItem(SEEN_KEY)) return;
     const timer = setTimeout(() => {
       sessionStorage.setItem(SEEN_KEY, "1");
       setIsOpen(true);
     }, AUTO_OPEN_DELAY_MS);
     return () => clearTimeout(timer);
-  }, []);
+  }, [autoOpen]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -112,7 +112,7 @@ function QuotePopup({ isOpen, onClose }) {
             <button
               type="submit"
               disabled={loading}
-              className="cursor-pointer rounded-[10px] bg-navy py-3 text-white transition hover:bg-sage disabled:opacity-60 poppins-medium sm:col-span-2"
+              className="cursor-pointer rounded-[10px] bg-sage py-3 text-white transition hover:bg-navy disabled:opacity-60 poppins-medium sm:col-span-2"
             >
               {loading ? "Sending..." : "Submit Now"}
             </button>

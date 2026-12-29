@@ -1,7 +1,8 @@
 "use client";
 import React, { useEffect, useState } from "react";
+import Image from "next/image";
+import Logo from "../../../public/logo/inkspire-stacked-color.png";
 
-const LETTERS = "NEXELL".split("");
 const MIN_DISPLAY_MS = 1500;
 const EXIT_MS = 700;
 
@@ -53,20 +54,8 @@ export default function Preloader() {
           leaving ? "opacity-0" : ""
         }`}
       >
-        <div className="size-[9em] animate-spin rounded-full border-[10px] border-black/10 border-t-navy" />
-        <div className="mt-10 flex select-none gap-3 perspective-distant">
-          {LETTERS.map((letter, index) => (
-            <span key={index} className="relative text-7xl text-black/25 poppins-bold">
-              {letter}
-              <span
-                className="absolute inset-0 text-navy opacity-0 animate-letter"
-                style={{ animationDelay: `${index * 0.2}s` }}
-              >
-                {letter}
-              </span>
-            </span>
-          ))}
-        </div>
+        <Image src={Logo} alt="" priority className="h-56 w-auto animate-pulse object-contain" />
+        <div className="mt-8 size-12 animate-spin rounded-full border-[5px] border-black/10 border-t-sage" />
       </div>
     </div>
   );

@@ -1,34 +1,36 @@
 import React from "react";
 import Image from "next/image";
 import ChooseImage from "../../../public/homepage-assets/section-four/section-four-right.webp";
-import ScrollSlideHeading from "@/components/site/ScrollSlideHeading";
+import InlineHeading from "@/components/site/InlineHeading";
 import { LiveChatButton, QuoteButton } from "@/components/site/Buttons";
 import { WHY_CHOOSE_HEADING } from "@/components/site/siteContent";
 
-export default function WhyChooseSection() {
-  return (
-    <section className="overflow-hidden py-20">
-      <div className="mx-auto w-[88vw] max-w-7xl">
-        <ScrollSlideHeading
-          lines={WHY_CHOOSE_HEADING}
-          className="text-6xl leading-none md:text-8xl xl:text-[100px]"
-        />
+const DEFAULT_WHY = {
+  title: "Written With Your",
+  accent: "Voice First",
+  text: "Good ghostwriting starts with listening. We get to know your idea, your audience and the way you talk before a single chapter is drafted. From there, we work as your writing partner and sounding board, whether you are building a fictional world or telling the story of your own life.",
+};
 
-        <div className="mt-16 grid items-center gap-12 lg:grid-cols-2">
+/**
+ * `image` swaps the default book mockup for a page's own illustration.
+ * `heading` and `why` let a service page use its own wording.
+ */
+export default function WhyChooseSection({ image, heading = WHY_CHOOSE_HEADING, why = DEFAULT_WHY }) {
+  return (
+    <section className="overflow-hidden py-14">
+      <div className="mx-auto w-[88vw] max-w-7xl">
+        <InlineHeading
+          lines={heading} className="text-3xl leading-tight md:text-5xl xl:text-[clamp(3rem,4.4vw,72px)] poppins-bold" />
+
+        <div className="mt-10 grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <h2 className="text-4xl leading-tight text-black md:text-5xl">
-              Written With
-              <br />
-              Your <span className="text-sage">Voice First</span>
+            <h2 className="text-4xl leading-tight text-navy md:text-[clamp(2rem,4.6vh,48px)]">
+              {why.title} <span className="text-sage">{why.accent}</span>
             </h2>
-            <p className="mt-6 text-black/80">
-              Imagine working with someone who truly gets your idea. That’s how every project starts
-              at Nexell. We are your co-author, your sounding board and your creative motivator,
-              whether you want to build a fictional world or tell a life story filled with emotion.
-              Our writers have helped hundreds of American authors go from notebook scribbles to a
-              published book.
+            <p className="mt-5 text-navy/80">
+              {why.text}
             </p>
-            <div className="mt-10 flex flex-wrap items-center gap-[30px]">
+            <div className="mt-8 flex flex-wrap items-center gap-[30px]">
               <QuoteButton />
               <LiveChatButton variant="dark" />
             </div>
@@ -36,9 +38,9 @@ export default function WhyChooseSection() {
 
           <div className="flex justify-center">
             <Image
-              src={ChooseImage}
-              alt="Professional book writers in the USA"
-              className="h-auto max-h-[400px] w-full object-contain lg:w-auto"
+              src={image ?? ChooseImage}
+              alt="Professional book writers for authors in the USA"
+              className={`h-auto w-full object-contain lg:w-auto ${image ? "max-h-[48vh]" : "max-h-[36vh]"}`}
             />
           </div>
         </div>

@@ -6,22 +6,15 @@ import Icon3 from "../../../public/bookwriting-pages-assets/fiction-writing-asse
 import Icon4 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico4.png";
 import MiddleImg from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/men-ico.webp";
 import Link from "next/link";
-import FaqImage from "../../../public/bookwriting-pages-assets/fiction-writing-assets/hero-section/hero-right.webp";
 
 export default function FictionWritingPage() {
   const intro = {
-    title: "Fiction That Captivates and Keeps Your Readers Hooked",
-    subtitle: "Fiction Writing Services USA - Not Real, But Unreal!",
+    title: "Fiction That Grabs Readers and Keeps Them Hooked",
+    subtitle: "Fiction Writing Services for Authors in the USA",
     description: (
       <>
-        If you’ve been searching for a fiction writer near me, cheers, because
-        you’ve found your home. Our fiction ghostwriters are pros at turning
-        your vision into fully developed novels that will touch your readers’
-        minds and hearts. We will customize every detail to your vision, be it
-        building immersive fictional worlds or refining character arcs and
-        shaping influential plotlines. As a leading fiction{" "}
-        <Link href="/">book writing</Link> company, we invite you to
-        explore our skills and let us make you an industry-leading author.
+        Looking for a fiction writer who understands your story? Our fiction ghostwriters turn your ideas into complete novels with characters readers care about. From building a fictional world to tightening a plot, we shape every detail around your vision. As a{" "}
+        <Link href="/">book writing</Link> company, we would love to show you what we can do with yours.
       </>
     ),
 
@@ -30,12 +23,12 @@ export default function FictionWritingPage() {
 
   const hiringProcess = {
     leftTagline: "Get Your Incredible Story Published By",
-    leftTitle: "Hire Fiction Ghostwriter with Nexell",
+    leftTitle: "Hire a Fiction Ghostwriter at Inkspire",
     leftDescription:
-      "Your idea means something, and we get it. That’s why authors in the USA choose us for their fiction ghostwriting. We are chosen because:",
+      "Your idea matters to you, so it matters to us. Here is why authors trust us with their fiction:",
     leftDescription2:
-      "When you hire a ghostwriter from us, you won’t just get pages. You will gain a trusted partner in your creative journey.",
-    rightTagline: "GhostWriting Process",
+      "When you hire a ghostwriter from Inkspire, you get more than pages. You get a creative partner from the first idea to the final draft.",
+    rightTagline: "Ghostwriting Process",
     rightTitle: (
       <>
         <span className="text-mustard leading-normal">Crafting Fiction That</span>
@@ -44,42 +37,41 @@ export default function FictionWritingPage() {
     ),
     rightPara: (
       <>
-        <span>We shape your ideas into vivid fiction that reflects your tone, pace, and emotional depth.</span>
+        <span>We turn your ideas into vivid fiction that matches your tone, pacing and emotional depth.</span>
       </>
     ),
     steps: [
-      "We customize our storytelling to showcase your tone, pace, and emotion.",
-      "We keep the process clear and personal, and eliminate the confusion.",
-      "We treat your idea with respect as it’s our own mission too.",
+      "We match the storytelling to your tone, pacing and mood.",
+      "We keep the process clear and personal, with no confusing steps.",
+      "We treat your idea with the same care we would give our own.",
     ],
   };
 
   const highlights = {
-    tagline: "Why Choose Nexell Book Writing ",
+    tagline: "Why Hire Our Fiction Writers",
     title: (
       <>
         We provide
-        <span className="text-sage"> fiction writing services USA </span> that
-        are delivered on time and guided by a process that keeps you in control.
+        <span className="text-sage"> fiction writing services USA </span> delivered on a clear schedule, with you in control of the story.
       </>
     ),
     description:
-      "Take the first step today toward completing your book by contacting us. Tell us where you are in your thought process, and we will sprinkle our magic through professional fiction book writing. It’s truly your time to shine as a bestselling author.",
+      "Ready to finish your novel? Tell us where you are, whether it is a single scene or a half-written draft, and we will help you plan what comes next.",
     features: [
       {
         title: "Unlimited Revisions",
         description:
-          "Stories evolve, and your version should too. If you change your mind about a character or plotline, we are happy to make the necessary adjustments. We offer unlimited edits so your manuscript feels just right to you.",
+          "Stories change as they grow. If you rethink a character or a twist, we will rework it until the manuscript feels right.",
       },
       {
-        title: "Fiction-Ready Designers",
+        title: "Covers Made for Fiction",
         description:
-          "A great book deserves a cover that grabs attention. Our design team focuses on layout, typography, and visuals that fit your story perfectly. So the right readers stop, look, and read.",
+          "Your cover is the first thing readers see. Our designers match the artwork, type and layout to your genre so your novel catches the right eye.",
       },
       {
-        title: "Award-Winning Writers",
+        title: "Genre-Savvy Writers",
         description:
-          "Our in-house team has published authors, journalists, and storytelling professionals who have worked in all genres. They know how to write stories that feel immersive and emotionally real.",
+          "We pair you with a writer who knows your genre, from its pacing to what its readers expect, and who can make a scene feel real.",
       },
     ],
   };
@@ -91,32 +83,32 @@ export default function FictionWritingPage() {
       </>
     ),
     description:
-      "We don’t just write books. We deliver your message, voice, and brand to the right people. Here is how our fiction book writing services make your journey rewarding.",
+      "Writing a novel together should feel exciting, not stressful. Here is what you can expect from our fiction writing services.",
     middleImage: MiddleImg,
     features: [
       {
         icon: Icon1,
         title: "Always On Time",
         description:
-          "We follow a structured process that keeps your book moving without delays. You will always know what’s next and when to expect it.",
+          "We follow a structured plan, so you always know what is happening now and when to expect the next draft.",
       },
       {
         icon: Icon2,
         title: "Unlimited Revisions",
         description:
-          "If you want to adjust a scene, a chapter, or even a major plotline, we will happily revise until it feels right.",
+          "Want to change a scene, a chapter or a whole plotline? We will keep revising until it works.",
       },
       {
         icon: Icon3,
         title: "Cover Design That Works",
         description:
-          "People do judge a book by its cover. Our designers create layouts and visuals that make readers stop, look, and want to read more.",
+          "Readers do judge a book by its cover. We design covers that make them stop, look and want to read on.",
       },
       {
         icon: Icon4,
-        title: "Writers with Real Experience",
+        title: "Writers Who Know Fiction",
         description:
-          "Our in-house team includes award-winning authors, editors, and specialists across genres. You’ll work with someone who truly understands fiction.",
+          "Your writer and editor understand character, structure and dialogue, and they know how to keep the pages turning.",
       },
     ],
   };
@@ -125,78 +117,72 @@ export default function FictionWritingPage() {
     {
       question: "Can I hire someone to write my fiction book for me?",
       answer:
-        "Yes, you can. Many authors choose to work with ghostwriters when they have a great idea but need help turning it into a full story. It’s a common and trusted process.",
+        "Yes. Many authors have a great idea but need help turning it into a full story. Working with a ghostwriter is a common and trusted way to do that.",
     },
     {
       question: "Will the ghostwriter write the entire book?",
       answer:
-        "If you want them to. Some writers come to us with a few pages or just a rough idea, while others have a full outline. We can take over wherever you are in the process.",
+        "If you want them to. Some clients bring a rough idea and others a detailed outline. We can start wherever you are.",
     },
     {
       question: "Who owns the rights to the finished book?",
       answer:
-        "You do. Once the final draft is approved, the copyright belongs entirely to you. Your name goes on the book.",
+        "You do. Once you approve the final draft, the copyright is yours and your name goes on the book.",
     },
     {
       question: "Can I stay involved in the writing process?",
       answer:
-        "Of course. We’ll check in regularly to make sure the story reflects your vision and voice. You’ll be part of every major decision along the way.",
+        "Of course. We check in regularly so the story stays true to your vision, and you have a say in every major decision.",
     },
     {
       question: "What types of fiction do you write?",
       answer:
-        "We cover a wide range from mystery, romance, and fantasy to drama, historical fiction, and science fiction. If you have a genre in mind, we’ll match you with a writer who knows it well.",
+        "Mystery, romance, fantasy, drama, historical fiction, science fiction and more. Tell us your genre and we will match you with a writer who knows it.",
     },
     {
       question: "Will you help shape the characters and plot?",
       answer:
-        "Yes. Strong storytelling needs strong characters. We’ll help refine personalities, motivations, and plot turns to keep your story engaging.",
+        "Yes. We help you sharpen personalities, motives and turning points so the story holds together and keeps readers interested.",
     },
     {
       question: "What if I’ve already written part of my book?",
       answer:
-        "That’s totally fine. We can continue where you left off, improve what you’ve written, or help restructure it into a stronger draft.",
+        "That works too. We can pick up where you left off, polish what you have or restructure it into a stronger draft.",
     },
     {
       question: "Do you help with publishing after the book is finished?",
       answer:
-        "Yes, we do. We offer support with formatting, editing, and getting your book ready for print or digital release. We can also help with next steps like self-publishing or pitching to agents.",
+        "Yes. We can help with editing, formatting and preparing your book for print or digital release, as well as next steps such as self-publishing or approaching agents.",
     },
     {
       question: "Will everything I share stay private?",
       answer:
-        "Absolutely. Your story, notes, and personal information will remain 100% confidential. We sign NDAs and take your privacy seriously.",
+        "Yes. Your story, notes and personal details stay confidential, and we are happy to sign an NDA.",
     },
   ];
 
   const testimonials = [
     {
-      text: "Had this story half done forever. Nexell took my ideas and made them so real. Felt like my voice was just way better. Seriously fantastic job!",
+      text: "Had this story half done forever. Inkspire took my ideas and made them so real. Felt like my voice was just way better. Seriously fantastic job!",
       name: "Jason R.",
     },
     {
-      text: "Nexell asked all the right questions and turned my chaos into a real book. Didn’t expect writing to feel this personal!",
+      text: "Inkspire asked all the right questions and turned my chaos into a real book. Didn’t expect writing to feel this personal!",
       name: "Meera D.",
     },
     {
-      text: "Watching my fantasy world come alive with Nexell was unreal. The tone was spot on and the story was way more creative than I imagined.",
+      text: "Watching my fantasy world come alive with Inkspire was unreal. The tone was spot on and the story was way more creative than I imagined.",
       name: "S.L. Garner",
     },
   ];
 
   const hero = {
-    title: "Open the Door to Your Imagination with Our Fiction Book",
+    title: "Open the Door to Your Imagination with Our Fiction",
     highlightedText: "Writing Services in the USA",
     description: (
       <>
-        Imagine that your story is unfolding like a secret whispered on
-        pages. Fiction writing is not just about telling a tale. It’s
-        about inviting the readers into the world that only you can
-        visualize. When you hire us, you tap into creative collaboration
-        with our talented fiction{" "}
-        <Link href="/ghost-writing-services">ghostwriter</Link> who breathes life
-        into your characters, themes, and plot. We are not here to impress
-        you with sweet talk. See for yourself what our team is capable of.
+        A good story draws readers in from the first page. Fiction writing is more than telling what happened. It invites people into a world only you can see. When you hire our fiction{" "}
+        <Link href="/ghost-writing-services">ghostwriter</Link> team, you get writers who bring your characters, themes and plot to life. Our novel writing service covers everything from the first outline to the final draft, so you can focus on the story only you can tell.
       </>
     ),
     bookCover: { title: "Fiction", accent: "Writing" },
@@ -205,14 +191,14 @@ export default function FictionWritingPage() {
   const contact = {
     title: "Get Started on",
     highlightedText: "Your Fiction Book Writing",
-    description: "Got questions or ideas you want to talk about? We are here to make publishing and promoting your book a piece of cake. Just reach out because we love talking books!",
+    description: "Have a question or a story idea you want to talk through? Send us a message. We love talking about books.",
   };
 
   return (
     <BookWritingPage
       meta={{
-        title: "Fiction Book Writing Services USA | Nexell Book Writing",
-        description: "Bring your fictional world to life with our expert writers. Compelling plots, vivid characters & page-turning storytelling. Hire a fiction ghostwriter today free consultation.",
+        title: "Fiction Writing Services USA | Hire a Fiction Ghostwriter",
+        description: "Hire a fiction ghostwriter to turn your idea into a finished novel. Our fiction writing services cover plot, characters, editing and publishing. Free quote.",
       }}
       hero={hero}
       intro={intro}
@@ -220,7 +206,6 @@ export default function FictionWritingPage() {
       highlights={highlights}
       features={features}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Fan of fiction novels" }}
       testimonials={testimonials}
       contact={contact}
     />

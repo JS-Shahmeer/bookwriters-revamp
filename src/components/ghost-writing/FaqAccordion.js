@@ -1,6 +1,8 @@
 "use client";
 import React, { useId, useState } from "react";
 import { Minus, Plus } from "lucide-react";
+import { faqSchema } from "@/lib/seo";
+import JsonLd from "@/components/site/JsonLd";
 import SectionTitle from "./SectionTitle";
 
 /** Stacked accordion; one answer open at a time, the first open by default. */
@@ -52,6 +54,7 @@ export default function FaqAccordion({ title, items }) {
           })}
         </div>
       </div>
+      <JsonLd data={faqSchema(items)} />
     </section>
   );
 }

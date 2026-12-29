@@ -1,41 +1,41 @@
 import BookWritingPage from "@/components/book-writing/BookWritingPage";
-import ImgRight from "../../../public/bookwriting-pages-assets/non-fiction-writing-assets/section-one/section-one-right.png";
+import HeroBooks from "../../../public/bookwriting-pages-assets/non-fiction-writing-assets/nonfiction-hero-books.webp";
+import ThreeSteps from "../../../public/bookwriting-pages-assets/non-fiction-writing-assets/nonfiction-three-steps.webp";
+import FormBooks from "../../../public/bookwriting-pages-assets/non-fiction-writing-assets/nonfiction-form-books.webp";
 import Icon1 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico1.png";
 import Icon2 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico2.png";
 import Icon3 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico3.png";
 import Icon4 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico4.png";
 import MiddleImg from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/men-ico.webp";
 import Link from "next/link";
-import FaqImage from "../../../public/bookwriting-pages-assets/non-fiction-writing-assets/hero-section/hero-right.webp";
 
 export default function NonFictionWritingPage() {
   const intro = {
     title: "Non-Fiction Books That Read Like a Conversation",
-    subtitle: "Creative non-fiction ghostwriter that truly makes a difference",
+    subtitle: "Creative Non-Fiction Ghostwriting That Makes a Difference",
     description:
-      "Our non-fiction book writers specialize in turning raw concepts into books that inform, inspire, or simply make sense. Whether you’re teaching, reflecting, or sharing expertise, we help shape the flow, language, and logic in ways that keep readers engaged. We don’t just write books. We help people create work that readers want to finish. We’ve worked with professionals, educators, industry leaders, and everyday individuals with extraordinary experiences. No matter where you’re starting, we’ll help you tell it in a way that feels grounded and personal without overcomplicating the process.",
-    image: ImgRight,
-    alt: "non fiction writing services",
+      "Our non-fiction book writers turn raw ideas into books that inform, inspire and make sense. Whether you are teaching, reflecting or sharing expertise, we shape the structure, language and logic so readers stay with you. We work with professionals, educators, business leaders and everyday people with remarkable experiences. Wherever you are starting, we help you tell it in a way that feels grounded and personal, without overcomplicating things.",
+    image: ThreeSteps,
+    wideImage: true,
+    alt: "Non-fiction writing services",
   };
 
   const hiringProcess = {
-    leftTagline: "Hire Non-Fiction Ghostwriter Who Knows the Deal",
-    leftTitle: "Nexell Non-Fiction Writing",
+    leftTagline: "Hire a Non-Fiction Ghostwriter You Can Rely On",
+    leftTitle: "Inkspire Non-Fiction Writing",
     leftDescription: (
       <>
-        Get full writing help without the stress. Our non-
+        Get full writing support without the stress. Our non-
         <Link href="/fiction-writing">fiction ghostwriter </Link>
-        handles the heavy lifting. You bring the idea, we build the book.{" "}
+        handles the heavy lifting. You bring the idea, and we help build the book.{" "}
       </>
     ),
     leftDescription2: (
       <>
-        Hiring <Link href="/ghost-writing-services"> a ghostwriter </Link> from us means
-        that your book will be 10% ghostwritten, you will have full rights, and
-        your name will always go on the cover.
+        Hiring <Link href="/ghost-writing-services"> a ghostwriter </Link> from us means you can have your book fully ghostwritten, keep the rights and put your name on the cover.
       </>
     ),
-    rightTagline: "GhostWriting Process",
+    rightTagline: "Ghostwriting Process",
     rightTitle: (
       <>
         <span className="text-mustard leading-normal">Your Expertise, Transformed </span>
@@ -44,48 +44,44 @@ export default function NonFictionWritingPage() {
     ),
     rightPara: (
       <>
-        <span>Your insights become a well-structured, voice-matched manuscript grounded in precision and credibility.</span>
+        <span>Your insights become a well-structured manuscript, written in your voice and grounded in accuracy.</span>
       </>
     ),
     steps: [
-      "We listen to your concepts and ideas to research and create a precise, chapter-by-chapter outline before we start writing a single word.",
-      "Your book should sound like you, and we write to match your voice and tone, be it casual, formal, thoughtful, or instructional.",
-      "Accuracy is one of the keys, and we sure know that. We double-check all the information so your message remains impactful and trustworthy.",
+      "We listen to your ideas, research the subject and build a chapter-by-chapter outline before we write a word.",
+      "Your book should sound like you, so we match your tone, whether it is casual, formal, reflective or instructional.",
+      "Accuracy matters. We check the information in your book so your message stays credible.",
     ],
   };
 
   const highlights = {
-    tagline: "Why Nexell Book Writing ",
+    tagline: "Why Hire Our Non-Fiction Writers",
     title: (
       <>
-        We Write Non-fiction Books with Clarity
-        <span className="text-sage"> and Deadlines That Actually </span> Make
-        Sense and Keep You Stress-free.
+        Non-Fiction Books Written with Clarity
+        <span className="text-sage"> on a Clear Schedule </span> That Keeps Your Project Stress-Free.
       </>
     ),
     description: (
       <>
-        We are here to spark magic into your interesting reality through
-        creative non-fiction book writing. Our non-fiction ghostwriter for hire
-        focuses on structuring your content for greater influence on your
-        readers, whether you want us to write a memoir, guide, or <Link href="/business-book-writing"> business book. </Link>
+        Our non-fiction ghostwriters structure your material so it lands with readers, whether you are writing a memoir, a guide or a <Link href="/business-book-writing"> business book. </Link>
       </>
     ),
     features: [
       {
         title: "Unlimited Revisions",
         description:
-          "Stories evolve, and your version should too. If you change your mind about a character or plotline, we are happy to make the necessary adjustments. We offer unlimited edits so your manuscript feels just right to you.",
+          "New research or a new angle? We will update sections and whole chapters until the book says what you mean.",
       },
       {
-        title: "Fiction-Ready Designers",
+        title: "Clear Book Design",
         description:
-          "A great book deserves a cover that grabs attention. Our design team focuses on layout, typography, and visuals that fit your story perfectly. So the right readers stop, look, and read.",
+          "Our designers plan a cover and layout that make your subject easy to recognize and your ideas easy to follow.",
       },
       {
-        title: "Award-Winning Writers",
+        title: "Research-Minded Writers",
         description:
-          "Our in-house team has published authors, journalists, and storytelling professionals who have worked in all genres. They know how to write stories that feel immersive and emotionally real.",
+          "We pair you with a writer who can handle sources, interviews and complex ideas, then explain them in plain language.",
       },
     ],
   };
@@ -97,32 +93,32 @@ export default function NonFictionWritingPage() {
       </>
     ),
     description:
-      "We are the best in the business, a non-fiction book writing company that works with you from idea to execution. We invite you to discuss your idea and see for yourself what our team can do.",
+      "As your non-fiction book writing company, we work with you from the first idea to the finished manuscript. Tell us about your idea and see what our team can do.",
     middleImage: MiddleImg,
     features: [
       {
         icon: Icon1,
         title: "Clear Communication",
         description:
-          "We don’t have any hidden steps or confusing processes. We will explain everything before we begin and stay in touch throughout.",
+          "No hidden steps or confusing processes. We explain everything before we begin and stay in touch throughout.",
       },
       {
         icon: Icon2,
         title: "Structured and Flexible",
         description:
-          "We work around your availability and feedback style with a writing plan that’s easy to follow and adjust.",
+          "We work around your schedule and feedback style with a writing plan that is easy to follow and adjust.",
       },
       {
         icon: Icon3,
-        title: "No Fillers. Just Substance.",
+        title: "No Filler. Just Substance.",
         description:
-          "We dodge the fluff and focus on value. All the sections we write have a purpose, no recycled ideas or overused phrasing.",
+          "We cut the fluff and focus on value. Each section earns its place, without recycled ideas or tired phrases.",
       },
       {
         icon: Icon4,
         title: "Lasting Results",
         description:
-          "It’s all yours once it’s done. We write everything for long-term value, whether you want to self-publish, query agents, or use your book in your field.",
+          "It is all yours when we finish. We write for lasting value, whether you self-publish, query agents or use your book in your field.",
       },
     ],
   };
@@ -131,57 +127,57 @@ export default function NonFictionWritingPage() {
     {
       question: "Can I hire someone to write my non-fiction book for me?",
       answer:
-        "Yes. That’s exactly what we do. You bring the knowledge or story, and we turn it into a finished book with your name on it.",
+        "Yes. That is what we do. You bring the knowledge or story, and we turn it into a finished book with your name on it.",
     },
     {
       question: "How do I know the writer will understand my topic?",
       answer:
-        "We pair you with a non-fiction ghostwriter who has experience in or knowledge of your subject. You’re never handed off to someone random.",
+        "We pair you with a non-fiction ghostwriter who has experience with or knowledge of your subject.",
     },
     {
       question: "Will I be involved in the writing process?",
       answer:
-        "Yes, we will keep you in the loop, share drafts regularly, and revise them according to your feedback. Everything will go as per your liking.",
+        "Yes. We keep you in the loop, share drafts regularly and revise them based on your feedback.",
     },
     {
       question: "Can you help me with publishing too?",
       answer:
-        "Yes. We can help you with self-publishing or prepare your manuscript for traditional submission.",
+        "Yes. We can help you self-publish or prepare your manuscript for traditional submission.",
     },
     {
       question: "Will you keep my content confidential?",
       answer:
-        "100%. Everything will stay confidential, and you will have full ownership of your book and ideas.",
+        "Yes. Your material stays confidential, and you keep full ownership of your book and ideas.",
     },
     {
       question: "What if I don’t like the first draft?",
       answer:
-        "Not a problem. That’s what revisions are for. We will work with you until it feels right to you.",
+        "That is what revisions are for. We will keep working on it with you until it feels right.",
     },
     {
       question: "Can you take my notes and turn them into a book?",
       answer:
-        "Definitely. We have worked from outlines, journal entries, recordings, and even napkin scribbles. So don’t worry about it and trust us with the process.",
+        "Yes. We have worked from outlines, journal entries, recordings and even scribbled notes, so send us what you have.",
     },
     {
       question: "What formats do you deliver in?",
       answer:
-        "We deliver final drafts in Word and PDF. We can also format for Kindle or print if requested.",
+        "We deliver final drafts in Word and PDF. We can also format your book for Kindle or print on request.",
     },
     {
       question: "How long does it take to write a non-fiction book?",
       answer:
-        "Most of our projects take around 4–6 months, but it depends on the length and complexity of your project.",
+        "Most projects take about 4 to 6 months, depending on length and complexity.",
     },
   ];
 
   const testimonials = [
     {
-      text: "Didn’t think I’d ever write a book, but Nexell made it simple. Their non-fiction ghostwriter actually cared about my topic felt like a real collaboration.",
+      text: "Didn’t think I’d ever write a book, but Inkspire made it simple. Their non-fiction ghostwriter actually cared about my topic, and it felt like a real collaboration.",
       name: "Lucas D.",
     },
     {
-      text: "I sent a mess of voice notes and notes from my journal. Nexell turned it into a book I’m proud to have my name on.",
+      text: "I sent a mess of voice notes and notes from my journal. Inkspire turned it into a book I’m proud to have my name on.",
       name: "Nia B.",
     },
     {
@@ -189,39 +185,35 @@ export default function NonFictionWritingPage() {
       name: "Kevin R.",
     },
     {
-      text: "Honestly, I’d been stuck for years. Nexell’s team gave me momentum and helped me finish what I started.",
+      text: "Honestly, I’d been stuck for years. Inkspire’s team gave me momentum and helped me finish what I started.",
       name: "Sarah T.",
     },
   ];
 
   const hero = {
-    title: "Hire Top Non-Fiction Writing Services in USA Near You ",
-    highlightedText: " and Watch Your Story Turn Into Something Magical.",
+    image: HeroBooks,
+    title: "Hire Non-Fiction Book Writing Services in the USA ",
+    highlightedText: " and Turn What You Know into a Book.",
     description: (
       <>
-        Nonfiction writing resonates because it feels honest, thoughtful,
-        and genuine. At <Link href="/"> Nexell </Link>, we take pride in
-        providing non-fiction writing services for people like you who
-        have something to say that’s worth reading, but need help putting
-        it into the right words. We are the partner you have been
-        searching for, offering memoirs, how-to guides, and subject-driven
-        books. Let us help you write what matters.
+        Good non-fiction feels honest, thoughtful and real. At <Link href="/"> Inkspire </Link>, we help people who have something worth saying but want support putting it into words. From memoirs and how-to guides to subject-driven books, our non-fiction ghostwriters help you write what matters. Our non-fiction book writing services cover the research, the structure and every chapter, so you can stay focused on what you know best.
       </>
     ),
     bookCover: { title: "Non-Fiction", accent: "Writing" },
   };
 
   const contact = {
+    image: FormBooks,
     title: "Let’s Write",
     highlightedText: "Something That Matters",
-    description: "Tell us your idea, your subject, or your story. We’ll take it from there — no pressure, no confusion. Just clear, honest help from people who know how to write good books.",
+    description: "Tell us your idea, your subject or your story, and we will take it from there. No pressure and no confusion, just honest help from people who write books.",
   };
 
   return (
     <BookWritingPage
       meta={{
-        title: "Non-Fiction Book Writing Services USA | Nexell Book Writing",
-        description: "Turn your knowledge, research & real-life experiences into a powerful non-fiction book. Our writers blend facts with storytelling that truly resonates. Get started for free.",
+        title: "Non-Fiction Book Writing Services USA | Inkspire",
+        description: "Turn your knowledge and experience into a clear book. Our non-fiction book writing services pair you with a ghostwriter who writes in your voice. Free quote.",
       }}
       hero={hero}
       intro={intro}
@@ -229,7 +221,6 @@ export default function NonFictionWritingPage() {
       highlights={highlights}
       features={features}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Selection of nonfiction books" }}
       testimonials={testimonials}
       contact={contact}
     />

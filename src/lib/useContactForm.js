@@ -1,9 +1,9 @@
 "use client";
 import { useState } from "react";
 import Swal from "sweetalert2";
-import { matchServiceOption } from "./navigation";
+import { FORM_RECIPIENT, matchServiceOption } from "./navigation";
 
-const CONTACT_ENDPOINT = "https://api.nexellbookwriting.com/api/contact";
+const CONTACT_ENDPOINT = "https://api.inkspirepublisher.com/api/contact";
 
 const EMPTY_FORM = { name: "", email: "", phone: "", service: "", message: "" };
 
@@ -50,7 +50,7 @@ export default function useContactForm({ defaults = {}, onSuccess } = {}) {
       const response = await fetch(CONTACT_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, to: FORM_RECIPIENT }),
       });
       if (!response.ok) throw new Error(`Request failed with status ${response.status}`);
 

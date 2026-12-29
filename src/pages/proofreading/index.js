@@ -1,34 +1,35 @@
 import EditingPage from "@/components/editing/EditingPage";
-import ShowcaseImage from "../../../public/proofreading-page-assets/section-four/19.png";
-import FaqImage from "../../../public/bookediting-page-assets/faq-and-review-section/feather-img.png";
 import Link from "next/link";
+import ThreeSteps from "../../../public/proofreading-page-assets/illustrations/proofreading-three-steps.webp";
+import ProofDesk from "../../../public/proofreading-page-assets/illustrations/proofreading-desk.webp";
+import FormBooks from "../../../public/proofreading-page-assets/illustrations/proofreading-form-books.webp";
 
 export default function ProofreadingPage() {
   const faqs = [
     {
       question: "Is proofreading different from editing?",
       answer:
-        "Yes. Editing digs into structure and meaning. Proofreading checks for accuracy—spelling, typos, grammar, and layout. We offer both, but this service focuses on proofreading.",
+        "Yes. Editing looks at structure and meaning. Proofreading checks accuracy, including spelling, typos, grammar and layout. We offer both, and this service focuses on proofreading.",
     },
     {
       question: "How soon can I get my manuscript back?",
       answer:
-        "Most projects take under two weeks. We’ll look at your word count and send a clear timeline upfront.",
+        "Most projects take under two weeks. We check your word count and send a clear timeline up front.",
     },
     {
       question: "Do I get to see all the changes?",
       answer:
-        "Always. You’ll receive two versions—one with edits tracked, one clean. Nothing gets changed behind your back.",
+        "Always. You receive two versions, one with tracked changes and one clean copy, so nothing changes without your knowledge.",
     },
     {
       question: "Can I ask for specific areas to be checked?",
       answer:
-        "Of course. Just tell us what’s bothering you—wordiness, overuse, punctuation—and we’ll keep an eye on it.",
+        "Of course. Tell us what concerns you, such as wordiness, repetition or punctuation, and we will watch for it.",
     },
     {
       question: "Will you protect my manuscript?",
       answer:
-        "Yes. We don’t share, reuse, or store client content after delivery. What you send stays between us.",
+        "Yes. We don’t share or reuse your content, and what you send stays between us.",
     },
   ];
 
@@ -38,7 +39,7 @@ export default function ProofreadingPage() {
       name: "Jordan F., Short Story Author",
     },
     {
-      text: "I have read it ten times and still miss things. Nexell spotted them fast and explained every change clearly.",
+      text: "I have read it ten times and still miss things. Inkspire spotted them fast and explained every change clearly.",
       name: "Allie M., Small Press Author",
     },
     {
@@ -52,7 +53,8 @@ export default function ProofreadingPage() {
     heading: "Professional",
     highlight: " Proofreading Services USA ",
     subheading: " No Missed Details",
-    description: "A single mistake can break focus. At Nexell, we offer honest, detail-driven proofreading so your words read clearly, flow naturally, and reflect your intent without distraction.",
+    description: "A single mistake can break a reader’s focus. Our detail-driven book proofreading helps your words read clearly, flow naturally and say exactly what you mean.",
+    accent: "Proofreading",
     background: "/proofreading-page-assets/hero-section/hero-bg.webp",
   };
 
@@ -60,19 +62,17 @@ export default function ProofreadingPage() {
     title: "",
     highlight: " Affordable Proofreading Services ",
     paragraphs: [
-      "No writer sees every error. That’s normal. What matters is having someone who can. Our proofreading services USA give your manuscript a fresh review—catching those last typos, spacing slips, and rough spots that spellcheck often misses.",
+      "No writer catches every error, and that is normal. A fresh pair of eyes helps. Our proofreading services in the USA catch the last typos, spacing slips and rough spots that spellcheck often misses.",
       <>
         {" "}
         Whether you’re{" "}
-        <Link href="/book-publishing"> self-publishing, </Link> sending
-        work to an agent, or preparing a document for print, we’re here to
-        help you present it with confidence.
+        <Link href="/book-publishing"> self-publishing, </Link> sending work to an agent or preparing a document for print, we help you present it with confidence.
       </>,
     ],
   };
 
   const serviceDetail = {
-    tagline: "Historical Nonfiction",
+    tagline: "Proofreading Services",
     heading: (
       <>
         Proofreading and{" "}
@@ -82,13 +82,8 @@ export default function ProofreadingPage() {
     highlight: " That Focus on What Matters ",
     description: (
       <>
-        You write with intention. We help you protect that. Our
-        proofreading and{" "}
-        <Link href="/book-editing"> editing services </Link> cover the
-        essentials—punctuation, sentence clarity, grammar—but we also
-        notice tone shifts, inconsistencies, and small things that could
-        trip up a reader. Every page gets careful attention from someone
-        who understands how to polish without overstepping your voice.{" "}
+        You write with intention, and we help you protect it. Our proofreading and{" "}
+        <Link href="/book-editing"> editing services </Link> cover punctuation, grammar and sentence clarity. We also notice tone shifts, inconsistencies and small details that could trip up a reader. Each page gets careful attention, without changing your voice.{" "}
       </>
     ),
   };
@@ -96,7 +91,7 @@ export default function ProofreadingPage() {
   const specialty = {
     title: "Why Choose Our Professional",
     highlight: " Book Proofreading Services USA",
-    description: "Your manuscript isn’t just text—it’s your work, your effort, and your story. Our book proofreading services are designed to support that. We won’t flatten your writing or apply a generic style. Instead, we read your book the way a reader would—and we make sure every page holds up.",
+    description: "Your manuscript is your work, your effort and your story. We don’t flatten your writing or force a generic style. We read your book the way a reader would and make sure every page holds up.",
   };
 
   const included = {
@@ -106,9 +101,7 @@ export default function ProofreadingPage() {
     description: (
       <>
         {" "}
-        Working <Link href="/"> with Nexell </Link> means teaming up with editors who value your
-        vision. Every change we suggest has a reason, and every edit is
-        made with your approval.{" "}
+        Working <Link href="/"> with Inkspire </Link> means working with editors who respect your vision. Every suggestion has a reason, and every change needs your approval.{" "}
       </>
     ),
     listItems: [
@@ -119,7 +112,7 @@ export default function ProofreadingPage() {
       "Tone and word choice alignment",
       "Personal support from a real proofreader",
     ],
-    bottomText: "Looking for proofreading services near me? You don’t have to be local—we have authors nationwide and they stay in touch throughout the process.",
+    bottomText: "Looking for proofreading services near me? You don’t need to be local. We work with authors across the country and stay in touch throughout.",
   };
 
   const plans = [
@@ -153,18 +146,17 @@ export default function ProofreadingPage() {
   const contact = {
     title: "Let’s Proofread",
     highlightedText: "Your Book Together",
-    description: "It’s your work—but you don’t have to finish it alone. Let’s give your writing the polish it deserves, so you can share it without second-guessing a single sentence.",
+    description: "It is your work, but you don’t have to finish it alone. Let us give your writing a careful final check, so you can share it with confidence.",
+    image: FormBooks,
   };
 
   return (
     <EditingPage
       meta={{
-        title: "Proofreading Services USA | Nexell Book Writing",
-        description: "Careful, word-by-word proofreading services USA, so your final draft reads exactly how you meant it. Start your edit today.",
+        title: "Proofreading Services in the USA | Inkspire Publisher",
+        description: "Careful book proofreading services for manuscripts and finished books. We catch spelling, grammar, punctuation and layout errors and show you every change.",
       }}
       serviceName="Proofreading"
-      expertLine="Every Page You Write."
-      showcaseImage={ShowcaseImage}
       hero={hero}
       serviceIntro={serviceIntro}
       serviceDetail={serviceDetail}
@@ -172,9 +164,9 @@ export default function ProofreadingPage() {
       included={included}
       plans={plans}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Ink quill feather" }}
       testimonials={testimonials}
       contact={contact}
+      serviceImages={[ThreeSteps, ProofDesk]}
     />
   );
 }

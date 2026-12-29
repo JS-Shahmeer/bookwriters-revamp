@@ -1,36 +1,36 @@
 import BookWritingPage from "@/components/book-writing/BookWritingPage";
-import ImgRight from "../../../public/bookwriting-pages-assets/biography-writing-assets/section-one/section-one-right.png";
+import HeroBooks from "../../../public/bookwriting-pages-assets/biography-writing-assets/biography-hero-books.webp";
+import ThreeSteps from "../../../public/bookwriting-pages-assets/biography-writing-assets/biography-three-steps.webp";
+import FormBooks from "../../../public/bookwriting-pages-assets/biography-writing-assets/biography-form-books.webp";
 import Icon1 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico1.png";
 import Icon2 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico2.png";
 import Icon3 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico3.png";
 import Icon4 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico4.png";
 import MiddleImg from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/men-ico.webp";
 import Link from "next/link";
-import FaqImage from "../../../public/bookwriting-pages-assets/biography-writing-assets/hero-section/hero-right.webp";
 
 export default function BiographyWritingPage() {
   const intro = {
-    title: "Bring Your Story to Life with Nexell's Biography Writing Services",
-    subtitle: "Biography Writers for Hire Who Turn Moments into Masterpieces",
+    title: "Bring Your Story to Life with Inkspire’s Biography Writing Services",
+    subtitle: "Biography Writers for Hire Who Turn Moments into Lasting Stories",
     description:
-      "If you’ve been searching for bio writers for hire who listen to your story, then you’ve found the right place. Our team writes every chapter to reflect the person behind the words, whether you're writing your own biography or telling the life of someone who inspired you. We do the heavy lifting with heart, from interviews and fact-checking to elegant storytelling and final drafts. Let us turn your life story into a book that inspires, teaches, or simply stands as a memory preserved in time.",
-    image: ImgRight,
+      "Looking for a biography writer who really listens? Our team writes each chapter to reflect the person behind the words, whether you are telling your own life or honoring someone who inspired you. We handle interviews, fact-checking, storytelling and final drafts, and turn a life into a book that inspires, teaches or preserves a memory.",
+    image: ThreeSteps,
+    wideImage: true,
     alt: "Biography writer",
   };
 
   const hiringProcess = {
     leftTagline: "Hire a Biography Writer You Can Trust",
-    leftTitle: "Nexell Biography Writing",
+    leftTitle: "Inkspire Biography Writing",
     leftDescription: (
       <>
-        Working with <Link href="/ghost-writing-services"> a ghostwriter </Link> should
-        feel like talking to someone who gets it. Here's why people choose
-        Nexell to hire a biography writer.
+        Working with <Link href="/ghost-writing-services"> a ghostwriter </Link> should feel like talking to someone who understands. Here is why people choose Inkspire to hire a biography writer.
       </>
     ),
     leftDescription2:
-      "Your story deserves more than just ink on paper. It deserves a writer who sees you.",
-    rightTagline: "GhostWriting Process",
+      "Your story deserves more than ink on paper. It deserves a writer who sees you.",
+    rightTagline: "Ghostwriting Process",
     rightTitle: (
       <>
         <span className="text-mustard leading-normal">Telling Your Life </span>
@@ -39,48 +39,42 @@ export default function BiographyWritingPage() {
     ),
     rightPara: (
       <>
-        <span>We listen, understand, and transform your experiences into a polished, authentic story that reflects your voice and emotions.</span>
+        <span>We listen, understand and turn your experiences into a polished, honest story that reflects your voice and emotions.</span>
       </>
     ),
     steps: [
       "We listen before we write. Your truth matters more than fancy words.",
-      "Our process is clear, respectful, and always centered on your comfort level.",
-      "We capture not just events, but your tone, rhythm, and emotions.",
-      "We deliver the story that you want told, with empathy, professionalism, and care.",
+      "Our process is clear, respectful and paced to your comfort.",
+      "We capture events along with your tone, rhythm and emotion.",
+      "We deliver the story you want to tell, with empathy and care.",
     ],
   };
 
   const highlights = {
-    tagline: "Why Choose Us",
+    tagline: "Why Hire Our Biography Writers",
     title: (
       <>
-        The Real Deal in
-        <span className="text-sage"> Biography Writing Services </span> Step
-        into the World of Endless Possibilities with Us.
+        Trusted Support with
+        <span className="text-sage"> Biography Writing Services </span> Tell a Life Story That Lasts.
       </>
     ),
     description: (
       <>
-        We understand the trust it takes to hand over your story to some
-        strangers. <Link href="/"> At Nexell, </Link> our goal is to make the
-        process feel right from the very first conversation. Our professional
-        biography writing services are flexible and crafted around storytelling
-        that sounds exactly like you.
+        We understand the trust it takes to hand your story to someone new. <Link href="/"> At Inkspire, </Link> we want the process to feel right from the first conversation. Our biography writing services are flexible and built around storytelling that sounds like you.
       </>
     ),
     features: [
       {
         title: "Unlimited Revisions",
         description:
-          "Change your mind about a memory? Decide if your chapter needs more detail. No problem. We are here until it feels perfect to you.",
+          "Want to add detail to a chapter or change how a moment is told? No problem. We keep revising until it feels right.",
       },
       {
         title: "Design That Matches the Story",
         description: (
           <>
             A well-designed <Link href="/ebook-cover-design"> book cover </Link>{" "}
-            is not just a nice touch. It’s part of the legacy. Our team crafts
-            visuals that reflect your story’s tone and era.
+            is more than a nice touch. It is part of the legacy. We create visuals that suit your story’s tone and era.
           </>
         ),
       },
@@ -88,10 +82,7 @@ export default function BiographyWritingPage() {
         title: "Writers Who Understand Legacy",
         description: (
           <>
-            <Link href="/"> Our writers </Link> aren’t just talented. They know
-            what it means to write someone’s life. Many are published
-            memoirists, journalists, and biographers with deep sensitivity to
-            personal stories.
+            <Link href="/"> Our writers </Link> know what it means to write someone’s life. They approach personal stories with care, curiosity and respect for the facts.
           </>
         ),
       },
@@ -105,35 +96,33 @@ export default function BiographyWritingPage() {
       </>
     ),
     description:
-      "Your story, your voice, our help. That’s how we do it. We’ve got your back. Here’s what working with our biography writer includes:",
+      "Your story, your voice and our support. Here is what working with our biography writers includes:",
     middleImage: MiddleImg,
     features: [
       {
         icon: Icon1,
-        title: "Timely Completion",
+        title: "Steady Progress",
         description:
-          "We don’t let your story drag through drafts. Our process is structured and collaborative from start to finish.",
+          "A structured, collaborative process keeps your book moving from the first interview to the final draft.",
       },
       {
         icon: Icon2,
         title: "Revisions That Respect Your Voice",
         description:
-          "From tone tweaks to chapter edits, we revise with care and always consult with you.",
+          "From small tone changes to chapter edits, we revise with care and always check with you.",
       },
       {
         icon: Icon3,
         title: "Cover Design That Represents You",
         description:
-          "Your biography deserves a look that fits its content, modern, classic, or somewhere in between.",
+          "Your biography deserves a look that suits its content, whether modern, classic or somewhere in between.",
       },
       {
         icon: Icon4,
         title: "Real Writers, Real Experience",
         description: (
           <>
-            Our team brings years of <Link href="/non-fiction-writing"> nonfiction </Link> writing
-            experience, especially in crafting biographies that feel intimate
-            and real.
+            Our team brings <Link href="/non-fiction-writing"> nonfiction </Link> writing skills to every project, with a focus on biographies that feel personal and true.
           </>
         ),
       },
@@ -144,62 +133,62 @@ export default function BiographyWritingPage() {
     {
       question: "What does a biography writer do?",
       answer:
-        "A biography writer will help in turning your life story into a compelling narrative. This includes interviews, research, and writing in your voice while maintaining emotional accuracy.",
+        "A biography writer turns a life into a readable story through interviews and research, keeping the facts accurate and the emotion honest.",
     },
     {
       question: "Can I be involved in the writing process?",
       answer:
-        "Yes! We encourage regular check-ins and welcome your feedback throughout the project. Your involvement ensures that the story stays authentic.",
+        "Yes. We schedule regular check-ins and welcome your feedback, so the story stays authentic.",
     },
     {
       question: "How long does it take to complete a biography?",
       answer:
-        "It completely depends on the length and complexity, but typically ranges from 3 to 6 months. We will provide a timeline before we start working.",
+        "It depends on length and complexity, but usually 3 to 6 months. We share a timeline before we begin.",
     },
     {
       question: "Do I need to have a draft or outline before I begin?",
       answer:
-        "Not at all. Whether you have just an idea or detailed notes, we can start from wherever you are and guide the process.",
+        "Not at all. Whether you have an idea or detailed notes, we start from where you are and guide the process.",
     },
     {
       question: "What if I want to include interviews or family input?",
       answer:
-        "We can incorporate insights from family, friends, or colleagues into your biography. We will help gather and weave them into the story flawlessly.",
+        "We can include insights from family, friends or colleagues. We will help gather them and weave them into the story.",
     },
     {
       question: "Can you help me publish my biography once it’s finished?",
       answer:
-        "Absolutely. We assist with formatting, editing, and offer publishing support, whether you are going the traditional or self-publishing route.",
+        "Yes. We help with formatting and editing and support you through traditional or self-publishing.",
     },
     {
       question: "Is everything I share with you confidential?",
       answer:
-        "Yes. All of your personal details, interviews, and drafts remain 100% confidential. We are happy to sign an NDA for your peace of mind.",
+        "Yes. Your personal details, interviews and drafts stay confidential, and we are happy to sign an NDA.",
     },
     {
       question:
         "Do you write biographies for public figures or private individuals?",
       answer:
-        "Both! Whether you’re a public figure, an entrepreneur, or someone wanting to preserve a family story, we handle it with equal dedication.",
+        "Both. Public figures, entrepreneurs and families preserving a story all receive the same care.",
     },
     {
       question: "How do I get started?",
       answer:
-        "Reach out with your idea or questions. We will set up a call to learn about your story and walk you through our approach.",
+        "Send us your idea or questions. We will set up a call to hear your story and explain our approach.",
     },
   ];
 
   const testimonials = [
     {
-      text: "I had years of journals and memories, but Nexell made them into something my kids and grandkids could hold. I am beyond grateful and happy that I chose them.",
+      text: "I had years of journals and memories, but Inkspire made them into something my kids and grandkids could hold. I am beyond grateful and happy that I chose them.",
       name: "Alyssa H.",
     },
     {
-      text: "I wanted to tell my late father’s story. Nexell handled it with so much care and the book brought peace to our whole family.",
+      text: "I wanted to tell my late father’s story. Inkspire handled it with so much care and the book brought peace to our whole family.",
       name: "T. Morgan",
     },
     {
-      text: "Didn’t expect to feel so heard. The process felt safe and respectful from start to finish. Thanks Nexell! Well done.",
+      text: "Didn’t expect to feel so heard. The process felt safe and respectful from start to finish. Thanks Inkspire! Well done.",
       name: "James R.",
     },
     {
@@ -209,23 +198,25 @@ export default function BiographyWritingPage() {
   ];
 
   const hero = {
-    title: "Capture the Journey of a Lifetime with a",
-    highlightedText: "Biography Writer From Our Best in the Book Writing Business Company",
-    description: "A great biography is not just a list of events. It’s a legacy on paper because every step, stumble, triumph, and turning point is woven into a narrative that’s worth remembering. When you work with our biography writer, you are not just sharing your story. You are preserving it for generations to come. Our writers don’t invent the drama or exaggerate things. They highlight what’s real and make it unforgettable for you and your audience.",
+    image: HeroBooks,
+    title: "Biography Writing Services That Capture a Lifetime,",
+    highlightedText: "Written by Our Book Writing Team in the USA",
+    description: "A great biography is more than a list of events. It is a legacy on paper, where each stumble, triumph and turning point becomes part of a story worth remembering. Our biography writers don’t invent drama or exaggerate. They bring out what is real and make it memorable for your readers and the generations after you.",
     bookCover: { title: "Biography", accent: "Writing" },
   };
 
   const contact = {
+    image: FormBooks,
     title: "Let’s Begin",
     highlightedText: "Your Biography Today",
-    description: "There’s no perfect time to start writing your story. Just the right moment to say yes to it. Let us help you tell it with care, creativity, and craftsmanship.",
+    description: "There is no perfect time to start your story, only the moment you decide to. Let us help you tell it with care and craft.",
   };
 
   return (
     <BookWritingPage
       meta={{
-        title: "Top Biography Writer in USA | Nexell Book Writing Services",
-        description: "If you’re looking for a biography writer, your wait is over, as we are the premier book writing company in the USA, offering professional biography writing services.",
+        title: "Biography Writing Services USA | Hire a Biography Writer",
+        description: "Hire a biography writer to research, interview and write a life story that feels true. Our biography writing services include editing and publishing.",
       }}
       hero={hero}
       intro={intro}
@@ -233,7 +224,6 @@ export default function BiographyWritingPage() {
       highlights={highlights}
       features={features}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Fan of biographies" }}
       testimonials={testimonials}
       contact={contact}
     />

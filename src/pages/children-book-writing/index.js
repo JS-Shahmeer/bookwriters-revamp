@@ -1,31 +1,33 @@
 import BookWritingPage from "@/components/book-writing/BookWritingPage";
-import ImgRight from "../../../public/bookwriting-pages-assets/children-book-writing-assets/section-one/section-one-right.png";
+import HeroBooks from "../../../public/bookwriting-pages-assets/children-book-writing-assets/children-hero-books.webp";
+import ThreeSteps from "../../../public/bookwriting-pages-assets/children-book-writing-assets/children-three-steps.webp";
+import FormBooks from "../../../public/bookwriting-pages-assets/children-book-writing-assets/children-form-books.webp";
 import Icon1 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico1.png";
 import Icon2 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico2.png";
 import Icon3 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico3.png";
 import Icon4 from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/oew-ico4.png";
 import MiddleImg from "../../../public/bookwriting-pages-assets/fiction-writing-assets/section-four/men-ico.webp";
 import Link from "next/link";
-import FaqImage from "../../../public/bookwriting-pages-assets/children-book-writing-assets/hero-section/hero-right.webp";
 
 export default function ChildrenBookWritingPage() {
   const intro = {
     title: "Stories That Speak to Young Minds",
-    subtitle: "Children’s Books Writing - Big Ideas for Little Readers",
+    subtitle: "Children’s Book Writing: Big Ideas for Little Readers",
     description:
-      "We will help you bring playful, heartfelt, or educational stories to life with age-appropriate language, themes, and catchy visuals. Our team knows that writing for children means writing with an objective. Our creative children's book writer will carefully write every story with the right rhythm, tone, and lesson, so that it sticks with your playful readers long after the last page. Let us help you create something both imaginative and influential.",
-    image: ImgRight,
-    alt: "Children's Book Writing Service usa",
+      "We help you bring playful, heartfelt or educational stories to life with age-appropriate language and vivid ideas for visuals. Writing for children takes purpose. Our children’s book writers pay close attention to rhythm, tone and lesson, so your story stays with young readers long after the last page.",
+    image: ThreeSteps,
+    wideImage: true,
+    alt: "Children’s book writing services in the USA",
   };
 
   const hiringProcess = {
     leftTagline: "Hire Children’s Book Writers Who Get It",
-    leftTitle: "Nexell Children’s Book Writing",
+    leftTitle: "Inkspire Children’s Book Writing",
     leftDescription:
-      "You want to write a story that feels simple, but says something big. We know that it’s not easy, but it is possible. Our experienced children’s book ghostwriter works closely with you to understand your message and translate it into a story that kids and their parents will find amusing.",
+      "You want a story that feels simple but says something big. That is not easy, but it is very doable. Our children’s book ghostwriters work closely with you to understand your message and turn it into a story that kids and parents enjoy together.",
     leftDescription2:
-      "You’re getting more than writers when you hire children’s book writers from Nexell. You’re getting co-creators.",
-    rightTagline: "GhostWriting Process",
+      "When you hire children’s book writers from Inkspire, you get more than a writer. You get a creative partner.",
+    rightTagline: "Ghostwriting Process",
     rightTitle: (
       <>
         <span className="text-mustard leading-normal">From Idea to Engaging</span>
@@ -34,50 +36,46 @@ export default function ChildrenBookWritingPage() {
     ),
     rightPara: (
       <>
-        <span>Where childhood imagination becomes unforgettable stories.</span>
+        <span>Where childhood imagination becomes stories worth rereading.</span>
       </>
     ),
     steps: [
-      "We capture your message with child-friendly writing.",
-      "We handle the writing process from start to finish.",
-      "We structure your ideas into stories that flow smoothly and engage.",
-      "We never lose sight of the heart behind your interesting book.",
+      "We capture your message in child-friendly language.",
+      "We manage the writing process from start to finish.",
+      "We shape your ideas into stories that flow and keep kids listening.",
+      "We keep the heart of your story at the center of every page.",
     ],
   };
 
   const highlights = {
-    tagline: "Why Choose Us ",
+    tagline: "Why Hire Our Children’s Book Writers",
     title: (
       <>
         We offer a
         <span className="text-sage"> children’s book writing service USA </span>
-        that balances creativity with structure.
+        that balances imagination with structure.
       </>
     ),
     description: (
       <>
-        Our process is designed to give you full control with full support,
-        whether it’s a picture book, early reader, or chapter book. We’re here
-        for the whole journey from brainstorming and drafting to polishing and
-        preparing for publication. If you <Link href="/book-illustrator"> want illustrations, </Link> then we will
-        create them to match your story’s tone and target age group.
+        You stay in control and get support at every stage, whether it is a picture book, an early reader or a chapter book. We help you brainstorm, draft, polish and prepare for publication. If you <Link href="/book-illustrator"> want illustrations, </Link> we can create artwork that matches your story’s tone and age group.
       </>
     ),
     features: [
       {
         title: "Unlimited Revisions",
         description:
-          "Stories evolve, and your version should too. If you change your mind about a character or plotline, we are happy to make the necessary adjustments. We offer unlimited edits so your manuscript feels just right to you.",
+          "A story often gets better with each pass. If you want to change a name, a rhyme or the whole ending, we will rework it with you.",
       },
       {
-        title: "Fiction-Ready Designers",
+        title: "Child-Friendly Design",
         description:
-          "A great book deserves a cover that grabs attention. Our design team focuses on layout, typography, and visuals that fit your story perfectly. So the right readers stop, look, and read.",
+          "Bright covers and readable layouts matter in children’s books. Our designers plan the type and visuals around your readers’ age group.",
       },
       {
-        title: "Award-Winning Writers",
+        title: "Writers Who Know Kids",
         description:
-          "Our in-house team has published authors, journalists, and storytelling professionals who have worked in all genres. They know how to write stories that feel immersive and emotionally real.",
+          "We pair you with a writer who understands reading levels, pacing and the kind of detail that makes a young reader ask for the story again.",
       },
     ],
   };
@@ -90,36 +88,34 @@ export default function ChildrenBookWritingPage() {
       </>
     ),
     description:
-      "Your story may be simple, but telling it the right way takes real skill. This is how we turn your vision into a beautifully written children’s book:",
+      "A children’s story may look simple, but telling it well takes skill. Here is how we turn your idea into a finished book.",
     middleImage: MiddleImg,
     features: [
       {
         icon: Icon1,
         title: "We Listen First",
         description:
-          "We’ll talk about your idea, what makes it special, and what age group it’s for. We ask the right questions so that our writing fits your voice and your goals.",
+          "We talk about your idea, what makes it special and who it is for, so the writing fits your voice and your goals.",
       },
       {
         icon: Icon2,
         title: "You Stay Involved",
         description:
-          "You’ll be part of every step from outline to draft to final version. You tell us what feels right, and we write the story around it.",
+          "You are part of every step, from outline to final version. You tell us what feels right, and we write around it.",
       },
       {
         icon: Icon3,
         title: "We Write, You Approve",
         description:
-          "When the draft is done, you’ll have a chance to review and suggest changes. We revise until it feels just right to you.",
+          "When the draft is ready, you review it and suggest changes. We revise until you are happy with it.",
       },
       {
         icon: Icon4,
         title: "It’s All Yours",
         description: (
           <>
-            When the book is ready, the rights are 100% yours. Your name goes on
-            the cover, and we disappear behind the scenes, just as good
-            <Link href="/ghost-writing-services"> ghostwriters </Link> for children’s
-            books should.
+            When the book is finished, the rights are yours. Your name goes on the cover, and we stay behind the scenes, as good
+            <Link href="/ghost-writing-services"> ghostwriters </Link> for children’s books should.
           </>
         ),
       },
@@ -130,97 +126,93 @@ export default function ChildrenBookWritingPage() {
     {
       question: "Can I hire someone to write a children’s book for me?",
       answer:
-        "Yes. Our children’s book ghostwriters for hire can take your idea, big or small, and turn it into a professional and publish-ready manuscript.",
+        "Yes. Our children’s book ghostwriters can take your idea, big or small, and turn it into a polished manuscript that is ready for publishing.",
     },
     {
       question: "What if I don’t know how to start the book?",
       answer:
-        "That’s okay. We are here to help you brainstorm structure, tone, and the main message. We start where you are.",
+        "That’s fine. We will help you work out the structure, tone and main message, starting from wherever you are.",
     },
     {
       question: "Will it still sound like my story?",
       answer:
-        "Yes. We take time to understand your voice and intention so that your book feels true to your heart, even if we are the ones writing it.",
+        "Yes. We take time to understand your voice and intention, so the book feels true to you even though we help write it.",
     },
     {
       question: "Do I get to review the drafts?",
       answer:
-        "Yes. You’ll see every step along the way, and we’ll revise until you’re satisfied.",
+        "Yes. You see the work at each stage, and we revise until you are satisfied.",
     },
     {
       question: "What kinds of children’s books do you write?",
       answer:
-        "We write picture books, early readers, educational stories, bedtime stories, and middle-grade fiction. Tell us what you need, and we’ll be ready to work on it.",
+        "Picture books, early readers, educational stories, bedtime stories and middle-grade fiction. Tell us what you have in mind.",
     },
     {
       question: "Can you help with illustrations?",
       answer:
-        "Yes. We have in-house illustration experts for children’s books, and they will effortlessly match your story’s tone and audience.",
+        "Yes. Our illustrators create artwork for children’s books that matches your story’s tone and audience.",
     },
     {
       question: "How long does it take?",
       answer:
-        "Some children’s book writing takes 4–8 weeks, depending on complexity, revisions, and illustration needs.",
+        "Many children’s book projects take 4 to 8 weeks, depending on length, revisions and illustrations.",
     },
     {
       question: "Will I own the rights to the finished book?",
       answer:
-        "Yes. Once the manuscript is finalized, it belongs entirely to you. You are the sole author and rights holder.",
+        "Yes. Once the manuscript is final, it belongs to you. You are the author and rights holder.",
     },
     {
       question: "Do you help with publishing or marketing?",
       answer:
-        "Yes, we can help you with your publishing and your marketing needs once your children’s book is done.",
+        "Yes. Once your book is written, we can help you publish and promote it.",
     },
   ];
 
   const testimonials = [
     {
-      text: "I gave Nexell a messy idea scribbled in my phone notes. They turned it into a bedtime story, and my daughter now asks for it every night. Extremely happy and grateful.",
+      text: "I gave Inkspire a messy idea scribbled in my phone notes. They turned it into a bedtime story, and my daughter now asks for it every night. Extremely happy and grateful.",
       name: "Noah T.",
     },
     {
-      text: "I was nervous about hiring a ghostwriter, but Nexell made it so easy. They respected my vision and made the story even better than I imagined.",
+      text: "I was nervous about hiring a ghostwriter, but Inkspire made it so easy. They respected my vision and made the story even better than I imagined.",
       name: "Sana A.",
     },
     {
-      text: "I wanted to write something for my students, but had no idea where to begin. Nexell asked the right questions and handled everything. My students loved the book.",
+      text: "I wanted to write something for my students, but had no idea where to begin. Inkspire asked the right questions and handled everything. My students loved the book.",
       name: "Jared P.",
     },
     {
-      text: "My story was personal, and I didn’t want it to feel generic. Nexell nailed the emotion, the tone, everything. Can’t wait to write more with them.",
+      text: "My story was personal, and I didn’t want it to feel generic. Inkspire nailed the emotion, the tone, everything. Can’t wait to write more with them.",
       name: "Lina H.",
     },
   ];
 
   const hero = {
-    title: "Where Childhood Meets Creativity and Joyful Vision - ",
-    highlightedText: " Children’s Book Writing Service USA",
+    image: HeroBooks,
+    title: "Where Childhood Meets Creativity: ",
+    highlightedText: " Children’s Book Writing Services in the USA",
     description: (
       <>
-        The best children’s stories are more than words on pages. They are
-        the spark that lights up a child’s imagination. At Nexell, we are
-        here to help you bring that spark. Our children’s book writing
-        service converts your vision into something magical, whether you
-        have a rough idea or just a message you want kids to understand.
-        We don’t just <Link href="/"> write books. </Link> We help you in
-        inspiring, teaching, and entertaining the next generation.
+        The best children’s stories are more than words on a page. They spark a child’s imagination. Whether you have a rough idea or simply a message you want kids to understand, our children’s book writing services help you turn it into something magical. Our picture book writers shape the story, the rhythm and the page turns together. We do more than <Link href="/"> write books. </Link> We help you inspire, teach and entertain the next generation.
       </>
     ),
     bookCover: { title: "Children’s Book", accent: "Writing" },
   };
 
   const contact = {
+    image: FormBooks,
     title: "Ready to ",
     highlightedText: " Discuss Your Ideas?",
-    description: "We’re here to help you create a book that children will want to read again and again. Reach out to us today for our children’s book writing service USA, as our company is built for people like you who are creative, caring, and ready to inspire.",
+    description: "We are here to help you make a book children will want to read again and again. Reach out about our children’s book writing service and tell us your idea.",
   };
 
   return (
     <BookWritingPage
       meta={{
-        title: "Children's Book Writing Services USA | Nexell Book Writing",
-        description: "Creative, age-appropriate children's books written by specialist writers who understand young minds. From picture books to middle grade let's write yours today.",
+        title: "Children’s Book Writing Services USA | Inkspire",
+        description: "Our children’s book writing services pair you with experienced children’s book writers for picture books, early readers and middle grade. Free quote.",
       }}
       hero={hero}
       intro={intro}
@@ -228,7 +220,6 @@ export default function ChildrenBookWritingPage() {
       highlights={highlights}
       features={features}
       faqs={faqs}
-      faqImage={{ src: FaqImage, alt: "Colourful children’s picture books" }}
       testimonials={testimonials}
       contact={contact}
     />

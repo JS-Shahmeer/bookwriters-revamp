@@ -1,7 +1,5 @@
 "use client";
 import React from "react";
-import { Phone } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/navigation";
 import { openLiveChat } from "@/components/site/Buttons";
 import { useQuotePopup } from "@/components/site/QuotePopup";
 
@@ -47,14 +45,5 @@ export function ChatSweepButton({ label = "Chat With Us", variant = "outline", c
     <button type="button" onClick={openLiveChat} className={sweepClass(variant, className)}>
       {label}
     </button>
-  );
-}
-
-export function PhoneSweepButton({ variant = "solid", className = "" }) {
-  return (
-    <a href={PHONE_HREF} className={sweepClass(variant, className)}>
-      <Phone className="h-4 w-4 -scale-x-100" />
-      {PHONE_DISPLAY}
-    </a>
   );
 }

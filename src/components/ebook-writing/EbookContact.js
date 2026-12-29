@@ -2,7 +2,7 @@
 import React from "react";
 import useContactForm from "@/lib/useContactForm";
 import LeadFields from "@/components/site/LeadFields";
-import { ADDRESS, ADDRESS_HREF, EMAIL, PHONE_DISPLAY, PHONE_HREF } from "@/lib/navigation";
+import { EMAIL } from "@/lib/navigation";
 import { DisplayHeading, EbookSection, Eyebrow, GoldLine } from "./Editorial";
 
 // Caption style lives on a span so the inputs inside each <label> don't inherit it.
@@ -32,12 +32,6 @@ export default function EbookContact({ eyebrow, title, text, service }) {
             <a href={`mailto:${EMAIL}`} className="block poppins-semibold hover:text-sage">
               {EMAIL}
             </a>
-            <a href={PHONE_HREF} className="block poppins-semibold hover:text-sage">
-              {PHONE_DISPLAY}
-            </a>
-            <a href={ADDRESS_HREF} target="_blank" rel="noopener noreferrer" className="block hover:text-sage">
-              {ADDRESS}
-            </a>
           </address>
         </div>
 
@@ -59,7 +53,7 @@ export default function EbookContact({ eyebrow, title, text, service }) {
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex min-h-12 cursor-pointer items-center justify-center justify-self-start border border-navy bg-navy px-[26px] text-xs uppercase tracking-[.12em] text-white transition-colors duration-300 hover:border-black hover:bg-black disabled:cursor-wait disabled:opacity-70 poppins-bold max-sm:w-full sm:col-span-2"
+            className="inline-flex min-h-12 cursor-pointer items-center justify-center justify-self-start border border-sage bg-sage px-[26px] text-xs uppercase tracking-[.12em] text-white transition-colors duration-300 hover:border-navy hover:bg-navy disabled:cursor-wait disabled:opacity-70 poppins-bold max-sm:w-full sm:col-span-2"
           >
             {loading ? "Sending…" : "Submit Now"}
           </button>

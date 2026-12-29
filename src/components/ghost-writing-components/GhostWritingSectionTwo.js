@@ -75,7 +75,7 @@ const GhostWritingSectionTwo = () => {
                 </h2>
                 <p className="text-sm">
                   Navigating the publishing world can be daunting, but with
-                  Nexell Ghostwriting, you’re not alone. We offer support for
+                  Inkspire Ghostwriting, you’re not alone. We offer support for
                   both traditional and self-publishing routes, helping you get
                   your book into print and online stores with confidence.
                 </p>
