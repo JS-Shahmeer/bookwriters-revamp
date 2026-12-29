@@ -2,11 +2,10 @@
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/router";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import Logo from "../../../public/demo-logo/white.svg";
 import LogoDark from "../../../public/demo-logo/dark.svg";
-import { MENU_ITEMS, STATIC_LINKS } from "@/lib/navigation";
+import { MENU_ITEMS, PHONE_DISPLAY, PHONE_HREF, STATIC_LINKS } from "@/lib/navigation";
 import { QuoteButton } from "./Buttons";
 
 function NavLink({ link, className, onClick }) {
@@ -25,17 +24,13 @@ function NavLink({ link, className, onClick }) {
 }
 
 function DesktopNav() {
-  const { pathname } = useRouter();
-  const linkClass =
-    "relative block py-2 text-[15px] text-white transition hover:text-sage poppins-medium after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-sage after:transition-transform hover:after:scale-x-100";
-  const activeClass = "after:scale-x-100";
-  const isActive = (href) => (href === "/" ? pathname === "/" : pathname === href);
+  const linkClass = "text-[15px] text-white transition hover:text-sage poppins-medium";
 
   return (
     <nav aria-label="Main" className="hidden lg:block">
-      <ul className="flex items-center justify-end gap-8">
+      <ul className="flex items-center justify-end gap-[25px]">
         <li>
-          <Link href="/" className={`${linkClass} ${isActive("/") ? activeClass : ""}`}>
+          <Link href="/" className={linkClass}>
             Home
           </Link>
         </li>
@@ -65,8 +60,8 @@ function DesktopNav() {
           </li>
         ))}
         <li>
-          <Link href="/contact-us" className={`${linkClass} ${isActive("/contact-us") ? activeClass : ""}`}>
-            Contact
+          <Link href="/contact-us" className={linkClass}>
+            Contact Us
           </Link>
         </li>
       </ul>
@@ -178,9 +173,20 @@ export default function SiteHeader() {
             <Image src={Logo} alt="Demo Logo" priority className="h-[60px] w-[120px] object-contain" />
           </Link>
 
-          <div className="flex items-center gap-10">
+          <div className="flex flex-col items-end gap-3">
+            <div className="hidden items-center gap-6 md:flex">
+              <a href={PHONE_HREF} className="flex items-center gap-3 text-white poppins-medium">
+                <span className="flex size-[50px] items-center justify-center rounded-full bg-sage">
+                  <Phone className="h-5 w-5 animate-shake" />
+                </span>
+                <span className="leading-tight">
+                  <span className="block text-xs opacity-80">Call Us:</span>
+                  {PHONE_DISPLAY}
+                </span>
+              </a>
+              <QuoteButton className="hidden lg:block" />
+            </div>
             <DesktopNav />
-            <QuoteButton arrow className="hidden !px-5 !py-2.5 text-sm lg:block" />
           </div>
 
           <label htmlFor={TOGGLE_ID} aria-label="Open menu" className="cursor-pointer p-1 text-white lg:hidden">

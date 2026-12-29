@@ -68,7 +68,6 @@ export default function EbookCoverDesignPage() {
   ];
 
   const hero = {
-    accents: ["Ebook", "Memorable to Readers"],
     eyebrow: "Creative Ebook Cover Design",
     title: "Let’s Make Your Ebook Tempting ",
     highlight: " and Memorable to Readers",
